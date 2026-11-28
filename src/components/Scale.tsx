@@ -17,7 +17,7 @@ const HUE: Record<string, string> = {
 
 export function SwaraChip({ t, active, onClick, size = 'md' }: { t: SwaraToken; active?: boolean; onClick?: () => void; size?: 'sm' | 'md' }) {
   const color = HUE[t.letter] ?? 'var(--gold)'
-  const dim = size === 'sm' ? 'h-9 min-w-9 text-sm' : 'h-10 min-w-9 text-base sm:h-14 sm:min-w-14 sm:text-xl'
+  const dim = size === 'sm' ? 'h-9 min-w-9 text-sm' : 'h-10 min-w-9 text-base sm:h-12 sm:min-w-12 sm:text-lg'
   const label = `${SWARA_FULL[t.swara] ?? SOLFA[t.letter] ?? t.swara}${t.octave === 1 ? ', upper octave' : t.octave === -1 ? ', lower octave' : ''}`
   const Tag = onClick ? motion.button : motion.span
   return (

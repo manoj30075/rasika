@@ -87,7 +87,7 @@ function Detail({ m }: { m: Melakarta }) {
       <p className="eyebrow" style={{ color: chakraColor(m.chakra, 65) }}>
         No. {m.number} · {m.chakraName} chakra · {m.madhyama === 'M1' ? 'Shuddha madhyamam' : 'Prati madhyamam'}
       </p>
-      <h2 className="mt-1.5 break-words text-[1.9rem] font-medium leading-tight sm:text-5xl">{m.name}</h2>
+      <h2 className="mt-1.5 break-words text-[1.9rem] font-medium leading-tight sm:text-4xl xl:text-[2.6rem]">{m.name}</h2>
       {m.popular && <p className="mt-1 text-muted">Known on the concert stage as <span className="text-gold-soft">{m.popular}</span></p>}
       {m.isVivadi && <p className="mt-2 text-xs text-faint">A vivadi mela — it uses a “dissonant” pairing (such as R1–G1 or D3–N3), which makes it rarer in concerts.</p>}
       <div className="mt-4">

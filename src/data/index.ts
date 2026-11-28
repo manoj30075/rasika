@@ -188,6 +188,9 @@ export const journey: JourneyStep[] = arr<Loose>(D.journey).map((j, i) => ({
 export const talasData: Loose[] = arr<Loose>(D.talas)
 export const concertParts: Loose[] = arr<Loose>(D.concert_parts)
 export const instruments: Loose[] = arr<Loose>(D.instruments).filter((i) => i && typeof i === 'object' && (i.name || i.id))
+export const listeningHabits: Loose[] = arr<Loose>(D.listening_habits).filter((x) => x && typeof x === 'object')
+export const reading: Loose[] = arr<Loose>(D.reading).filter((x) => x && typeof x === 'object')
+export const listeningResources: Loose[] = arr<Loose>(D.listening_resources).filter((x) => x && typeof x === 'object')
 export const season: Loose = D.season && typeof D.season === 'object' ? (D.season as Loose) : {}
 export const hasData = artists.length > 0 || ragas.length > 0
 

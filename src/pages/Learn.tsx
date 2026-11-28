@@ -3,7 +3,8 @@ import { useSearchParams } from 'react-router-dom'
 import { AnimatePresence, motion } from 'motion/react'
 import { ChevronDown, Search, Sparkles } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import { concepts, concertParts, findArtist, instruments, talasData } from '../data'
+import { ExternalLink } from 'lucide-react'
+import { concepts, concertParts, findArtist, instruments, listeningHabits, listeningResources, reading, talasData } from '../data'
 import { TALAS } from '../lib/music'
 import { TalaCounter } from '../components/TalaCounter'
 import { EmptyState, Page, PageHeader } from '../components/ui'
@@ -12,6 +13,7 @@ import type { Loose } from '../types'
 const TABS = [
   { id: 'talas', label: 'Talas' },
   { id: 'concert', label: 'The concert' },
+  { id: 'listening', label: 'How to listen' },
   { id: 'instruments', label: 'Instruments' },
   { id: 'glossary', label: 'Glossary' },
 ] as const
@@ -181,6 +183,80 @@ function Talas() {
   )
 }
 
+const READING_ORDER = ['start-here', 'history', 'lives', 'reference', 'film']
+const READING_LABEL: Record<string, string> = { 'start-here': 'Start here', history: 'History', lives: 'Lives', reference: 'Reference', film: 'On film' }
+
+function HowToListen() {
+  const s = (v: unknown) => (typeof v === 'string' && v.trim() ? v : typeof v === 'number' ? String(v) : null)
+  if (!listeningHabits.length && !reading.length && !listeningResources.length) return <EmptyState title="Listening notes are on their way">The research library has not been loaded yet.</EmptyState>
+  const cats = [...new Set(reading.map((r) => s(r.category) ?? 'more'))].sort((a, b) => (READING_ORDER.indexOf(a) + 99) % 99 - (READING_ORDER.indexOf(b) + 99) % 99)
+  return (
+    <div>
+      {listeningHabits.length > 0 && (
+        <>
+          <p className="mb-5 max-w-2xl text-[0.96rem] leading-relaxed text-muted">Seven small habits that turn hearing into listening. None of them needs theory — only attention.</p>
+          <ol className="grid gap-3 sm:grid-cols-2">
+            {listeningHabits.map((h, i) => (
+              <li key={i} className="card relative overflow-hidden p-5">
+                <span className="absolute -right-1 -top-4 font-display text-[5.5rem] leading-none text-gold/10" aria-hidden>
+                  {i + 1}
+                </span>
+                <h3 className="relative pr-10 text-xl font-medium leading-snug">{s(h.title)}</h3>
+                <p className="relative mt-2 text-sm leading-relaxed text-muted">{s(h.text) ?? s(h.description)}</p>
+              </li>
+            ))}
+          </ol>
+        </>
+      )}
+      {listeningResources.length > 0 && (
+        <>
+          <h2 className="mb-3 mt-10 text-2xl font-medium">Where to keep listening</h2>
+          <div className="grid gap-3 sm:grid-cols-2">
+            {listeningResources.map((r, i) => (
+              <a key={i} href={s(r.url) ?? '#'} target="_blank" rel="noopener noreferrer" className="card group block p-4 transition-colors hover:border-gold">
+                <span className="flex items-start justify-between gap-3">
+                  <span className="font-medium leading-snug">{s(r.name) ?? s(r.title)}</span>
+                  <ExternalLink size={15} className="mt-1 shrink-0 text-faint group-hover:text-gold" aria-hidden />
+                </span>
+                {s(r.note) && <span className="mt-1.5 block text-sm leading-relaxed text-muted">{s(r.note)}</span>}
+              </a>
+            ))}
+          </div>
+        </>
+      )}
+      {reading.length > 0 && (
+        <>
+          <h2 className="mb-1 mt-10 text-2xl font-medium">Further reading</h2>
+          {cats.map((cat) => (
+            <section key={cat}>
+              <p className="eyebrow mb-2 mt-5">{READING_LABEL[cat] ?? cat}</p>
+              <ul className="divide-y divide-line border-y border-line">
+                {reading.filter((r) => (s(r.category) ?? 'more') === cat).map((r, i) => {
+                  const url = s(r.url)
+                  const title = <span className="font-display text-lg leading-snug">{s(r.title)}</span>
+                  return (
+                    <li key={i} className="py-3.5">
+                      {url ? (
+                        <a href={url} target="_blank" rel="noopener noreferrer" className="hover:text-gold-soft">
+                          {title}
+                        </a>
+                      ) : (
+                        title
+                      )}
+                      <p className="mt-0.5 text-xs text-faint">{[s(r.author), s(r.publisher), s(r.year)].filter(Boolean).join(' · ')}</p>
+                      {s(r.note) && <p className="mt-1.5 text-sm leading-relaxed text-muted">{s(r.note)}</p>}
+                    </li>
+                  )
+                })}
+              </ul>
+            </section>
+          ))}
+        </>
+      )}
+    </div>
+  )
+}
+
 function Instruments() {
   const s = (v: unknown) => (typeof v === 'string' && v.trim() ? v : null)
   if (!instruments.length) return <EmptyState title="Instrument notes are on their way">The research library has not been loaded yet.</EmptyState>
@@ -237,6 +313,7 @@ export default function LearnPage() {
       <motion.div key={tab} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.25 }} role="tabpanel">
         {tab === 'talas' && <Talas />}
         {tab === 'concert' && <ConcertArc />}
+        {tab === 'listening' && <HowToListen />}
         {tab === 'instruments' && <Instruments />}
         {tab === 'glossary' && <Glossary focus={params.get('term')} />}
       </motion.div>

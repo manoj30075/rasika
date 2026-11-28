@@ -57,11 +57,11 @@ export function ArtistCard({ artist, wide }: { artist: Artist; wide?: boolean })
           <Monogram id={artist.id} name={artist.name} className="absolute inset-0 h-full w-full" textClass="text-5xl -translate-y-5" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent" />
           {fav && <span className="absolute left-3 top-3 rounded-full bg-black/45 px-2 py-1 text-[0.6rem] font-semibold uppercase tracking-widest text-[#f1d59a] backdrop-blur">Your favourite</span>}
-          <div className="absolute inset-x-0 bottom-0 p-3.5 pr-12">
-            <p className="font-display text-[1.12rem] font-medium leading-tight text-white">{artist.name}</p>
+          <div className="absolute inset-x-0 bottom-0 p-3.5 pr-14">
+            <p className="line-clamp-2 font-display text-[1.02rem] font-medium leading-tight text-white sm:text-[1.12rem]">{artist.name}</p>
             <p className="mt-1 truncate text-xs text-white/70">
               {typeLabel(artist.type)}
-              {list.length > 0 && ` · ${list.length} recordings`}
+              {list.length > 0 && ` · ${list.length} tracks`}
             </p>
           </div>
         </div>
