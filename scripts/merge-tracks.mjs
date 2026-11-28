@@ -79,6 +79,7 @@ const ARTIST_ALIASES = {
   'semmangudi-srinivasa-iyer': ['semmangudi'],
 }
 const COMPOSER_ALIASES = {
+  'pacchimiriam-adiyappa': ['pachimiriam-adiyappa'],
   'veena-kuppaiyer': ['veena-kuppayyar', 'veena-kuppier'],
   gnb: ['gn-balasubramaniam', 'g-n-balasubramaniam'],
   'subramania-bharati': ['subramania-bharathi', 'subramanya-bharati', 'subramaniya-bharathiyar', 'bharatiyar', 'subramania-bharatiyar'],
