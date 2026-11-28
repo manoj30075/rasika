@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0f0c1f" />
+    <meta name="description" content="Rasika — explore and listen to Carnatic music: artists, ragas, composers, talas and a guided listening journey." />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Rasika" />
+    <link rel="icon" type="image/svg+xml" href="/rasika/favicon.svg" />
+    <link rel="apple-touch-icon" href="/rasika/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://i.ytimg.com" crossorigin />
+    <title>Rasika — Carnatic Music</title>
+    <script>
+      try {
+        var s = JSON.parse(localStorage.getItem('rasika-prefs') || '{}');
+        if (s && s.state && s.state.theme === 'light') { document.documentElement.classList.remove('dark'); document.documentElement.classList.add('light'); }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

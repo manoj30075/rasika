@@ -1,0 +1,6 @@
+node_modules
+site
+dev-dist
+*.log
+.DS_Store
+scripts/curation/*.raw.txt

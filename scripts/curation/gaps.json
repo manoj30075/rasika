@@ -1,0 +1,523 @@
+[
+  {
+    "id": "lrt0c8s31iQ",
+    "title": "Appa Rama Bhakti",
+    "artist_ids": [
+      "neyveli-santhanagopalan"
+    ],
+    "raga_id": "pantuvarali",
+    "composer_id": "tyagaraja",
+    "tala": "Rupakam",
+    "type": "kriti",
+    "channel": "INRECO Carnatic Songs",
+    "duration": 539,
+    "yt_title": "Apparamabakthi | Neyveli Santhanagopalan | Thyagaraja Carnatic Classicals – Sri Rama Devotional Song"
+  },
+  {
+    "id": "F9b0pfXKpGQ",
+    "title": "Marugelara O Raghava",
+    "artist_ids": [
+      "neyveli-santhanagopalan"
+    ],
+    "raga_id": "jayantasri",
+    "composer_id": "tyagaraja",
+    "tala": "Adi",
+    "type": "kriti",
+    "channel": "Carnatic Ecstasy",
+    "duration": 1010,
+    "yt_title": "Neyveli Santhanagopalan- Marugelara O Raghava- Jayantashri- Adi- Thyagaraja"
+  },
+  {
+    "id": "0Zdo-3WVpqw",
+    "title": "Samajavaragamana (Live)",
+    "artist_ids": [
+      "neyveli-santhanagopalan"
+    ],
+    "raga_id": "hindolam",
+    "composer_id": "tyagaraja",
+    "tala": "Adi",
+    "type": "kriti",
+    "channel": "Neyveli Santhanagopalan - Topic",
+    "duration": 1207,
+    "yt_title": "Samajavaragamana (Live) - Neyveli Santhanagopalan"
+  },
+  {
+    "id": "M__XOvX_dbY",
+    "title": "Ragam Tanam Pallavi – Hamirkalyani",
+    "artist_ids": [
+      "neyveli-santhanagopalan"
+    ],
+    "raga_id": "hamirkalyani",
+    "composer_id": null,
+    "tala": null,
+    "type": "RTP",
+    "channel": "Anuradha Krishnan",
+    "duration": 1537,
+    "yt_title": "Neyveli Sri SanthanaGopalan - Ragam Thanam Pallavi - Hamirkalyani"
+  },
+  {
+    "id": "8ntvMNSdlHI",
+    "title": "Ganamurte",
+    "artist_ids": [
+      "neyveli-santhanagopalan"
+    ],
+    "raga_id": "ganamurti",
+    "composer_id": "tyagaraja",
+    "tala": "Adi",
+    "type": "kriti",
+    "channel": "Shruthiranjani",
+    "duration": 452,
+    "yt_title": "09 Neyveli Santhanagopalan- Gaanamoorthe- Gaanamoorthi- Thyagaraja"
+  },
+  {
+    "id": "0HMJzZJdJ8g",
+    "title": "Vocal Concert – Cleveland Thyagaraja Festival 2026",
+    "artist_ids": [
+      "neyveli-santhanagopalan"
+    ],
+    "raga_id": null,
+    "composer_id": null,
+    "tala": null,
+    "type": "concert",
+    "channel": "RagamalikaTV",
+    "duration": 2301,
+    "yt_title": "Cleveland Thyagaraja Festival 2026 | Vocal Concert | Neyveli R. Santhanagopalan"
+  },
+  {
+    "id": "C8p4kSY8Z0o",
+    "title": "Kanugontini",
+    "artist_ids": [
+      "tn-seshagopalan"
+    ],
+    "raga_id": "bilahari",
+    "composer_id": "tyagaraja",
+    "tala": "Adi",
+    "type": "kriti",
+    "channel": "Saregama Carnatic Classical",
+    "duration": 262,
+    "yt_title": "Kanugontini (Lyric Video) | T.N. Seshagopalan | Tyagaraja | Carnatic Devotional Music"
+  },
+  {
+    "id": "yU6ObZMgE68",
+    "title": "Marivere Dikkevarayya",
+    "artist_ids": [
+      "tn-seshagopalan"
+    ],
+    "raga_id": "shanmukhapriya",
+    "composer_id": "patnam-subramania-iyer",
+    "tala": null,
+    "type": "kriti",
+    "channel": "Madurai T.N.Seshagopalan",
+    "duration": 1155,
+    "yt_title": "Marivere Dikkevaraiya - Shanmukapriya - Madurai T N Seshagopalan"
+  },
+  {
+    "id": "3jbvSl0xxdw",
+    "title": "Entha Muddo Entha Sogaso",
+    "artist_ids": [
+      "tn-seshagopalan"
+    ],
+    "raga_id": "bindumalini",
+    "composer_id": "tyagaraja",
+    "tala": "Adi",
+    "type": "kriti",
+    "channel": "Madurai T.N.Seshagopalan",
+    "duration": 2180,
+    "yt_title": "Madurai T N Seshagopalan - Entha Muddo Entha Sogaso - Bindumalini - Adi - Sri Thyagarajar"
+  },
+  {
+    "id": "Y7QYnty5WH0",
+    "title": "Thillana – Hamsanandi",
+    "artist_ids": [
+      "tn-seshagopalan"
+    ],
+    "raga_id": "hamsanandi",
+    "composer_id": null,
+    "tala": null,
+    "type": "tillana",
+    "channel": "Madurai T.N.Seshagopalan",
+    "duration": 897,
+    "yt_title": "Thillana Hamsanandi - Madurai T N Seshagopalan"
+  },
+  {
+    "id": "qs7dgSp4c00",
+    "title": "Ragam Tanam Pallavi – Shankarabharanam",
+    "artist_ids": [
+      "tn-seshagopalan"
+    ],
+    "raga_id": "shankarabharanam",
+    "composer_id": null,
+    "tala": null,
+    "type": "RTP",
+    "channel": "Nagesh",
+    "duration": 3134,
+    "yt_title": "Ragam Thanam Pallavi by Madurai Sri T.N.Seshagopalan --  Shankarabharanam"
+  },
+  {
+    "id": "EOijrhzGrMY",
+    "title": "Concert with Lalgudi Jayaraman & Vellore Ramabhadran – Ernakulam, 1982",
+    "artist_ids": [
+      "tn-seshagopalan",
+      "lalgudi-jayaraman"
+    ],
+    "raga_id": null,
+    "composer_id": null,
+    "tala": null,
+    "type": "concert",
+    "channel": "Sruthilayabava",
+    "duration": 10192,
+    "yt_title": "Madurai T N Seshagopalan - Lalgudi Jayaraman - Vellore Ramabhadran - Rasikapriya - Ernakulam - 1982"
+  },
+  {
+    "id": "j-1FPDdY8sU",
+    "title": "Nagumomu Ganaleni",
+    "artist_ids": [
+      "musiri-subramania-iyer"
+    ],
+    "raga_id": "abheri",
+    "composer_id": "tyagaraja",
+    "tala": "Adi",
+    "type": "kriti",
+    "channel": "Saregama Carnatic Classical",
+    "duration": 406,
+    "yt_title": "Nagumomu Ganaleni | Musiri Subramania Iyer | Tyagaraja | Carnatic Classical Music"
+  },
+  {
+    "id": "bb8CWMfvqD0",
+    "title": "Thaye Yasodha",
+    "artist_ids": [
+      "musiri-subramania-iyer"
+    ],
+    "raga_id": "todi",
+    "composer_id": "oothukadu-venkata-kavi",
+    "tala": "Adi",
+    "type": "kriti",
+    "channel": "Saregama Carnatic Classical",
+    "duration": 425,
+    "yt_title": "Thaye Yasodha | Musiri Subramania Iyer | Oothukadu Venkatasubbier | Carnatic Classical Music"
+  },
+  {
+    "id": "9HlXP7i60Ps",
+    "title": "Thiruvadi Saranam",
+    "artist_ids": [
+      "musiri-subramania-iyer"
+    ],
+    "raga_id": "kambhoji",
+    "composer_id": "gopalakrishna-bharati",
+    "tala": "Adi",
+    "type": "kriti",
+    "channel": "Saregama Carnatic Classical",
+    "duration": 421,
+    "yt_title": "Thiruvadi Saranam | Musiri Subramania Iyer | Gopalakrishna Bharathi | Carnatic Classical Music"
+  },
+  {
+    "id": "4DCbrMUjqyo",
+    "title": "Enta Vedukondu Raghava",
+    "artist_ids": [
+      "musiri-subramania-iyer"
+    ],
+    "raga_id": "saraswatimanohari",
+    "composer_id": "tyagaraja",
+    "tala": "Adi",
+    "type": "kriti",
+    "channel": "Carnatic Ecstasy",
+    "duration": 1225,
+    "yt_title": "Enta Vedukondu Raghava- Sarasvatimanohari- Adi- Thyagaraja- Musiri Subramania Iyer"
+  },
+  {
+    "id": "Ll93uSkRYJM",
+    "title": "Janani Ninnuvina",
+    "artist_ids": [
+      "musiri-subramania-iyer"
+    ],
+    "raga_id": "reetigowla",
+    "composer_id": "subbaraya-sastri",
+    "tala": "Misra Chapu",
+    "type": "kriti",
+    "channel": "Subramanian Krishnan",
+    "duration": 1345,
+    "yt_title": "Musiri Subramania Iyer - jananI ninnuvinA - rItigauLa - subbarAya shAstri"
+  },
+  {
+    "id": "-kdvC4eFdYo",
+    "title": "Concert at Music Academy, Madras, 1959",
+    "artist_ids": [
+      "musiri-subramania-iyer"
+    ],
+    "raga_id": null,
+    "composer_id": null,
+    "tala": null,
+    "type": "concert",
+    "channel": "SRINIVAS DIXIT",
+    "duration": 10031,
+    "yt_title": "Musiri Subramania Iyer at Music Academy, Madras, 1959"
+  },
+  {
+    "id": "RNT7SEn4smQ",
+    "title": "Vatapi Ganapatim Bhaje",
+    "artist_ids": [
+      "chembai-vaidyanatha-bhagavatar"
+    ],
+    "raga_id": "hamsadhwani",
+    "composer_id": "muthuswami-dikshitar",
+    "tala": "Adi",
+    "type": "kriti",
+    "channel": "Chembai Vaidyanatha Bhagavatar",
+    "duration": 1646,
+    "yt_title": "Vathapi Ganapathim Bhaje - Hamsadhwani - Dikshitar - Chembai"
+  },
+  {
+    "id": "YEZC52UfRUg",
+    "title": "Karuna Cheyvan",
+    "artist_ids": [
+      "chembai-vaidyanatha-bhagavatar"
+    ],
+    "raga_id": "yadukulakambhoji",
+    "composer_id": "irayimman-thampi",
+    "tala": null,
+    "type": "kriti",
+    "channel": "Carnatic Classical Manorama Music",
+    "duration": 224,
+    "yt_title": "Karuna Chaivan | Yadukulakamboji | Chembai Vaidyanatha Bhagavathar"
+  },
+  {
+    "id": "CSFmM4Oeneo",
+    "title": "Pavana Guru",
+    "artist_ids": [
+      "chembai-vaidyanatha-bhagavatar"
+    ],
+    "raga_id": "hamsanandi",
+    "composer_id": "lalitha-dasar",
+    "tala": "Rupakam",
+    "type": "kriti",
+    "channel": "Carnatic Ecstasy",
+    "duration": 910,
+    "yt_title": "Chembai Vaidyanatha Bhagavathar- Pavana Guru-Hamsanandi- Rupakam- Lalithadasar"
+  },
+  {
+    "id": "BeMahoKLJzk",
+    "title": "Bala Kanakamaya",
+    "artist_ids": [
+      "chembai-vaidyanatha-bhagavatar"
+    ],
+    "raga_id": "atana",
+    "composer_id": "tyagaraja",
+    "tala": "Adi",
+    "type": "kriti",
+    "channel": "Carnatic Classical Manorama Music",
+    "duration": 627,
+    "yt_title": "Balakanakamaya | Atana | Chembai Vaidyanatha Bhagavathar"
+  },
+  {
+    "id": "LLP2_hHqJgo",
+    "title": "Rama Nee Yeda",
+    "artist_ids": [
+      "chembai-vaidyanatha-bhagavatar"
+    ],
+    "raga_id": "kharaharapriya",
+    "composer_id": "tyagaraja",
+    "tala": "Adi",
+    "type": "kriti",
+    "channel": "Carnatic Classical Manorama Music",
+    "duration": 2153,
+    "yt_title": "Ramaneeyada | Kharaharapriya | Chembai Vaidyanatha Bhagavathar"
+  },
+  {
+    "id": "iTrpLCga6Bs",
+    "title": "Concert with Lalgudi Jayaraman & Umayalpuram Sivaraman",
+    "artist_ids": [
+      "chembai-vaidyanatha-bhagavatar",
+      "lalgudi-jayaraman",
+      "umayalpuram-sivaraman"
+    ],
+    "raga_id": null,
+    "composer_id": null,
+    "tala": null,
+    "type": "concert",
+    "channel": "Carnatic Connect",
+    "duration": 11078,
+    "yt_title": "Chembai Vaidyanatha Bhagavatar - Lalgudi G Jayaraman - Umayalpuram Sivaraman - V A Sundaram"
+  },
+  {
+    "id": "PHduIV3W3Ls",
+    "title": "Yaro Ivar Yaro",
+    "artist_ids": [
+      "ms-subbulakshmi"
+    ],
+    "raga_id": "bhairavi",
+    "composer_id": "arunachala-kavi",
+    "tala": "Adi",
+    "type": "kriti",
+    "channel": "Saregama Carnatic Classical",
+    "duration": 387,
+    "yt_title": "Yaro Ivar Yaro | M.S. Subbulakshmi | Lord Rama | Arunachala Kavi | Carnatic Music | Devotional Song"
+  },
+  {
+    "id": "QsenNaPio50",
+    "title": "Yen Pallikondeer Ayya",
+    "artist_ids": [
+      "maharajapuram-santhanam"
+    ],
+    "raga_id": "mohanam",
+    "composer_id": "arunachala-kavi",
+    "tala": "Adi",
+    "type": "kriti",
+    "channel": "INRECO Carnatic Songs",
+    "duration": 421,
+    "yt_title": "Yen Palli Kondeer 💤 | Maharajapuram Santhanam | Mohanam Raga | Arunachala Kavirayar | Carnatic Vocal"
+  },
+  {
+    "id": "j4xgcrs0yuE",
+    "title": "Ramanukku Mannan Mudi",
+    "artist_ids": [
+      "kv-narayanaswamy"
+    ],
+    "raga_id": "hindolam",
+    "composer_id": "arunachala-kavi",
+    "tala": "Adi",
+    "type": "kriti",
+    "channel": "Sangeetha Rasika",
+    "duration": 889,
+    "yt_title": "KV Narayanaswamy - rAmanukku mannan mudi - hindOLam - aruNAcala kavi"
+  },
+  {
+    "id": "-Ln5lefMpkA",
+    "title": "Govardhana Giridhara",
+    "artist_ids": [
+      "vignesh-ishwar"
+    ],
+    "raga_id": "darbarikanada",
+    "composer_id": "narayana-tirtha",
+    "tala": null,
+    "type": "other",
+    "channel": "Adorable India",
+    "duration": 357,
+    "yt_title": "Govardhana Giridhara | Vignesh Ishwar | Darbari Kanada | Lord Krishna Devotional Song"
+  },
+  {
+    "id": "5tbVnSg8Cxg",
+    "title": "Krishnam Kalaya Sakhi",
+    "artist_ids": [
+      "malladi-brothers"
+    ],
+    "raga_id": "mukhari",
+    "composer_id": "narayana-tirtha",
+    "tala": "Adi",
+    "type": "other",
+    "channel": "Nadham Carnatic Classical",
+    "duration": 275,
+    "yt_title": "Krishnam Kalaya | Malladi Brothers | Narayana Teertha Tharangam |"
+  },
+  {
+    "id": "8_aj3nEC18U",
+    "title": "Ye Teeruga Nanu",
+    "artist_ids": [
+      "m-balamuralikrishna"
+    ],
+    "raga_id": "nadanamakriya",
+    "composer_id": "bhadrachala-ramadasu",
+    "tala": "Adi",
+    "type": "kriti",
+    "channel": "Saregama Carnatic Classical",
+    "duration": 389,
+    "yt_title": "Ye Teeruga Nanu | Dr. M. Balamuralikrishna | Badrachala Ramadasu | Shree Ram Bhajan | Carnatic Music"
+  },
+  {
+    "id": "4y55A8X1xpo",
+    "title": "Ravayya Bhadrachala Rama",
+    "artist_ids": [
+      "malladi-brothers"
+    ],
+    "raga_id": "anandabhairavi",
+    "composer_id": "bhadrachala-ramadasu",
+    "tala": "Adi",
+    "type": "kriti",
+    "channel": "Malladi Brothers Official",
+    "duration": 388,
+    "yt_title": "Ravayya Bhadrachala Rama | Anandabhairavi | Ramadasu | Adi Talam | Malladi Brothers"
+  },
+  {
+    "id": "cr63nowhN_U",
+    "title": "Sriman Narayana",
+    "artist_ids": [
+      "ms-subbulakshmi"
+    ],
+    "raga_id": "bowli",
+    "composer_id": "annamacharya",
+    "tala": "Adi",
+    "type": "kriti",
+    "channel": "Saregama Carnatic Classical",
+    "duration": 279,
+    "yt_title": "Shriman Narayana with Lyrics by MS Subbalakshmi | Annamacharya Keerthis"
+  },
+  {
+    "id": "moFpplucFi8",
+    "title": "Vinaro Bhagyamu",
+    "artist_ids": [
+      "sudha-ragunathan"
+    ],
+    "raga_id": "suddhadhanyasi",
+    "composer_id": "annamacharya",
+    "tala": "Adi",
+    "type": "kriti",
+    "channel": "INRECO Carnatic Songs",
+    "duration": 471,
+    "yt_title": "Vinaro Bhagyamu – Talapakka Sri Annamacharya Kritis | Sudha Ragunathan | Suddha Dhanyasi, Adi"
+  },
+  {
+    "id": "Jaxp1JuIymU",
+    "title": "Sabhapatikku Veru Deivam",
+    "artist_ids": [
+      "vignesh-ishwar"
+    ],
+    "raga_id": "abhogi",
+    "composer_id": "gopalakrishna-bharati",
+    "tala": "Rupakam",
+    "type": "kriti",
+    "channel": "Kalpanaswaram Carnatic Music Channel",
+    "duration": 648,
+    "yt_title": "Sabhapatikku Veru Deivam / Abhogi / Rupakam / Gopalakrishna Bharathi /  Vignesh Ishwar"
+  },
+  {
+    "id": "O2mnHzvQfi8",
+    "title": "Sri Lakshmi Varaham",
+    "artist_ids": [
+      "sanjay-subrahmanyan"
+    ],
+    "raga_id": "abhogi",
+    "composer_id": "muthuswami-dikshitar",
+    "tala": "Adi",
+    "type": "kriti",
+    "channel": "Saregama Carnatic Classical",
+    "duration": 916,
+    "yt_title": "Sri Lakshmi Varaham | Sanjay Subrahmanyan | Muthuswami Dikshitar | Carnatic Classical Music"
+  },
+  {
+    "id": "ReIBUys0LfM",
+    "title": "Na Jeevadhara",
+    "artist_ids": [
+      "ramakrishnan-murthy"
+    ],
+    "raga_id": "bilahari",
+    "composer_id": "tyagaraja",
+    "tala": "Adi",
+    "type": "kriti",
+    "channel": "Bhaskaran Shivaraman",
+    "duration": 1424,
+    "yt_title": "Ramakrishnan Murthy  - nA jeevAdhAra  -bilahari  Adi – tyAgarAja"
+  },
+  {
+    "id": "FE3HAY4ZnwI",
+    "title": "Sri Balasubramanya",
+    "artist_ids": [
+      "semmangudi-srinivasa-iyer"
+    ],
+    "raga_id": "bilahari",
+    "composer_id": "muthuswami-dikshitar",
+    "tala": "Misra Chapu",
+    "type": "kriti",
+    "channel": "Maxworth Consumer Product Private Limited",
+    "duration": 954,
+    "yt_title": "Semmangudi Srinivasa Iyer - Sri Balasubramanya - Bilahari"
+  }
+]

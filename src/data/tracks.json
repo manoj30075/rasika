@@ -1,0 +1,8024 @@
+[
+ {
+  "id": "LAFdCapORjQ",
+  "title": "Krishna Nee Begane Baro",
+  "artist_ids": [
+   "bombay-jayashri"
+  ],
+  "raga_id": "yamunakalyani",
+  "composer_id": "vyasatirtha",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "INRECO Carnatic Songs",
+  "duration": 343
+ },
+ {
+  "id": "YreFpUMuo50",
+  "title": "Narayana Ninna Namada Smarane",
+  "artist_ids": [
+   "bombay-jayashri"
+  ],
+  "raga_id": "shuddhadhanyasi",
+  "composer_id": "purandara-dasa",
+  "tala": "Khanda Chapu",
+  "type": "kriti",
+  "channel": "INRECO Tamil Film Evergreen Nostalgic Songs",
+  "duration": 395
+ },
+ {
+  "id": "cZ5cvqB67Pg",
+  "title": "Mokshamu Galada",
+  "artist_ids": [
+   "bombay-jayashri"
+  ],
+  "raga_id": "saramati",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 446
+ },
+ {
+  "id": "3vJsX6PE460",
+  "title": "Divakara Tanujam (Navagraha Kriti)",
+  "artist_ids": [
+   "bombay-jayashri"
+  ],
+  "raga_id": "yadukulakambhoji",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Bombay Jayashri Ramnath",
+  "duration": 324
+ },
+ {
+  "id": "q7BA0jIW7f8",
+  "title": "Jagadodharana",
+  "artist_ids": [
+   "bombay-jayashri"
+  ],
+  "raga_id": "kapi",
+  "composer_id": "purandara-dasa",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 529
+ },
+ {
+  "id": "8AJgw0HyKW8",
+  "title": "Kamakshi Loka Sakshini",
+  "artist_ids": [
+   "bombay-jayashri"
+  ],
+  "raga_id": "madhyamavati",
+  "composer_id": "syama-sastri",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Bombay Jayashri Ramnath",
+  "duration": 308
+ },
+ {
+  "id": "KJEG2IpSMjo",
+  "title": "Ragam Tanam Pallavi - Varali",
+  "artist_ids": [
+   "bombay-jayashri"
+  ],
+  "raga_id": "varali",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Bombay Jayashree - Topic",
+  "duration": 1843
+ },
+ {
+  "id": "dKqLEhFf6Cg",
+  "title": "Thillana in Sindhu Bhairavi",
+  "artist_ids": [
+   "bombay-jayashri"
+  ],
+  "raga_id": "sindhubhairavi",
+  "composer_id": null,
+  "tala": null,
+  "type": "tillana",
+  "channel": "BhoomijaTrust",
+  "duration": 234
+ },
+ {
+  "id": "ajbkiQk96c4",
+  "title": "Bombay Jayashri - Vocal Concert, Spring Music Festival 2017",
+  "artist_ids": [
+   "bombay-jayashri"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Sri Rama Lalitha Kala Mandira",
+  "duration": 11484
+ },
+ {
+  "id": "beJXJVwD3v4",
+  "title": "Marathi Abhang in Chandrakauns",
+  "artist_ids": [
+   "ranjani-gayatri"
+  ],
+  "raga_id": "chandrakauns",
+  "composer_id": null,
+  "tala": null,
+  "type": "abhang",
+  "channel": "darbarfestival",
+  "duration": 332
+ },
+ {
+  "id": "o9EnI9Qpsd4",
+  "title": "Abhang in Bhimplas",
+  "artist_ids": [
+   "ranjani-gayatri"
+  ],
+  "raga_id": "bhimpalasi",
+  "composer_id": null,
+  "tala": null,
+  "type": "abhang",
+  "channel": "Ranjani - Gayatri",
+  "duration": 486
+ },
+ {
+  "id": "BFzaSboXWOQ",
+  "title": "Ragam Tanam Pallavi - Vasantha (Tisra Ata, dwi nadai)",
+  "artist_ids": [
+   "ranjani-gayatri"
+  ],
+  "raga_id": "vasantha",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Ranjani - Gayatri",
+  "duration": 2632
+ },
+ {
+  "id": "r-mMicNsCm0",
+  "title": "Endaro Mahanubhavulu",
+  "artist_ids": [
+   "ranjani-gayatri"
+  ],
+  "raga_id": "sri",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "darbarfestival",
+  "duration": 809
+ },
+ {
+  "id": "2QPxxoojoVs",
+  "title": "Nagumomu Ganaleni",
+  "artist_ids": [
+   "ranjani-gayatri"
+  ],
+  "raga_id": "abheri",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "darbarfestival",
+  "duration": 2555
+ },
+ {
+  "id": "_W8Kql637gY",
+  "title": "Sadhinchene O Manasa",
+  "artist_ids": [
+   "ranjani-gayatri"
+  ],
+  "raga_id": "arabhi",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "darbarfestival",
+  "duration": 1056
+ },
+ {
+  "id": "-EFsuxs5dA8",
+  "title": "Ramanatham Bhajeham",
+  "artist_ids": [
+   "ranjani-gayatri"
+  ],
+  "raga_id": "pantuvarali",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Ranjani - Gayatri",
+  "duration": 468
+ },
+ {
+  "id": "CFXcY1rqI6g",
+  "title": "Lalithe Sri Pravriddhe",
+  "artist_ids": [
+   "ranjani-gayatri"
+  ],
+  "raga_id": "bhairavi",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Ranjani - Gayatri",
+  "duration": 3547
+ },
+ {
+  "id": "RWRjczWJyVY",
+  "title": "Viruttam and Chidambaram Pogamal",
+  "artist_ids": [
+   "ranjani-gayatri"
+  ],
+  "raga_id": null,
+  "composer_id": "gopalakrishna-bharati",
+  "tala": null,
+  "type": "viruttam",
+  "channel": "Ranjani - Gayatri",
+  "duration": 575
+ },
+ {
+  "id": "ZlwkIxaBoNc",
+  "title": "Ranjani-Gayatri - MGM Margazhi Season Live Concert 2020",
+  "artist_ids": [
+   "ranjani-gayatri"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Ranjani - Gayatri",
+  "duration": 8379
+ },
+ {
+  "id": "wTfbffPmnmc",
+  "title": "Maadu Meikkum Kanne",
+  "artist_ids": [
+   "aruna-sairam"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "other",
+  "channel": "Aruna Sairam",
+  "duration": 420
+ },
+ {
+  "id": "Sjg5-2etoZ8",
+  "title": "Kalinga Nartana Tillana",
+  "artist_ids": [
+   "aruna-sairam"
+  ],
+  "raga_id": "gambhiranata",
+  "composer_id": "oothukadu-venkata-kavi",
+  "tala": "Adi",
+  "type": "tillana",
+  "channel": "darbarfestival",
+  "duration": 412
+ },
+ {
+  "id": "RV0uwW56mxU",
+  "title": "Teertha Vitthala Kshetra Vitthala",
+  "artist_ids": [
+   "aruna-sairam"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "abhang",
+  "channel": "darbarfestival",
+  "duration": 562
+ },
+ {
+  "id": "EWChYAs-keI",
+  "title": "Majhe Maher Pandhari",
+  "artist_ids": [
+   "aruna-sairam"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "abhang",
+  "channel": "Aruna Sairam",
+  "duration": 565
+ },
+ {
+  "id": "sLHgrlGMJCU",
+  "title": "Vishamakara Kannan",
+  "artist_ids": [
+   "aruna-sairam"
+  ],
+  "raga_id": null,
+  "composer_id": "oothukadu-venkata-kavi",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Aruna Sairam",
+  "duration": 246
+ },
+ {
+  "id": "ZsGcM2ahsU0",
+  "title": "Vatapi Ganapatim",
+  "artist_ids": [
+   "aruna-sairam"
+  ],
+  "raga_id": "hamsadhwani",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Aruna Sairam",
+  "duration": 376
+ },
+ {
+  "id": "QjAvGZIXuG0",
+  "title": "Subrahmanyena Rakshitoham",
+  "artist_ids": [
+   "aruna-sairam"
+  ],
+  "raga_id": "shuddhadhanyasi",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Aruna Sairam",
+  "duration": 689
+ },
+ {
+  "id": "Z2noUVoWG78",
+  "title": "Bantureethi Kolu",
+  "artist_ids": [
+   "aruna-sairam"
+  ],
+  "raga_id": "hamsanadam",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Aruna Sairam",
+  "duration": 310
+ },
+ {
+  "id": "jWfX8cS6Fc8",
+  "title": "Aruna Sairam - Carnatic Vocal Concert 2016 (Bharatiya Samagana Sabha)",
+  "artist_ids": [
+   "aruna-sairam"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Bharatiya Samagana Sabha",
+  "duration": 10045
+ },
+ {
+  "id": "DQn-_LlqmjQ",
+  "title": "Abhishek Raghuram - MadRasana Full Concert",
+  "artist_ids": [
+   "abhishek-raghuram"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "MadRasana Official",
+  "duration": 8445
+ },
+ {
+  "id": "WV6OF0XMIjg",
+  "title": "Arunachalanatham",
+  "artist_ids": [
+   "abhishek-raghuram"
+  ],
+  "raga_id": "saranga",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "MadRasana Official",
+  "duration": 645
+ },
+ {
+  "id": "ERht5UqsVyk",
+  "title": "Mokshamu Galada",
+  "artist_ids": [
+   "abhishek-raghuram"
+  ],
+  "raga_id": "saramati",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "AbhishekRaghuram",
+  "duration": 718
+ },
+ {
+  "id": "Xzsp4py44e0",
+  "title": "Seetamma Mayamma",
+  "artist_ids": [
+   "abhishek-raghuram"
+  ],
+  "raga_id": "vasantha",
+  "composer_id": "tyagaraja",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "AbhishekRaghuram",
+  "duration": 2399
+ },
+ {
+  "id": "e3qsiVLCwr8",
+  "title": "Ananda Natana Prakasam",
+  "artist_ids": [
+   "abhishek-raghuram"
+  ],
+  "raga_id": "kedaram",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "AbhishekRaghuram",
+  "duration": 719
+ },
+ {
+  "id": "prOiqzGzC_w",
+  "title": "Kaligiyunte Gada",
+  "artist_ids": [
+   "abhishek-raghuram"
+  ],
+  "raga_id": "keeravani",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Subramanian Krishnan",
+  "duration": 5006
+ },
+ {
+  "id": "paorBWaPxYw",
+  "title": "Un Padamalarinai",
+  "artist_ids": [
+   "abhishek-raghuram"
+  ],
+  "raga_id": "kalyani",
+  "composer_id": "ambujam-krishna",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Suswara Lahari Archive of Rare Carnatic Recordings",
+  "duration": 1610
+ },
+ {
+  "id": "Xek1vsVFaNU",
+  "title": "Ragam Tanam Pallavi - Mohanam",
+  "artist_ids": [
+   "abhishek-raghuram"
+  ],
+  "raga_id": "mohanam",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Mumbai Carnatic Music",
+  "duration": 3564
+ },
+ {
+  "id": "I0ZACsNA_Mo",
+  "title": "Ninnuvina (Reetigowla)",
+  "artist_ids": [
+   "abhishek-raghuram"
+  ],
+  "raga_id": "reetigowla",
+  "composer_id": null,
+  "tala": null,
+  "type": "kriti",
+  "channel": "Carnatic World",
+  "duration": 1065
+ },
+ {
+  "id": "fiKxs0KTVus",
+  "title": "Ramakrishnan Murthy - MadRasana Full Concert (RTP in Kalavati)",
+  "artist_ids": [
+   "ramakrishnan-murthy"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "MadRasana Official",
+  "duration": 7620
+ },
+ {
+  "id": "XucHBCJSZOM",
+  "title": "Vazhi Maraittirukkude",
+  "artist_ids": [
+   "ramakrishnan-murthy"
+  ],
+  "raga_id": "natakurinji",
+  "composer_id": "gopalakrishna-bharati",
+  "tala": null,
+  "type": "kriti",
+  "channel": "MadRasana Official",
+  "duration": 306
+ },
+ {
+  "id": "H_I3x69SNnc",
+  "title": "Bhavayami Raghuramam",
+  "artist_ids": [
+   "ramakrishnan-murthy"
+  ],
+  "raga_id": "ragamalika",
+  "composer_id": "swati-tirunal",
+  "tala": "Tisra Eka",
+  "type": "kriti",
+  "channel": "MadRasana Official",
+  "duration": 2259
+ },
+ {
+  "id": "6SihjaJ9BWY",
+  "title": "Sri Viswanatham Bhajeham",
+  "artist_ids": [
+   "ramakrishnan-murthy"
+  ],
+  "raga_id": "ragamalika",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "First Edition Arts Channel",
+  "duration": 1054
+ },
+ {
+  "id": "MAidNSvDTVw",
+  "title": "Ragam Tanam in Bhairavi (RTP Part 1)",
+  "artist_ids": [
+   "ramakrishnan-murthy"
+  ],
+  "raga_id": "bhairavi",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "First Edition Arts Channel",
+  "duration": 2662
+ },
+ {
+  "id": "35HYPuEgUIY",
+  "title": "Kaddanu Variki",
+  "artist_ids": [
+   "ramakrishnan-murthy"
+  ],
+  "raga_id": "todi",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Subramanian Krishnan",
+  "duration": 3288
+ },
+ {
+  "id": "SmsTpElOmZg",
+  "title": "Mamava Meenakshi",
+  "artist_ids": [
+   "ramakrishnan-murthy"
+  ],
+  "raga_id": "varali",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "Subramanian Krishnan",
+  "duration": 2564
+ },
+ {
+  "id": "FKl9Ois3fqE",
+  "title": "Akshayalinga Vibho",
+  "artist_ids": [
+   "ramakrishnan-murthy"
+  ],
+  "raga_id": "shankarabharanam",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "Carnatic World",
+  "duration": 4196
+ },
+ {
+  "id": "oRD0heAAySQ",
+  "title": "Thillana in Paras",
+  "artist_ids": [
+   "ramakrishnan-murthy"
+  ],
+  "raga_id": "paras",
+  "composer_id": null,
+  "tala": null,
+  "type": "tillana",
+  "channel": "First Edition Arts Channel",
+  "duration": 330
+ },
+ {
+  "id": "lL719S81FS0",
+  "title": "Brahmam Okate",
+  "artist_ids": [
+   "sudha-ragunathan"
+  ],
+  "raga_id": "bowli",
+  "composer_id": "annamacharya",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Amutham Music",
+  "duration": 373
+ },
+ {
+  "id": "0MeDpZhQq_I",
+  "title": "Kurai Onrum Illai",
+  "artist_ids": [
+   "sudha-ragunathan"
+  ],
+  "raga_id": "ragamalika",
+  "composer_id": "c-rajagopalachari",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sudha Ragunathan - Topic",
+  "duration": 372
+ },
+ {
+  "id": "gDtpezj5mIE",
+  "title": "Tyagaraja Kriti in Jaganmohini",
+  "artist_ids": [
+   "sudha-ragunathan"
+  ],
+  "raga_id": "jaganmohini",
+  "composer_id": "tyagaraja",
+  "tala": null,
+  "type": "kriti",
+  "channel": "darbarfestival",
+  "duration": 805
+ },
+ {
+  "id": "0nGSa9eV4ow",
+  "title": "Adamodi Galade",
+  "artist_ids": [
+   "sudha-ragunathan"
+  ],
+  "raga_id": "charukesi",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "INRECO Carnatic Songs",
+  "duration": 858
+ },
+ {
+  "id": "a1q7nkzTvr4",
+  "title": "Ragam Tanam Pallavi - Latangi and Ragamalika (Live)",
+  "artist_ids": [
+   "sudha-ragunathan"
+  ],
+  "raga_id": "latangi",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Sudha Ragunathan - Topic",
+  "duration": 3118
+ },
+ {
+  "id": "Hpc_RRmhUL0",
+  "title": "Sudha Ragunathan - MadRasana Virtual Festival Full Concert",
+  "artist_ids": [
+   "sudha-ragunathan"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "MadRasana Official",
+  "duration": 6779
+ },
+ {
+  "id": "3uyWMs7Rot0",
+  "title": "Sikkil Gurucharan - MadRasana Full Concert",
+  "artist_ids": [
+   "sikkil-gurucharan"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "MadRasana Official",
+  "duration": 8772
+ },
+ {
+  "id": "Exj554wj1Ek",
+  "title": "Dudukugala Nanne",
+  "artist_ids": [
+   "sikkil-gurucharan"
+  ],
+  "raga_id": "gaula",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sikkil Gurucharan - Topic",
+  "duration": 1043
+ },
+ {
+  "id": "cG2AGtb6Xo8",
+  "title": "Sivakamasundari",
+  "artist_ids": [
+   "sikkil-gurucharan"
+  ],
+  "raga_id": "mukhari",
+  "composer_id": "papanasam-sivan",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sikkil Gurucharan - Topic",
+  "duration": 1140
+ },
+ {
+  "id": "pAxrgJF-wfM",
+  "title": "Ksheera Sagara Sayana",
+  "artist_ids": [
+   "sikkil-gurucharan"
+  ],
+  "raga_id": "devagandhari",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sikkil Gurucharan - Topic",
+  "duration": 470
+ },
+ {
+  "id": "e7CbkzuOk8g",
+  "title": "Chittam Irangadenaiyya",
+  "artist_ids": [
+   "sikkil-gurucharan"
+  ],
+  "raga_id": "sahana",
+  "composer_id": "papanasam-sivan",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Subramanian Krishnan",
+  "duration": 860
+ },
+ {
+  "id": "qXhnswYyBWg",
+  "title": "Sankari Neeve",
+  "artist_ids": [
+   "sikkil-gurucharan"
+  ],
+  "raga_id": "begada",
+  "composer_id": "subbaraya-sastri",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Subramanian Krishnan",
+  "duration": 1510
+ },
+ {
+  "id": "Suo1Z0ixDCo",
+  "title": "Kunnakudi Balamuralikrishna - MadRasana Festival Full Concert",
+  "artist_ids": [
+   "kunnakudi-m-balamuralikrishna"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "MadRasana Official",
+  "duration": 6051
+ },
+ {
+  "id": "peksT8uggis",
+  "title": "Jagadeesa",
+  "artist_ids": [
+   "kunnakudi-m-balamuralikrishna"
+  ],
+  "raga_id": "nadanamakriya",
+  "composer_id": "swati-tirunal",
+  "tala": null,
+  "type": "kriti",
+  "channel": "MadRasana Official",
+  "duration": 313
+ },
+ {
+  "id": "PUvuRDHs7W8",
+  "title": "Nagumomu Ganaleni",
+  "artist_ids": [
+   "kunnakudi-m-balamuralikrishna"
+  ],
+  "raga_id": "abheri",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1215
+ },
+ {
+  "id": "bq4d8FofUaw",
+  "title": "Meenakshi Memudam Dehi",
+  "artist_ids": [
+   "kunnakudi-m-balamuralikrishna"
+  ],
+  "raga_id": "purvikalyani",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1895
+ },
+ {
+  "id": "BuNYOqDNUR0",
+  "title": "Janani Ninnuvina",
+  "artist_ids": [
+   "kunnakudi-m-balamuralikrishna"
+  ],
+  "raga_id": "reetigowla",
+  "composer_id": "subbaraya-sastri",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 745
+ },
+ {
+  "id": "BS5Mc-voJiw",
+  "title": "Jagadanandakaraka",
+  "artist_ids": [
+   "s-sowmya"
+  ],
+  "raga_id": "nata",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "INRECO Carnatic Songs",
+  "duration": 645
+ },
+ {
+  "id": "k27df4ADxHg",
+  "title": "Pakkala Nilabadi",
+  "artist_ids": [
+   "s-sowmya"
+  ],
+  "raga_id": "kharaharapriya",
+  "composer_id": "tyagaraja",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "INRECO Carnatic Songs",
+  "duration": 1146
+ },
+ {
+  "id": "K9lQYS_MXWs",
+  "title": "Elara Sri Krishna",
+  "artist_ids": [
+   "s-sowmya"
+  ],
+  "raga_id": "kambhoji",
+  "composer_id": "tyagaraja",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Subramanian Krishnan",
+  "duration": 1810
+ },
+ {
+  "id": "CD1af3vrSFg",
+  "title": "Balavinave (Padam)",
+  "artist_ids": [
+   "s-sowmya"
+  ],
+  "raga_id": "kambhoji",
+  "composer_id": "kshetrayya",
+  "tala": "Tisra Triputa",
+  "type": "padam",
+  "channel": "Music Today",
+  "duration": 629
+ },
+ {
+  "id": "vFq0EpSvCWQ",
+  "title": "Vaddane Varu",
+  "artist_ids": [
+   "s-sowmya"
+  ],
+  "raga_id": "shanmukhapriya",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Suswara Lahari Archive of Rare Carnatic Recordings",
+  "duration": 1650
+ },
+ {
+  "id": "420jqXqIBRM",
+  "title": "S. Sowmya - Vocal Concert (1997)",
+  "artist_ids": [
+   "s-sowmya"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Mudhra Bhaskar",
+  "duration": 7797
+ },
+ {
+  "id": "DbKJx0GXlLg",
+  "title": "N. Vijay Siva - Live at IFAASD",
+  "artist_ids": [
+   "vijay-siva"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "N Vijay Siva",
+  "duration": 9593
+ },
+ {
+  "id": "I2wHnWQTNsE",
+  "title": "Divakara Tanujam",
+  "artist_ids": [
+   "vijay-siva"
+  ],
+  "raga_id": "yadukulakambhoji",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": null,
+  "type": "kriti",
+  "channel": "N Vijay Siva",
+  "duration": 513
+ },
+ {
+  "id": "_DgrZwujP9o",
+  "title": "Birana Varalichi",
+  "artist_ids": [
+   "vijay-siva"
+  ],
+  "raga_id": "kalyani",
+  "composer_id": "syama-sastri",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "N Vijay Siva",
+  "duration": 1232
+ },
+ {
+  "id": "Isz7nydQeGg",
+  "title": "Meenalochana Brova",
+  "artist_ids": [
+   "vijay-siva"
+  ],
+  "raga_id": "dhanyasi",
+  "composer_id": "syama-sastri",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "N Vijay Siva",
+  "duration": 1046
+ },
+ {
+  "id": "Cn9uqRic8IA",
+  "title": "Muripemu Galige Gada",
+  "artist_ids": [
+   "vijay-siva"
+  ],
+  "raga_id": "mukhari",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 1203
+ },
+ {
+  "id": "DwXFgkoVYwo",
+  "title": "Jnana Sabhaiyil",
+  "artist_ids": [
+   "vijay-siva"
+  ],
+  "raga_id": null,
+  "composer_id": "papanasam-sivan",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 607
+ },
+ {
+  "id": "znK02GTt0fQ",
+  "title": "Nithyasree Mahadevan - The Concert (Full Concert)",
+  "artist_ids": [
+   "nithyasree-mahadevan"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Amutham Music Videos",
+  "duration": 6688
+ },
+ {
+  "id": "8UO1_wgWoUY",
+  "title": "Nidhi Chala Sukhama",
+  "artist_ids": [
+   "nithyasree-mahadevan"
+  ],
+  "raga_id": "kalyani",
+  "composer_id": "tyagaraja",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "Music Today",
+  "duration": 1449
+ },
+ {
+  "id": "AZ1Xjwt2xVk",
+  "title": "Endaro Mahanubhavulu",
+  "artist_ids": [
+   "nithyasree-mahadevan"
+  ],
+  "raga_id": "sri",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Nithyasree - Topic",
+  "duration": 731
+ },
+ {
+  "id": "emLPiysuwyU",
+  "title": "Devi Neeye Thunai",
+  "artist_ids": [
+   "nithyasree-mahadevan"
+  ],
+  "raga_id": "keeravani",
+  "composer_id": "papanasam-sivan",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "sadAvidyAnusamhati",
+  "duration": 2590
+ },
+ {
+  "id": "bYf3aVjWtHY",
+  "title": "Kapali",
+  "artist_ids": [
+   "nithyasree-mahadevan"
+  ],
+  "raga_id": "mohanam",
+  "composer_id": "papanasam-sivan",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "sadAvidyAnusamhati",
+  "duration": 1104
+ },
+ {
+  "id": "D7Hgcu3CLCo",
+  "title": "Ragam Tanam Pallavi - Shubhapantuvarali",
+  "artist_ids": [
+   "nithyasree-mahadevan"
+  ],
+  "raga_id": "shubhapantuvarali",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Gopalam Karamchedu",
+  "duration": 1291
+ },
+ {
+  "id": "pQ--fSi-YxA",
+  "title": "P. Unnikrishnan - Nishagandhi Festival 2014 Concert",
+  "artist_ids": [
+   "p-unnikrishnan"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Kerala Tourism",
+  "duration": 6407
+ },
+ {
+  "id": "20D5nSY4j7I",
+  "title": "Raga Sudha Rasa",
+  "artist_ids": [
+   "p-unnikrishnan"
+  ],
+  "raga_id": "andolika",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "INRECO Carnatic Songs",
+  "duration": 431
+ },
+ {
+  "id": "yhcIQcUJW7A",
+  "title": "Seshachala Nayakam",
+  "artist_ids": [
+   "p-unnikrishnan"
+  ],
+  "raga_id": "varali",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1350
+ },
+ {
+  "id": "Qy2C1TAv1jk",
+  "title": "Ragam Tanam Pallavi - Keeravani",
+  "artist_ids": [
+   "p-unnikrishnan"
+  ],
+  "raga_id": "keeravani",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1515
+ },
+ {
+  "id": "gAl7RlgsbsU",
+  "title": "Brova Barama",
+  "artist_ids": [
+   "p-unnikrishnan"
+  ],
+  "raga_id": "bahudari",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Swara Rāga Sudhāmrutham",
+  "duration": 642
+ },
+ {
+  "id": "qjpQGmeOr_k",
+  "title": "Neelakantham Bhajeham",
+  "artist_ids": [
+   "p-unnikrishnan"
+  ],
+  "raga_id": "kedaragowla",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Suswara Lahari Archive of Rare Carnatic Recordings",
+  "duration": 1135
+ },
+ {
+  "id": "KkvNvpZS77U",
+  "title": "Trichur Brothers - Live at Krishna Gana Sabha, Margazhi 2024",
+  "artist_ids": [
+   "trichur-brothers"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Trichur Brothers",
+  "duration": 8309
+ },
+ {
+  "id": "L82sJpEgVOc",
+  "title": "Endaro Mahanubhavulu",
+  "artist_ids": [
+   "trichur-brothers"
+  ],
+  "raga_id": "sri",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Trichur Brothers",
+  "duration": 851
+ },
+ {
+  "id": "i6tSNRNfCyo",
+  "title": "Akhilandeshwari",
+  "artist_ids": [
+   "trichur-brothers"
+  ],
+  "raga_id": "dwijavanti",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Trichur Brothers",
+  "duration": 1054
+ },
+ {
+  "id": "JvGO89-ROew",
+  "title": "Ragam Tanam Pallavi in 24 Ragas",
+  "artist_ids": [
+   "trichur-brothers"
+  ],
+  "raga_id": "ragamalika",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Trichur Brothers",
+  "duration": 1830
+ },
+ {
+  "id": "EMlLTc0qX58",
+  "title": "Mathe Malayadhwaja (Daru Varnam)",
+  "artist_ids": [
+   "trichur-brothers"
+  ],
+  "raga_id": "khamas",
+  "composer_id": "muthiah-bhagavathar",
+  "tala": "Adi",
+  "type": "varnam",
+  "channel": "Sri Sathya Sai Official",
+  "duration": 441
+ },
+ {
+  "id": "2BLGWhcAVjY",
+  "title": "Kripaya Palaya Shaure",
+  "artist_ids": [
+   "trichur-brothers"
+  ],
+  "raga_id": "charukesi",
+  "composer_id": "swati-tirunal",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "Trichur Brothers",
+  "duration": 3923
+ },
+ {
+  "id": "KmVPTC0IYwA",
+  "title": "Malladi Brothers - MadRasana Festival Full Concert",
+  "artist_ids": [
+   "malladi-brothers"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "MadRasana Official",
+  "duration": 8982
+ },
+ {
+  "id": "VJaJsNi8D9Y",
+  "title": "Mohana Rama",
+  "artist_ids": [
+   "malladi-brothers"
+  ],
+  "raga_id": "mohanam",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Malladi Brothers Official",
+  "duration": 4188
+ },
+ {
+  "id": "pW1qssdqBtY",
+  "title": "Mamava Meenakshi",
+  "artist_ids": [
+   "malladi-brothers"
+  ],
+  "raga_id": "varali",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "Malladi Brothers Official",
+  "duration": 1414
+ },
+ {
+  "id": "iP39fT7mgJ4",
+  "title": "Sadhinchane (Pancharatna Kriti)",
+  "artist_ids": [
+   "malladi-brothers"
+  ],
+  "raga_id": "arabhi",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Music Today",
+  "duration": 495
+ },
+ {
+  "id": "5-H8zb3iaNA",
+  "title": "Rama Neevadukonduvo",
+  "artist_ids": [
+   "malladi-brothers"
+  ],
+  "raga_id": "kalyani",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Subramanian Krishnan",
+  "duration": 2094
+ },
+ {
+  "id": "xjF5gm1Z1TE",
+  "title": "Annamacharya Kriti in Dwijavanti",
+  "artist_ids": [
+   "malladi-brothers"
+  ],
+  "raga_id": "dwijavanti",
+  "composer_id": "annamacharya",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Malladi Brothers Official",
+  "duration": 423
+ },
+ {
+  "id": "o_q3v-T0CPw",
+  "title": "Amrutha Venkatesh - MadRasana Festival Full Concert (RTP in Varamu)",
+  "artist_ids": [
+   "amrutha-venkatesh"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "MadRasana Official",
+  "duration": 8361
+ },
+ {
+  "id": "Kb0fREsg1Kc",
+  "title": "Evari Mata",
+  "artist_ids": [
+   "amrutha-venkatesh"
+  ],
+  "raga_id": "kambhoji",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Subramanian Krishnan",
+  "duration": 3823
+ },
+ {
+  "id": "vmCSifPgjXA",
+  "title": "Kamalamba Samrakshatu Mam (Navavarana Kriti)",
+  "artist_ids": [
+   "amrutha-venkatesh"
+  ],
+  "raga_id": "anandabhairavi",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "Amrutha Venkatesh",
+  "duration": 478
+ },
+ {
+  "id": "ACKuJtgbWaM",
+  "title": "Reena Madanuta",
+  "artist_ids": [
+   "amrutha-venkatesh"
+  ],
+  "raga_id": "behag",
+  "composer_id": "swati-tirunal",
+  "tala": null,
+  "type": "kriti",
+  "channel": "musiquebox",
+  "duration": 1024
+ },
+ {
+  "id": "Bll_-e7QLWw",
+  "title": "Desh Thillana",
+  "artist_ids": [
+   "amrutha-venkatesh"
+  ],
+  "raga_id": "desh",
+  "composer_id": "lalgudi-jayaraman",
+  "tala": "Adi",
+  "type": "tillana",
+  "channel": "Amrutha Venkatesh",
+  "duration": 385
+ },
+ {
+  "id": "wbmF4TRrefc",
+  "title": "Ragam Tanam Pallavi - Charukesi",
+  "artist_ids": [
+   "amrutha-venkatesh"
+  ],
+  "raga_id": "charukesi",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Anuradha Krishnan",
+  "duration": 2599
+ },
+ {
+  "id": "Zl5kJSpvShw",
+  "title": "Vignesh Ishwar - Bhadrachala Ramadasu Jayanthi Concert (MadRasana)",
+  "artist_ids": [
+   "vignesh-ishwar"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "MadRasana Official",
+  "duration": 6671
+ },
+ {
+  "id": "uQHuHH-9sso",
+  "title": "Brochevarevarura",
+  "artist_ids": [
+   "vignesh-ishwar"
+  ],
+  "raga_id": "khamas",
+  "composer_id": "mysore-vasudevachar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "MadRasana - Topic",
+  "duration": 328
+ },
+ {
+  "id": "ujxVzY419HI",
+  "title": "Chakkani Raja Margamu",
+  "artist_ids": [
+   "vignesh-ishwar"
+  ],
+  "raga_id": "kharaharapriya",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Subramanian Krishnan",
+  "duration": 3197
+ },
+ {
+  "id": "OhKQhdn22oI",
+  "title": "Saroja Dala Netri",
+  "artist_ids": [
+   "vignesh-ishwar"
+  ],
+  "raga_id": "shankarabharanam",
+  "composer_id": "syama-sastri",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Subramanian Krishnan",
+  "duration": 3578
+ },
+ {
+  "id": "MeKx_7LLIQc",
+  "title": "Koluvamaregada",
+  "artist_ids": [
+   "vignesh-ishwar"
+  ],
+  "raga_id": "todi",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Subramanian Krishnan",
+  "duration": 3848
+ },
+ {
+  "id": "RJFj1H0OYZ4",
+  "title": "Narasimha Mamava",
+  "artist_ids": [
+   "vignesh-ishwar"
+  ],
+  "raga_id": "arabhi",
+  "composer_id": "swati-tirunal",
+  "tala": "Khanda Chapu",
+  "type": "kriti",
+  "channel": "Kalpanaswaram Carnatic Music Channel",
+  "duration": 1115
+ },
+ {
+  "id": "MNxKGvGRtxQ",
+  "title": "Bharat Sundar - MadRasana Festival Full Concert",
+  "artist_ids": [
+   "bharat-sundar"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "MadRasana Official",
+  "duration": 7939
+ },
+ {
+  "id": "_SK4QWoR6tU",
+  "title": "Eti Janmamidi",
+  "artist_ids": [
+   "bharat-sundar"
+  ],
+  "raga_id": "varali",
+  "composer_id": "tyagaraja",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "MadRasana Official",
+  "duration": 1025
+ },
+ {
+  "id": "TDYI6u-func",
+  "title": "Sri Madhurambike",
+  "artist_ids": [
+   "bharat-sundar"
+  ],
+  "raga_id": "kalyani",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Subramanian Krishnan",
+  "duration": 1040
+ },
+ {
+  "id": "Kt3xcYiaMKY",
+  "title": "Balagopala Palayasumam",
+  "artist_ids": [
+   "bharat-sundar"
+  ],
+  "raga_id": "bhairavi",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Kalpanaswaram Carnatic Music Channel",
+  "duration": 3029
+ },
+ {
+  "id": "uqBL690P518",
+  "title": "Ragam Tanam Pallavi - Shanmukhapriya (Live)",
+  "artist_ids": [
+   "bharat-sundar"
+  ],
+  "raga_id": "shanmukhapriya",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Bharat Sundar - Topic",
+  "duration": 2424
+ },
+ {
+  "id": "p7wvDqctoEE",
+  "title": "Tamadamen Swami",
+  "artist_ids": [
+   "bharat-sundar"
+  ],
+  "raga_id": "todi",
+  "composer_id": "papanasam-sivan",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Subramanian Krishnan",
+  "duration": 4097
+ },
+ {
+  "id": "wYRXr-NHfuE",
+  "title": "Sandeep Narayan - MadRasana Festival Full Concert (RTP in Vishnupriya)",
+  "artist_ids": [
+   "sandeep-narayan"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "MadRasana Official",
+  "duration": 7186
+ },
+ {
+  "id": "9povWBDQgVE",
+  "title": "Ragam Tanam Pallavi - Mohanam",
+  "artist_ids": [
+   "sandeep-narayan"
+  ],
+  "raga_id": "mohanam",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "SreeRaja Sabha",
+  "duration": 1550
+ },
+ {
+  "id": "SEdjXJZOju0",
+  "title": "Karpagame",
+  "artist_ids": [
+   "sandeep-narayan"
+  ],
+  "raga_id": "madhyamavati",
+  "composer_id": "papanasam-sivan",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sandeep Narayan",
+  "duration": 332
+ },
+ {
+  "id": "H2Gj1ZY6tP0",
+  "title": "Venkatachala Nilayam",
+  "artist_ids": [
+   "sandeep-narayan"
+  ],
+  "raga_id": "sindhubhairavi",
+  "composer_id": "purandara-dasa",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sandeep Narayan",
+  "duration": 518
+ },
+ {
+  "id": "jXKH4C1-ilI",
+  "title": "Tyagaraja Yoga Vaibhavam",
+  "artist_ids": [
+   "kunnakudi-m-balamuralikrishna"
+  ],
+  "raga_id": "anandabhairavi",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Charsur Arts Foundation",
+  "duration": 414
+ },
+ {
+  "id": "0bEOXexM7WM",
+  "title": "Tyagaraja Yoga Vaibhavam",
+  "artist_ids": [
+   "sandeep-narayan"
+  ],
+  "raga_id": "anandabhairavi",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "The Peninsula Studios",
+  "duration": 656
+ },
+ {
+  "id": "7GQcUAfkKKU",
+  "title": "Gopala Gokula Vallabhi",
+  "artist_ids": [
+   "sandeep-narayan"
+  ],
+  "raga_id": null,
+  "composer_id": "tulsidas",
+  "tala": null,
+  "type": "bhajan",
+  "channel": "MadRasana Official",
+  "duration": 295
+ },
+ {
+  "id": "S4gNVWw24Jg",
+  "title": "Nagumomu Ganaleni",
+  "artist_ids": [
+   "sandeep-narayan"
+  ],
+  "raga_id": "abheri",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Seven Notes",
+  "duration": 513
+ },
+ {
+  "id": "e_cb1sVhbbc",
+  "title": "Ragam Tanam Pallavi - Todi",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": "todi",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Sanjay Subrahmanyan - Topic",
+  "duration": 3146
+ },
+ {
+  "id": "plv-OyVc4B8",
+  "title": "Ragam Tanam Pallavi - Behag (Live)",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": "behag",
+  "composer_id": null,
+  "tala": "Adi",
+  "type": "RTP",
+  "channel": "Sanjay Subrahmanyan - Topic",
+  "duration": 2777
+ },
+ {
+  "id": "FxbdF9HqwzQ",
+  "title": "Sanjay Sabha Live - KSK100 Concert (Full Kutcheri)",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Sanjay Subrahmanyan",
+  "duration": 10519
+ },
+ {
+  "id": "HCOqt5oxES8",
+  "title": "Tamizhum Naanum - Live in Phoenix, Arizona (2024)",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Sanjay Subrahmanyan",
+  "duration": 8912
+ },
+ {
+  "id": "_F-gXUUL3_g",
+  "title": "Tunbam Nergaiyil",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": "desh",
+  "composer_id": "bharathidasan",
+  "tala": null,
+  "type": "other",
+  "channel": "Sanjay Subrahmanyan",
+  "duration": 888
+ },
+ {
+  "id": "IMeKBEzTu7g",
+  "title": "Chinnanjiru Kiliye",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": "ragamalika",
+  "composer_id": "subramania-bharati",
+  "tala": null,
+  "type": "other",
+  "channel": "Sanjay Subrahmanyan",
+  "duration": 567
+ },
+ {
+  "id": "i2A-6A3H6dQ",
+  "title": "Viruttam - Aaraar Aasaippadaar (Nadanamakriya)",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": "nadanamakriya",
+  "composer_id": null,
+  "tala": null,
+  "type": "viruttam",
+  "channel": "Sanjay Subrahmanyan",
+  "duration": 401
+ },
+ {
+  "id": "Gsn02nMDOSc",
+  "title": "Koniyadina",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": "kambhoji",
+  "composer_id": "veena-kuppayyar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sanjay Subrahmanyan",
+  "duration": 1649
+ },
+ {
+  "id": "gYFm09n5lWQ",
+  "title": "Balagopala",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": "bhairavi",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sanjay Subrahmanyan",
+  "duration": 1423
+ },
+ {
+  "id": "-P5fIO4dBE8",
+  "title": "Shri Kamalambikayam",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": "sahana",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Sanjay Subrahmanyan - Topic",
+  "duration": 1517
+ },
+ {
+  "id": "4eqcm1jm9aU",
+  "title": "Nadopasana",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": "begada",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sanjay Subrahmanyan",
+  "duration": 533
+ },
+ {
+  "id": "zXdl1-o5sts",
+  "title": "Kapali Irukka",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": "saveri",
+  "composer_id": null,
+  "tala": null,
+  "type": "kriti",
+  "channel": "Sanjay Subrahmanyan",
+  "duration": 777
+ },
+ {
+  "id": "0CTsGPAzxCM",
+  "title": "Vazhi Maraittirukkude",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": "natakurinji",
+  "composer_id": "gopalakrishna-bharati",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Sanjay Subrahmanyan - Topic",
+  "duration": 574
+ },
+ {
+  "id": "eP9S_YjZT6c",
+  "title": "Noremi",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": "varali",
+  "composer_id": "tyagaraja",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Sanjay Subrahmanyan - Topic",
+  "duration": 519
+ },
+ {
+  "id": "YuxXVtvsJR4",
+  "title": "Charanamule",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": "kapi",
+  "composer_id": "bhadrachala-ramadasu",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Sanjay Subrahmanyan",
+  "duration": 372
+ },
+ {
+  "id": "BjGtDAySx0Y",
+  "title": "Chakkani Rajamargamu",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": "kharaharapriya",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Suswara Lahari Archive of Rare Carnatic Recordings",
+  "duration": 2695
+ },
+ {
+  "id": "0u3kWv8cmGY",
+  "title": "Parvati Nayakane",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": "shanmukhapriya",
+  "composer_id": "papanasam-sivan",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Subramanian Krishnan",
+  "duration": 3025
+ },
+ {
+  "id": "gd_Rm23sAus",
+  "title": "Tillana - Anandabhairavi",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": "anandabhairavi",
+  "composer_id": null,
+  "tala": null,
+  "type": "tillana",
+  "channel": "Sanjay Subrahmanyan - Topic",
+  "duration": 278
+ },
+ {
+  "id": "Tr836CiFKQs",
+  "title": "Ragam Tanam Pallavi - Saveri (Ragamalika Swarams)",
+  "artist_ids": [
+   "tm-krishna"
+  ],
+  "raga_id": "saveri",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Carnatic Collector",
+  "duration": 3757
+ },
+ {
+  "id": "VDOrcbZUMSw",
+  "title": "Jagadodharana",
+  "artist_ids": [
+   "tm-krishna"
+  ],
+  "raga_id": "kapi",
+  "composer_id": "purandara-dasa",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "T. M. Krishna - Topic",
+  "duration": 421
+ },
+ {
+  "id": "b28SG-bHkjA",
+  "title": "Heccharikaga Rara",
+  "artist_ids": [
+   "tm-krishna"
+  ],
+  "raga_id": "yadukulakambhoji",
+  "composer_id": "tyagaraja",
+  "tala": "Khanda Chapu",
+  "type": "kriti",
+  "channel": "Gems of TMK",
+  "duration": 1166
+ },
+ {
+  "id": "uBWfhfYuXAk",
+  "title": "Palinchu Kamakshi",
+  "artist_ids": [
+   "tm-krishna"
+  ],
+  "raga_id": "madhyamavati",
+  "composer_id": "syama-sastri",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Kalpanaswaram Carnatic Music Channel",
+  "duration": 1660
+ },
+ {
+  "id": "NYXfFp8qnUY",
+  "title": "Narasimha Agaccha",
+  "artist_ids": [
+   "tm-krishna"
+  ],
+  "raga_id": "mohanam",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Subramanian Krishnan",
+  "duration": 1455
+ },
+ {
+  "id": "fQZfq9pD7z8",
+  "title": "In Concert - Voice and Responsibility (G5A)",
+  "artist_ids": [
+   "tm-krishna"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "G5A ",
+  "duration": 7473
+ },
+ {
+  "id": "pj9H97cxYp8",
+  "title": "In Concert - Kochi-Muziris Biennale",
+  "artist_ids": [
+   "tm-krishna"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Kochi-Muziris Biennale",
+  "duration": 7439
+ },
+ {
+  "id": "uwjUwHIHtN0",
+  "title": "Dachukovalena",
+  "artist_ids": [
+   "tm-krishna"
+  ],
+  "raga_id": "todi",
+  "composer_id": "tyagaraja",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Sarvani Sangeetha Sabha Trust",
+  "duration": 2451
+ },
+ {
+  "id": "LHlhK_cIw_o",
+  "title": "Etavunara",
+  "artist_ids": [
+   "tm-krishna"
+  ],
+  "raga_id": "kalyani",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Gems of TMK",
+  "duration": 4012
+ },
+ {
+  "id": "36woEZ2KHcQ",
+  "title": "Kamakshi (Bhairavi Swarajati)",
+  "artist_ids": [
+   "tm-krishna",
+   "vikku-vinayakram"
+  ],
+  "raga_id": "bhairavi",
+  "composer_id": "syama-sastri",
+  "tala": "Misra Chapu",
+  "type": "other",
+  "channel": "First Edition Arts Channel",
+  "duration": 1859
+ },
+ {
+  "id": "en819pbBXuE",
+  "title": "Janani Ninnu Vina (Saptak Festival)",
+  "artist_ids": [
+   "tm-krishna"
+  ],
+  "raga_id": "reetigowla",
+  "composer_id": "subbaraya-sastri",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "T.M. Krishna",
+  "duration": 3288
+ },
+ {
+  "id": "L_u71q2H0io",
+  "title": "Deva Deva Kalayami",
+  "artist_ids": [
+   "tm-krishna"
+  ],
+  "raga_id": "mayamalavagowla",
+  "composer_id": "swati-tirunal",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Gems of TMK",
+  "duration": 1174
+ },
+ {
+  "id": "lT1XCZajLzA",
+  "title": "Krishna Nee Begane Baro",
+  "artist_ids": [
+   "tm-krishna"
+  ],
+  "raga_id": "yamunakalyani",
+  "composer_id": "vyasatirtha",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "T.M. Krishna",
+  "duration": 571
+ },
+ {
+  "id": "82jFyeV5AHM",
+  "title": "Chennai Poromboke Paadal",
+  "artist_ids": [
+   "tm-krishna"
+  ],
+  "raga_id": "ragamalika",
+  "composer_id": null,
+  "tala": null,
+  "type": "other",
+  "channel": "Vettiver Collective",
+  "duration": 574
+ },
+ {
+  "id": "u1--G-mv__U",
+  "title": "Paarka Paarka",
+  "artist_ids": [
+   "tm-krishna"
+  ],
+  "raga_id": "harikambhoji",
+  "composer_id": "gopalakrishna-bharati",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 978
+ },
+ {
+  "id": "It44qDMjJ7U",
+  "title": "Jagadananda Karaka",
+  "artist_ids": [
+   "tm-krishna"
+  ],
+  "raga_id": "nata",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "SreeRaja Sabha",
+  "duration": 839
+ },
+ {
+  "id": "ox6VcXlbxWo",
+  "title": "Maa Ramanan",
+  "artist_ids": [
+   "tm-krishna"
+  ],
+  "raga_id": "hindolam",
+  "composer_id": "papanasam-sivan",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 810
+ },
+ {
+  "id": "CIMEC1FZIDQ",
+  "title": "O Rangasayi",
+  "artist_ids": [
+   "tm-krishna"
+  ],
+  "raga_id": "kambhoji",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "T. M. Krishna - Topic",
+  "duration": 4057
+ },
+ {
+  "id": "Go-mAJpH6_w",
+  "title": "Bhaja Govindam",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": "ragamalika",
+  "composer_id": "adi-shankara",
+  "tala": null,
+  "type": "other",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 660
+ },
+ {
+  "id": "xWf6ooh0Nos",
+  "title": "Kurai Onrum Illai",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": "ragamalika",
+  "composer_id": "c-rajagopalachari",
+  "tala": "Adi",
+  "type": "other",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 267
+ },
+ {
+  "id": "zsnMOT3z7qc",
+  "title": "Bhavayami Raghuramam",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": "ragamalika",
+  "composer_id": "swati-tirunal",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 821
+ },
+ {
+  "id": "AB3O9Y__GWw",
+  "title": "Sri Venkatesa Suprabhatam",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "other",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 1247
+ },
+ {
+  "id": "0tubv1OKDjg",
+  "title": "Vishnu Sahasranamam",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "other",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 1791
+ },
+ {
+  "id": "gPTkjmcrksM",
+  "title": "Endaro Mahanubhavulu",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": "sri",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "AIR Raagam",
+  "duration": 844
+ },
+ {
+  "id": "Cy4bIkJ2pvs",
+  "title": "Sri Rangapura Vihara",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": "brindavanasaranga",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 380
+ },
+ {
+  "id": "XwwmGWf9wVU",
+  "title": "Brochevarevarura",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": "khamas",
+  "composer_id": "mysore-vasudevachar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 522
+ },
+ {
+  "id": "Hl_Ht2GdQr8",
+  "title": "Hari Tum Haro",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": null,
+  "composer_id": "meerabai",
+  "tala": null,
+  "type": "bhajan",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 209
+ },
+ {
+  "id": "taI1yoNg_kQ",
+  "title": "Mere To Giridhar Gopal",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": null,
+  "composer_id": "meerabai",
+  "tala": null,
+  "type": "bhajan",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 269
+ },
+ {
+  "id": "vHKwndxS0Nk",
+  "title": "Maithreem Bhajatha",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": "ragamalika",
+  "composer_id": "chandrasekharendra-saraswati",
+  "tala": null,
+  "type": "other",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 170
+ },
+ {
+  "id": "ArOsyp6dSLE",
+  "title": "Live at the United Nations (23 Oct 1966)",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "other",
+  "channel": "Advaita Vedanta",
+  "duration": 560
+ },
+ {
+  "id": "uyDR6NClKP4",
+  "title": "Saroja Dala Netri (with Tani Avartanam)",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": "shankarabharanam",
+  "composer_id": "syama-sastri",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 2261
+ },
+ {
+  "id": "3aD95CA6Sp4",
+  "title": "Vatapi Ganapatim",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": "hamsadhwani",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 443
+ },
+ {
+  "id": "6qLp35v27gY",
+  "title": "O Rangasayee",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": "kambhoji",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 2016
+ },
+ {
+  "id": "wZh8mCkaIKc",
+  "title": "Pakkala Nilabadi (Live)",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": "kharaharapriya",
+  "composer_id": "tyagaraja",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 1174
+ },
+ {
+  "id": "g48sMOiTym0",
+  "title": "Sangeetha Kalanidhi Concert - Music Academy, 1968",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Vaak",
+  "duration": 9984
+ },
+ {
+  "id": "MBFm0w8B5Vk",
+  "title": "Live at Carnegie Hall, 1977",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "SRINIVAS DIXIT",
+  "duration": 8003
+ },
+ {
+  "id": "lrt0c8s31iQ",
+  "title": "Appa Rama Bhakti",
+  "artist_ids": [
+   "neyveli-santhanagopalan"
+  ],
+  "raga_id": "pantuvarali",
+  "composer_id": "tyagaraja",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "INRECO Carnatic Songs",
+  "duration": 539
+ },
+ {
+  "id": "F9b0pfXKpGQ",
+  "title": "Marugelara O Raghava",
+  "artist_ids": [
+   "neyveli-santhanagopalan"
+  ],
+  "raga_id": "jayantasri",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1010
+ },
+ {
+  "id": "0Zdo-3WVpqw",
+  "title": "Samajavaragamana (Live)",
+  "artist_ids": [
+   "neyveli-santhanagopalan"
+  ],
+  "raga_id": "hindolam",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Neyveli Santhanagopalan - Topic",
+  "duration": 1207
+ },
+ {
+  "id": "M__XOvX_dbY",
+  "title": "Ragam Tanam Pallavi – Hamirkalyani",
+  "artist_ids": [
+   "neyveli-santhanagopalan"
+  ],
+  "raga_id": "hamirkalyani",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Anuradha Krishnan",
+  "duration": 1537
+ },
+ {
+  "id": "8ntvMNSdlHI",
+  "title": "Ganamurte",
+  "artist_ids": [
+   "neyveli-santhanagopalan"
+  ],
+  "raga_id": "ganamurti",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Shruthiranjani",
+  "duration": 452
+ },
+ {
+  "id": "0HMJzZJdJ8g",
+  "title": "Vocal Concert – Cleveland Thyagaraja Festival 2026",
+  "artist_ids": [
+   "neyveli-santhanagopalan"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "RagamalikaTV",
+  "duration": 2301
+ },
+ {
+  "id": "C8p4kSY8Z0o",
+  "title": "Kanugontini",
+  "artist_ids": [
+   "tn-seshagopalan"
+  ],
+  "raga_id": "bilahari",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 262
+ },
+ {
+  "id": "yU6ObZMgE68",
+  "title": "Marivere Dikkevarayya",
+  "artist_ids": [
+   "tn-seshagopalan"
+  ],
+  "raga_id": "shanmukhapriya",
+  "composer_id": "patnam-subramania-iyer",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Madurai T.N.Seshagopalan",
+  "duration": 1155
+ },
+ {
+  "id": "3jbvSl0xxdw",
+  "title": "Entha Muddo Entha Sogaso",
+  "artist_ids": [
+   "tn-seshagopalan"
+  ],
+  "raga_id": "bindumalini",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Madurai T.N.Seshagopalan",
+  "duration": 2180
+ },
+ {
+  "id": "Y7QYnty5WH0",
+  "title": "Thillana – Hamsanandi",
+  "artist_ids": [
+   "tn-seshagopalan"
+  ],
+  "raga_id": "hamsanandi",
+  "composer_id": null,
+  "tala": null,
+  "type": "tillana",
+  "channel": "Madurai T.N.Seshagopalan",
+  "duration": 897
+ },
+ {
+  "id": "qs7dgSp4c00",
+  "title": "Ragam Tanam Pallavi – Shankarabharanam",
+  "artist_ids": [
+   "tn-seshagopalan"
+  ],
+  "raga_id": "shankarabharanam",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Nagesh",
+  "duration": 3134
+ },
+ {
+  "id": "EOijrhzGrMY",
+  "title": "Concert with Lalgudi Jayaraman & Vellore Ramabhadran – Ernakulam, 1982",
+  "artist_ids": [
+   "tn-seshagopalan",
+   "lalgudi-jayaraman"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Sruthilayabava",
+  "duration": 10192
+ },
+ {
+  "id": "j-1FPDdY8sU",
+  "title": "Nagumomu Ganaleni",
+  "artist_ids": [
+   "musiri-subramania-iyer"
+  ],
+  "raga_id": "abheri",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 406
+ },
+ {
+  "id": "bb8CWMfvqD0",
+  "title": "Thaye Yasodha",
+  "artist_ids": [
+   "musiri-subramania-iyer"
+  ],
+  "raga_id": "todi",
+  "composer_id": "oothukadu-venkata-kavi",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 425
+ },
+ {
+  "id": "9HlXP7i60Ps",
+  "title": "Thiruvadi Saranam",
+  "artist_ids": [
+   "musiri-subramania-iyer"
+  ],
+  "raga_id": "kambhoji",
+  "composer_id": "gopalakrishna-bharati",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 421
+ },
+ {
+  "id": "4DCbrMUjqyo",
+  "title": "Enta Vedukondu Raghava",
+  "artist_ids": [
+   "musiri-subramania-iyer"
+  ],
+  "raga_id": "saraswatimanohari",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1225
+ },
+ {
+  "id": "Ll93uSkRYJM",
+  "title": "Janani Ninnuvina",
+  "artist_ids": [
+   "musiri-subramania-iyer"
+  ],
+  "raga_id": "reetigowla",
+  "composer_id": "subbaraya-sastri",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "Subramanian Krishnan",
+  "duration": 1345
+ },
+ {
+  "id": "-kdvC4eFdYo",
+  "title": "Concert at Music Academy, Madras, 1959",
+  "artist_ids": [
+   "musiri-subramania-iyer"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "SRINIVAS DIXIT",
+  "duration": 10031
+ },
+ {
+  "id": "RNT7SEn4smQ",
+  "title": "Vatapi Ganapatim Bhaje",
+  "artist_ids": [
+   "chembai-vaidyanatha-bhagavatar"
+  ],
+  "raga_id": "hamsadhwani",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Chembai Vaidyanatha Bhagavatar",
+  "duration": 1646
+ },
+ {
+  "id": "YEZC52UfRUg",
+  "title": "Karuna Cheyvan",
+  "artist_ids": [
+   "chembai-vaidyanatha-bhagavatar"
+  ],
+  "raga_id": "yadukulakambhoji",
+  "composer_id": "irayimman-thampi",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Carnatic Classical Manorama Music",
+  "duration": 224
+ },
+ {
+  "id": "CSFmM4Oeneo",
+  "title": "Pavana Guru",
+  "artist_ids": [
+   "chembai-vaidyanatha-bhagavatar"
+  ],
+  "raga_id": "hamsanandi",
+  "composer_id": "lalitha-dasar",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 910
+ },
+ {
+  "id": "BeMahoKLJzk",
+  "title": "Bala Kanakamaya",
+  "artist_ids": [
+   "chembai-vaidyanatha-bhagavatar"
+  ],
+  "raga_id": "atana",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Classical Manorama Music",
+  "duration": 627
+ },
+ {
+  "id": "LLP2_hHqJgo",
+  "title": "Rama Nee Yeda",
+  "artist_ids": [
+   "chembai-vaidyanatha-bhagavatar"
+  ],
+  "raga_id": "kharaharapriya",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Classical Manorama Music",
+  "duration": 2153
+ },
+ {
+  "id": "iTrpLCga6Bs",
+  "title": "Concert with Lalgudi Jayaraman & Umayalpuram Sivaraman",
+  "artist_ids": [
+   "chembai-vaidyanatha-bhagavatar",
+   "lalgudi-jayaraman",
+   "umayalpuram-k-sivaraman"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Carnatic Connect",
+  "duration": 11078
+ },
+ {
+  "id": "PHduIV3W3Ls",
+  "title": "Yaro Ivar Yaro",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": "bhairavi",
+  "composer_id": "arunachala-kavi",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 387
+ },
+ {
+  "id": "QsenNaPio50",
+  "title": "Yen Pallikondeer Ayya",
+  "artist_ids": [
+   "maharajapuram-santhanam"
+  ],
+  "raga_id": "mohanam",
+  "composer_id": "arunachala-kavi",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "INRECO Carnatic Songs",
+  "duration": 421
+ },
+ {
+  "id": "j4xgcrs0yuE",
+  "title": "Ramanukku Mannan Mudi",
+  "artist_ids": [
+   "kv-narayanaswamy"
+  ],
+  "raga_id": "hindolam",
+  "composer_id": "arunachala-kavi",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sangeetha Rasika",
+  "duration": 889
+ },
+ {
+  "id": "-Ln5lefMpkA",
+  "title": "Govardhana Giridhara",
+  "artist_ids": [
+   "vignesh-ishwar"
+  ],
+  "raga_id": "darbarikanada",
+  "composer_id": "narayana-tirtha",
+  "tala": null,
+  "type": "other",
+  "channel": "Adorable India",
+  "duration": 357
+ },
+ {
+  "id": "5tbVnSg8Cxg",
+  "title": "Krishnam Kalaya Sakhi",
+  "artist_ids": [
+   "malladi-brothers"
+  ],
+  "raga_id": "mukhari",
+  "composer_id": "narayana-tirtha",
+  "tala": "Adi",
+  "type": "other",
+  "channel": "Nadham Carnatic Classical",
+  "duration": 275
+ },
+ {
+  "id": "8_aj3nEC18U",
+  "title": "Ye Teeruga Nanu",
+  "artist_ids": [
+   "m-balamuralikrishna"
+  ],
+  "raga_id": "nadanamakriya",
+  "composer_id": "bhadrachala-ramadasu",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 389
+ },
+ {
+  "id": "4y55A8X1xpo",
+  "title": "Ravayya Bhadrachala Rama",
+  "artist_ids": [
+   "malladi-brothers"
+  ],
+  "raga_id": "anandabhairavi",
+  "composer_id": "bhadrachala-ramadasu",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Malladi Brothers Official",
+  "duration": 388
+ },
+ {
+  "id": "cr63nowhN_U",
+  "title": "Sriman Narayana",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": "bowli",
+  "composer_id": "annamacharya",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 279
+ },
+ {
+  "id": "moFpplucFi8",
+  "title": "Vinaro Bhagyamu",
+  "artist_ids": [
+   "sudha-ragunathan"
+  ],
+  "raga_id": "shuddhadhanyasi",
+  "composer_id": "annamacharya",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "INRECO Carnatic Songs",
+  "duration": 471
+ },
+ {
+  "id": "Jaxp1JuIymU",
+  "title": "Sabhapatikku Veru Deivam",
+  "artist_ids": [
+   "vignesh-ishwar"
+  ],
+  "raga_id": "abhogi",
+  "composer_id": "gopalakrishna-bharati",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Kalpanaswaram Carnatic Music Channel",
+  "duration": 648
+ },
+ {
+  "id": "O2mnHzvQfi8",
+  "title": "Sri Lakshmi Varaham",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": "abhogi",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 916
+ },
+ {
+  "id": "ReIBUys0LfM",
+  "title": "Na Jeevadhara",
+  "artist_ids": [
+   "ramakrishnan-murthy"
+  ],
+  "raga_id": "bilahari",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Bhaskaran Shivaraman",
+  "duration": 1424
+ },
+ {
+  "id": "FE3HAY4ZnwI",
+  "title": "Sri Balasubramanya",
+  "artist_ids": [
+   "semmangudi-srinivasa-iyer"
+  ],
+  "raga_id": "bilahari",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "Maxworth Consumer Product Private Limited",
+  "duration": 954
+ },
+ {
+  "id": "BOMgI6x1MAY",
+  "title": "Nagumomu (Abheri)",
+  "artist_ids": [
+   "kunnakudi-vaidyanathan"
+  ],
+  "raga_id": "abheri",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Satish Krishnamurthy",
+  "duration": 1448
+ },
+ {
+  "id": "01YtsDk0ohE",
+  "title": "Endaro Mahanubhavulu (Pancharatna Kriti)",
+  "artist_ids": [
+   "kunnakudi-vaidyanathan"
+  ],
+  "raga_id": "sri",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Classical",
+  "duration": 1427
+ },
+ {
+  "id": "RvLohdMutV0",
+  "title": "Raga Kambhoji",
+  "artist_ids": [
+   "kunnakudi-vaidyanathan"
+  ],
+  "raga_id": "kambhoji",
+  "composer_id": null,
+  "tala": null,
+  "type": "instrumental",
+  "channel": "Carnatic Classical",
+  "duration": 530
+ },
+ {
+  "id": "UwkUyn5y8oE",
+  "title": "Enna Thavam Seithanai (Kapi) – violin & thavil",
+  "artist_ids": [
+   "kunnakudi-vaidyanathan"
+  ],
+  "raga_id": "kapi",
+  "composer_id": "papanasam-sivan",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "INRECO Carnatic Songs",
+  "duration": 369
+ },
+ {
+  "id": "xCCzEKpUZm0",
+  "title": "Amba Nee Irangayenil (Atana) – violin & thavil",
+  "artist_ids": [
+   "kunnakudi-vaidyanathan"
+  ],
+  "raga_id": "atana",
+  "composer_id": "papanasam-sivan",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 205
+ },
+ {
+  "id": "WLMfMm0_LBE",
+  "title": "Violin Concert – 147th Tyagaraja Aradhana, Thiruvaiyaru (1994)",
+  "artist_ids": [
+   "kunnakudi-vaidyanathan"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Ranganathan Srinivasan",
+  "duration": 3045
+ },
+ {
+  "id": "GvojKjXjEvo",
+  "title": "Vatapi Ganapatim (Hamsadhwani)",
+  "artist_ids": [
+   "u-srinivas"
+  ],
+  "raga_id": "hamsadhwani",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "SonyMusicIndiaVEVO",
+  "duration": 536
+ },
+ {
+  "id": "v7q1XbrCSTw",
+  "title": "Raghuvamsa Sudha (Kadanakuthuhalam)",
+  "artist_ids": [
+   "u-srinivas"
+  ],
+  "raga_id": "kadanakuthuhalam",
+  "composer_id": "patnam-subramania-iyer",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "SonyMusicIndiaVEVO",
+  "duration": 435
+ },
+ {
+  "id": "LepNVol4tlQ",
+  "title": "Bantureethi Kolu (Hamsanadam)",
+  "artist_ids": [
+   "u-srinivas"
+  ],
+  "raga_id": "hamsanadam",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1405
+ },
+ {
+  "id": "-U-G6smQS8g",
+  "title": "Nee Bhakti Bhagya Sudha (Jayamanohari)",
+  "artist_ids": [
+   "u-srinivas"
+  ],
+  "raga_id": "jayamanohari",
+  "composer_id": "tyagaraja",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Gopalam Karamchedu",
+  "duration": 1442
+ },
+ {
+  "id": "Jpgemh7MNvY",
+  "title": "Ragam Tanam Pallavi – Hindolam",
+  "artist_ids": [
+   "u-srinivas"
+  ],
+  "raga_id": "hindolam",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Lalitharam",
+  "duration": 1115
+ },
+ {
+  "id": "30XX4Nw8jWc",
+  "title": "Ragam Tanam Pallavi – Latangi",
+  "artist_ids": [
+   "u-srinivas"
+  ],
+  "raga_id": "latangi",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Nadham Carnatic Classical",
+  "duration": 1736
+ },
+ {
+  "id": "XgG4FiBPw48",
+  "title": "Gajavadana (live at Real World Studios)",
+  "artist_ids": [
+   "u-srinivas"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "kriti",
+  "channel": "Real World Records",
+  "duration": 520
+ },
+ {
+  "id": "lfRM8nd1RpM",
+  "title": "Mandolin Concert, Kottakkal (1984) – with Umayalpuram Sivaraman & Vinayakram",
+  "artist_ids": [
+   "u-srinivas",
+   "umayalpuram-k-sivaraman",
+   "vikku-vinayakram"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Sruthilayabava",
+  "duration": 9186
+ },
+ {
+  "id": "gMQGRPL8j-s",
+  "title": "Sri Kantimatim",
+  "artist_ids": [
+   "n-ravikiran"
+  ],
+  "raga_id": "hemavati",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Chitravina N Ravikiran - Topic",
+  "duration": 852
+ },
+ {
+  "id": "a7TmT-P53ls",
+  "title": "Sarasamukhi",
+  "artist_ids": [
+   "n-ravikiran"
+  ],
+  "raga_id": "gowdamalhar",
+  "composer_id": "muthiah-bhagavathar",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Chitravina N Ravikiran - Topic",
+  "duration": 235
+ },
+ {
+  "id": "JGcAcA5oCN8",
+  "title": "Kamalasulochani (Anandabhairavi) – geetam",
+  "artist_ids": [
+   "n-ravikiran"
+  ],
+  "raga_id": "anandabhairavi",
+  "composer_id": null,
+  "tala": null,
+  "type": "other",
+  "channel": "Chitravina N Ravikiran - Topic",
+  "duration": 653
+ },
+ {
+  "id": "jqFxsm0Vwvw",
+  "title": "Ragam Tanam Pallavi – Rasikapriya",
+  "artist_ids": [
+   "n-ravikiran"
+  ],
+  "raga_id": "rasikapriya",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "curiousmoron",
+  "duration": 1480
+ },
+ {
+  "id": "QGEHCB9eciU",
+  "title": "Ragam Tanam Pallavi – Sucharitra",
+  "artist_ids": [
+   "n-ravikiran"
+  ],
+  "raga_id": "sucharitra",
+  "composer_id": null,
+  "tala": "Adi",
+  "type": "RTP",
+  "channel": "curiousmoron",
+  "duration": 2680
+ },
+ {
+  "id": "RN7o3WhADw8",
+  "title": "Ragam Tanam Pallavi – Charukesi (Melody Unbound)",
+  "artist_ids": [
+   "n-ravikiran"
+  ],
+  "raga_id": "charukesi",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Music Today",
+  "duration": 1774
+ },
+ {
+  "id": "KgGwgGGWEmQ",
+  "title": "Flame of the Forest (Simhendramadhyamam) – with Anil Srinivasan",
+  "artist_ids": [
+   "n-ravikiran"
+  ],
+  "raga_id": "simhendramadhyamam",
+  "composer_id": null,
+  "tala": null,
+  "type": "instrumental",
+  "channel": "Kalakendra Music & Dance",
+  "duration": 483
+ },
+ {
+  "id": "BVMrNi17gNo",
+  "title": "Chitravina Kacheri – Live in Concert",
+  "artist_ids": [
+   "n-ravikiran"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Carnatic Prapancha",
+  "duration": 8139
+ },
+ {
+  "id": "pejDm3j4Y-I",
+  "title": "Tani Avartanam – with G. Harishankar (kanjira)",
+  "artist_ids": [
+   "umayalpuram-k-sivaraman"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "tani",
+  "channel": "Kalakendra Music & Dance",
+  "duration": 568
+ },
+ {
+  "id": "vv8wxyWmxwQ",
+  "title": "Tani Avartanam – with S. Karthick (ghatam)",
+  "artist_ids": [
+   "umayalpuram-k-sivaraman"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "tani",
+  "channel": "Mudhra Bhaskar",
+  "duration": 1348
+ },
+ {
+  "id": "dIekbGN0pYk",
+  "title": "Misra Chapu Tani Avartanam – Umayalpuram Sivaraman & Vikku Vinayakram",
+  "artist_ids": [
+   "umayalpuram-k-sivaraman",
+   "vikku-vinayakram"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": "Misra Chapu",
+  "type": "tani",
+  "channel": "Jayram Sataluri",
+  "duration": 1005
+ },
+ {
+  "id": "PBRj4Wpa3nE",
+  "title": "Vintage Tani Avartanam – Umayalpuram Sivaraman & Vikku Vinayakram",
+  "artist_ids": [
+   "umayalpuram-k-sivaraman",
+   "vikku-vinayakram"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "tani",
+  "channel": "Akshayram Ramanathan",
+  "duration": 857
+ },
+ {
+  "id": "_1jWIPDdW2k",
+  "title": "\"Jawaalaa\" Mridangam Solo",
+  "artist_ids": [
+   "umayalpuram-k-sivaraman"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "tani",
+  "channel": "South Zone Cultural Centre Thanjavur",
+  "duration": 1193
+ },
+ {
+  "id": "JRKKEM0OJz0",
+  "title": "Mridangam Solo – Udupa Music Festival",
+  "artist_ids": [
+   "umayalpuram-k-sivaraman"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "tani",
+  "channel": "Udupa Foundation",
+  "duration": 819
+ },
+ {
+  "id": "4Tw9fAa8kmE",
+  "title": "Mridangam Solo",
+  "artist_ids": [
+   "umayalpuram-k-sivaraman"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "tani",
+  "channel": "Indiandrumbeats",
+  "duration": 1217
+ },
+ {
+  "id": "y6iTOQAv_VM",
+  "title": "Tani Avartanam – with Anantha R. Krishnan",
+  "artist_ids": [
+   "umayalpuram-k-sivaraman"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "tani",
+  "channel": "GSengottaiyan Gurusamy",
+  "duration": 1342
+ },
+ {
+  "id": "6jx31BoQ0hg",
+  "title": "Mridangam Solo",
+  "artist_ids": [
+   "karaikudi-mani"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "tani",
+  "channel": "Asaf Blasberg Videographer",
+  "duration": 2005
+ },
+ {
+  "id": "tWJomtT9Nzs",
+  "title": "Mridangam Solo in Rupaka Talam",
+  "artist_ids": [
+   "karaikudi-mani"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": "Rupakam",
+  "type": "tani",
+  "channel": "Aditya R",
+  "duration": 983
+ },
+ {
+  "id": "cyq9qwIfnMk",
+  "title": "Masterful Mridangam Solo (Part 1)",
+  "artist_ids": [
+   "karaikudi-mani"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "tani",
+  "channel": "Aditya R",
+  "duration": 916
+ },
+ {
+  "id": "GI941wXkd6Y",
+  "title": "Tani Avartanam (from a D.K. Jayaraman concert)",
+  "artist_ids": [
+   "karaikudi-mani"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "tani",
+  "channel": "Ranganathan Srinivasan",
+  "duration": 1526
+ },
+ {
+  "id": "7O9nKqpWZ-M",
+  "title": "Tani Avartanam – with V. Suresh (ghatam)",
+  "artist_ids": [
+   "karaikudi-mani"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "tani",
+  "channel": "laya abhimaani",
+  "duration": 1601
+ },
+ {
+  "id": "aj2K8PGFc1Y",
+  "title": "Sruthi Laya – Bahudari (Adi)",
+  "artist_ids": [
+   "karaikudi-mani"
+  ],
+  "raga_id": "bahudari",
+  "composer_id": null,
+  "tala": "Adi",
+  "type": "instrumental",
+  "channel": "Karaikudi Mani, Eero Hemeenniemi - Topic",
+  "duration": 1533
+ },
+ {
+  "id": "JuUsQ3fSVdo",
+  "title": "Endaro Mahanubhavulu – Sruthi Laya Ensemble",
+  "artist_ids": [
+   "karaikudi-mani"
+  ],
+  "raga_id": "sri",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sai Brothers",
+  "duration": 755
+ },
+ {
+  "id": "TrE1LcLdnM8",
+  "title": "Siddhi Vinayakam (Shanmukhapriya) – Sruthi Laya Ensemble",
+  "artist_ids": [
+   "karaikudi-mani"
+  ],
+  "raga_id": "shanmukhapriya",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Sai Brothers",
+  "duration": 422
+ },
+ {
+  "id": "tnibE-quQuU",
+  "title": "Sruthi Laya Tala Vadya Ensemble with N. Ramani (1987)",
+  "artist_ids": [
+   "karaikudi-mani",
+   "n-ramani"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Mohan Ram",
+  "duration": 3587
+ },
+ {
+  "id": "6Vdfz2X-A2c",
+  "title": "Vallabha Nayakasya (Begada)",
+  "artist_ids": [
+   "tv-gopalakrishnan"
+  ],
+  "raga_id": "begada",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 244
+ },
+ {
+  "id": "jK6y2l9E-U8",
+  "title": "Samajavaragamana (Hindolam)",
+  "artist_ids": [
+   "tv-gopalakrishnan"
+  ],
+  "raga_id": "hindolam",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "India Inclusion Summit",
+  "duration": 592
+ },
+ {
+  "id": "rZjCTGi-SA8",
+  "title": "Raga Tilang (Adi)",
+  "artist_ids": [
+   "tv-gopalakrishnan"
+  ],
+  "raga_id": "tilang",
+  "composer_id": null,
+  "tala": "Adi",
+  "type": "other",
+  "channel": "Das Piya Music",
+  "duration": 482
+ },
+ {
+  "id": "3ZZy5GdGWHI",
+  "title": "Laya Sudha – Mridangam Solo",
+  "artist_ids": [
+   "tv-gopalakrishnan"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "tani",
+  "channel": "MRT Music - Carnatic Classical",
+  "duration": 1766
+ },
+ {
+  "id": "4YtpMhiIfD0",
+  "title": "Full Concert (1986)",
+  "artist_ids": [
+   "tv-gopalakrishnan"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Tabla Nick",
+  "duration": 3663
+ },
+ {
+  "id": "BuMkXcPI23k",
+  "title": "Vocal Concert (Podhigai TV)",
+  "artist_ids": [
+   "tv-gopalakrishnan"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Arvind Raghuraman",
+  "duration": 3543
+ },
+ {
+  "id": "UTTKT0I1UjQ",
+  "title": "Vatapi Ganapatim (Hamsadhwani)",
+  "artist_ids": [
+   "kadri-gopalnath"
+  ],
+  "raga_id": "hamsadhwani",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Mudhra Bhaskar",
+  "duration": 1217
+ },
+ {
+  "id": "VSGguHxHg38",
+  "title": "Endaro Mahanubhavulu (Sri)",
+  "artist_ids": [
+   "kadri-gopalnath"
+  ],
+  "raga_id": "sri",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 985
+ },
+ {
+  "id": "mUM1A6GbChc",
+  "title": "Nagumomu (Abheri)",
+  "artist_ids": [
+   "kadri-gopalnath"
+  ],
+  "raga_id": "abheri",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Ganesh S Acharya",
+  "duration": 2103
+ },
+ {
+  "id": "SPWTcEUUzGE",
+  "title": "Bho Shambho (Revati)",
+  "artist_ids": [
+   "kadri-gopalnath"
+  ],
+  "raga_id": "revati",
+  "composer_id": "dayananda-saraswati",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "GSengottaiyan Gurusamy",
+  "duration": 325
+ },
+ {
+  "id": "r4j7GqneRx8",
+  "title": "Raga Hamsadhwani (Darbar Festival)",
+  "artist_ids": [
+   "kadri-gopalnath"
+  ],
+  "raga_id": "hamsadhwani",
+  "composer_id": null,
+  "tala": null,
+  "type": "instrumental",
+  "channel": "darbarfestival",
+  "duration": 583
+ },
+ {
+  "id": "5FL4auC808A",
+  "title": "Ragam Tanam Pallavi – Chandrakauns",
+  "artist_ids": [
+   "kadri-gopalnath"
+  ],
+  "raga_id": "chandrakauns",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Carnatic Ecstasy",
+  "duration": 2560
+ },
+ {
+  "id": "8BW5xpUCKko",
+  "title": "Ragam Tanam Pallavi – Abheri (Adi)",
+  "artist_ids": [
+   "kadri-gopalnath"
+  ],
+  "raga_id": "abheri",
+  "composer_id": null,
+  "tala": "Adi",
+  "type": "RTP",
+  "channel": "Parameswaran Iyer",
+  "duration": 1580
+ },
+ {
+  "id": "HvJV2OD-_8s",
+  "title": "Fort Ramanavami Concert (2018)",
+  "artist_ids": [
+   "kadri-gopalnath"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Sree Ramaseva Mandali RCT",
+  "duration": 8311
+ },
+ {
+  "id": "AUAcm43Yags",
+  "title": "Ninnu Vina Namadendu (Navarasakannada)",
+  "artist_ids": [
+   "n-ramani"
+  ],
+  "raga_id": "navarasakannada",
+  "composer_id": "tyagaraja",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 377
+ },
+ {
+  "id": "mpMlJPLiYlw",
+  "title": "Idi Nyayama (Malavi)",
+  "artist_ids": [
+   "n-ramani"
+  ],
+  "raga_id": "malavi",
+  "composer_id": null,
+  "tala": null,
+  "type": "kriti",
+  "channel": "Gopalam Karamchedu",
+  "duration": 336
+ },
+ {
+  "id": "zraWhenQTJ4",
+  "title": "Endaro Mahanubhavulu",
+  "artist_ids": [
+   "n-ramani"
+  ],
+  "raga_id": "sri",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "indianchants",
+  "duration": 646
+ },
+ {
+  "id": "vqtVGX7c1Cs",
+  "title": "Ragam Tanam Pallavi – Ranjani",
+  "artist_ids": [
+   "n-ramani"
+  ],
+  "raga_id": "ranjani",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1190
+ },
+ {
+  "id": "Y-b2sAMxsUY",
+  "title": "Ragam Tanam Pallavi – Shanmukhapriya",
+  "artist_ids": [
+   "n-ramani"
+  ],
+  "raga_id": "shanmukhapriya",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1255
+ },
+ {
+  "id": "UuxKkivSf4s",
+  "title": "Ragam Tanam Pallavi – Hindolam",
+  "artist_ids": [
+   "n-ramani"
+  ],
+  "raga_id": "hindolam",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Dr. N. Ramani - Topic",
+  "duration": 1292
+ },
+ {
+  "id": "E4JUumEnOSo",
+  "title": "Ragam Tanam Pallavi – Arabhi",
+  "artist_ids": [
+   "n-ramani"
+  ],
+  "raga_id": "arabhi",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Anuradha Krishnan",
+  "duration": 2332
+ },
+ {
+  "id": "4I8xS3TENnc",
+  "title": "Flute Concert (1 hour)",
+  "artist_ids": [
+   "n-ramani"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "MyCarnatic",
+  "duration": 3537
+ },
+ {
+  "id": "K5rSl2xP5f8",
+  "title": "Bantureethi Kolu (Hamsanadam)",
+  "artist_ids": [
+   "shashank-subramanyam"
+  ],
+  "raga_id": "hamsanadam",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sangeetha Sekharam",
+  "duration": 901
+ },
+ {
+  "id": "vLgBz_Kh5oI",
+  "title": "Mokshamu Galada (Saramati)",
+  "artist_ids": [
+   "shashank-subramanyam"
+  ],
+  "raga_id": "saramati",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Nadham Carnatic Classical",
+  "duration": 3215
+ },
+ {
+  "id": "mGQKqFTd2kQ",
+  "title": "Raga Kambhoji – at The Music Academy",
+  "artist_ids": [
+   "shashank-subramanyam"
+  ],
+  "raga_id": "kambhoji",
+  "composer_id": null,
+  "tala": null,
+  "type": "instrumental",
+  "channel": "Shashank Subramanyam",
+  "duration": 3145
+ },
+ {
+  "id": "pmIUiybPT8k",
+  "title": "Raga Bindumalini (Darbar)",
+  "artist_ids": [
+   "shashank-subramanyam"
+  ],
+  "raga_id": "bindumalini",
+  "composer_id": null,
+  "tala": null,
+  "type": "instrumental",
+  "channel": "darbarfestival",
+  "duration": 817
+ },
+ {
+  "id": "Nwx4SOZu1hI",
+  "title": "Ragam Tanam Pallavi – Vagadeeshwari (Darbar)",
+  "artist_ids": [
+   "shashank-subramanyam"
+  ],
+  "raga_id": "vagadheeswari",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "darbarfestival",
+  "duration": 472
+ },
+ {
+  "id": "w0QAnQul_gM",
+  "title": "Ragam Tanam Pallavi – Brindavana Saranga (Adi)",
+  "artist_ids": [
+   "shashank-subramanyam"
+  ],
+  "raga_id": "brindavanasaranga",
+  "composer_id": null,
+  "tala": "Adi",
+  "type": "RTP",
+  "channel": "Mudhra Bhaskar",
+  "duration": 2032
+ },
+ {
+  "id": "3ly7T2Bvl5g",
+  "title": "Pallavi – Raga Dharmavati",
+  "artist_ids": [
+   "shashank-subramanyam"
+  ],
+  "raga_id": "dharmavati",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Shashank Subramanyam",
+  "duration": 1081
+ },
+ {
+  "id": "mMNUf_ycsPM",
+  "title": "Flute Concert – Music in Perpetuity 2024, R.R. Sabha",
+  "artist_ids": [
+   "shashank-subramanyam"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Rasika Ranjani Sabha, Chennai",
+  "duration": 8199
+ },
+ {
+  "id": "ucWhoTTeB3Q",
+  "title": "Manavyalakinchara (Nalinakanthi)",
+  "artist_ids": [
+   "jayanthi-kumaresh"
+  ],
+  "raga_id": "nalinakanthi",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Jayanthi Kumaresh Veena",
+  "duration": 347
+ },
+ {
+  "id": "jM9b2Qo5qwM",
+  "title": "Raga Shanmukhapriya (Darbar)",
+  "artist_ids": [
+   "jayanthi-kumaresh"
+  ],
+  "raga_id": "shanmukhapriya",
+  "composer_id": null,
+  "tala": null,
+  "type": "instrumental",
+  "channel": "darbarfestival",
+  "duration": 354
+ },
+ {
+  "id": "HYAOgON3RZs",
+  "title": "Ragam Shanmukhapriya (First Edition Arts)",
+  "artist_ids": [
+   "jayanthi-kumaresh"
+  ],
+  "raga_id": "shanmukhapriya",
+  "composer_id": null,
+  "tala": null,
+  "type": "instrumental",
+  "channel": "First Edition Arts Channel",
+  "duration": 3251
+ },
+ {
+  "id": "Fl5u7Ya7xJI",
+  "title": "Ragam Tanam Pallavi – Kharaharapriya",
+  "artist_ids": [
+   "jayanthi-kumaresh"
+  ],
+  "raga_id": "kharaharapriya",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Jayanthi Kumaresh Veena",
+  "duration": 1975
+ },
+ {
+  "id": "e-oH_xT-gYo",
+  "title": "Ragam Tanam Pallavi – Sarasangi",
+  "artist_ids": [
+   "jayanthi-kumaresh"
+  ],
+  "raga_id": "sarasangi",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "DDPodhigai",
+  "duration": 1453
+ },
+ {
+  "id": "tvfPTdsgjtQ",
+  "title": "Ragam Tanam Pallavi – Charukesi (AIR)",
+  "artist_ids": [
+   "jayanthi-kumaresh"
+  ],
+  "raga_id": "charukesi",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Gopalam Karamchedu",
+  "duration": 2763
+ },
+ {
+  "id": "6CagMJadhqY",
+  "title": "Ragam Tanam – Dharmavati",
+  "artist_ids": [
+   "jayanthi-kumaresh"
+  ],
+  "raga_id": "dharmavati",
+  "composer_id": null,
+  "tala": null,
+  "type": "alapana",
+  "channel": "Jayanthi Kumaresh Veena",
+  "duration": 1144
+ },
+ {
+  "id": "o5l8LCecVE0",
+  "title": "Live in Concert (December 2016)",
+  "artist_ids": [
+   "jayanthi-kumaresh"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Jayanthi Kumaresh Veena",
+  "duration": 7097
+ },
+ {
+  "id": "IsNgHxsbOyo",
+  "title": "Manasuloni (Hindolam)",
+  "artist_ids": [
+   "mysore-nagaraj-manjunath"
+  ],
+  "raga_id": "hindolam",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Bangalore Brothers",
+  "duration": 1480
+ },
+ {
+  "id": "pIAON-IZj74",
+  "title": "Vatapi Ganapatim – violin duet",
+  "artist_ids": [
+   "mysore-nagaraj-manjunath"
+  ],
+  "raga_id": "hamsadhwani",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Pradeep S Nair",
+  "duration": 991
+ },
+ {
+  "id": "gbSyMDGye-s",
+  "title": "Akhilandeswari Rakshamam (Dwijavanthi)",
+  "artist_ids": [
+   "mysore-nagaraj-manjunath"
+  ],
+  "raga_id": "dwijavanti",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Gayatri Fine Arts Global",
+  "duration": 1073
+ },
+ {
+  "id": "ScTR6HtfLi4",
+  "title": "Sri Varalakshmi Namastubhyam",
+  "artist_ids": [
+   "mysore-nagaraj-manjunath"
+  ],
+  "raga_id": "sri",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "percussiontrinity 🇮🇳",
+  "duration": 496
+ },
+ {
+  "id": "8akkfjZbiw4",
+  "title": "Raga Charukesi (Darbar)",
+  "artist_ids": [
+   "mysore-nagaraj-manjunath"
+  ],
+  "raga_id": "charukesi",
+  "composer_id": null,
+  "tala": null,
+  "type": "instrumental",
+  "channel": "darbarfestival",
+  "duration": 430
+ },
+ {
+  "id": "7RZ1sehhI6w",
+  "title": "Ragam Tanam Pallavi – Todi",
+  "artist_ids": [
+   "mysore-nagaraj-manjunath"
+  ],
+  "raga_id": "todi",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "chamataka",
+  "duration": 1218
+ },
+ {
+  "id": "O-EIyapEIFM",
+  "title": "Ragam Tanam Pallavi – Brindavana Saranga",
+  "artist_ids": [
+   "mysore-nagaraj-manjunath"
+  ],
+  "raga_id": "brindavanasaranga",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Anuradha Krishnan",
+  "duration": 1524
+ },
+ {
+  "id": "_0Y4SCYvAfU",
+  "title": "Violin Duet Concert – Cleveland Thyagaraja Festival 2024",
+  "artist_ids": [
+   "mysore-nagaraj-manjunath"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "RagamalikaTV",
+  "duration": 4866
+ },
+ {
+  "id": "N3IVJSAD02g",
+  "title": "Ghatam Solo – with T.M. Krishna (First Edition Arts)",
+  "artist_ids": [
+   "vikku-vinayakram",
+   "tm-krishna"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "tani",
+  "channel": "First Edition Arts Channel",
+  "duration": 1487
+ },
+ {
+  "id": "aTLIkF4yxBc",
+  "title": "Ghatam – MERU Concert",
+  "artist_ids": [
+   "vikku-vinayakram"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "tani",
+  "channel": "MERU Concerts",
+  "duration": 945
+ },
+ {
+  "id": "0FS5kqeGJT4",
+  "title": "Ghatam Solo",
+  "artist_ids": [
+   "vikku-vinayakram"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "tani",
+  "channel": "morsingtakehara",
+  "duration": 576
+ },
+ {
+  "id": "z-2NpeO68Fk",
+  "title": "Percussion – with Erode Nagaraj & Swaminathan Selvaganesh",
+  "artist_ids": [
+   "vikku-vinayakram"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "tani",
+  "channel": "Erode Nagaraj",
+  "duration": 1904
+ },
+ {
+  "id": "FS6ec2QUxSI",
+  "title": "Taal Vadya Kacheri – Shiv Tandav",
+  "artist_ids": [
+   "vikku-vinayakram"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "tani",
+  "channel": "Art And Artistes",
+  "duration": 262
+ },
+ {
+  "id": "4RufxN0uuCE",
+  "title": "Ghatam Trio – with Sukanya Ramgopal & Giridhar Udupa",
+  "artist_ids": [
+   "vikku-vinayakram"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "tani",
+  "channel": "Udupa Foundation",
+  "duration": 319
+ },
+ {
+  "id": "uByEJ9u6bKE",
+  "title": "Thillana (Darbar)",
+  "artist_ids": [
+   "lalgudi-krishnan-vijayalakshmi"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "tillana",
+  "channel": "darbarfestival",
+  "duration": 388
+ },
+ {
+  "id": "Qu243_fEV0M",
+  "title": "Bageshri Thillana",
+  "artist_ids": [
+   "lalgudi-krishnan-vijayalakshmi"
+  ],
+  "raga_id": "bageshri",
+  "composer_id": "lalgudi-jayaraman",
+  "tala": null,
+  "type": "tillana",
+  "channel": "Lalgudi G. Jayaraman - Topic",
+  "duration": 516
+ },
+ {
+  "id": "_wuemOx2-zA",
+  "title": "Revati Thillana",
+  "artist_ids": [
+   "lalgudi-krishnan-vijayalakshmi"
+  ],
+  "raga_id": "revati",
+  "composer_id": "lalgudi-jayaraman",
+  "tala": null,
+  "type": "tillana",
+  "channel": "Lalgudi G. Jayaraman - Topic",
+  "duration": 542
+ },
+ {
+  "id": "tKGCGoU8HW0",
+  "title": "Ananda Natamaduvar",
+  "artist_ids": [
+   "lalgudi-krishnan-vijayalakshmi"
+  ],
+  "raga_id": "purvikalyani",
+  "composer_id": "neelakanta-sivan",
+  "tala": null,
+  "type": "kriti",
+  "channel": "G.J.R. Krishnan - Topic",
+  "duration": 584
+ },
+ {
+  "id": "VtdhOrTPOgY",
+  "title": "Gati Neevani (Todi)",
+  "artist_ids": [
+   "lalgudi-krishnan-vijayalakshmi"
+  ],
+  "raga_id": "todi",
+  "composer_id": "tyagaraja",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Karnatik",
+  "duration": 1754
+ },
+ {
+  "id": "6QMe4ucOZQ0",
+  "title": "Unnai Thudikka (Kuntalavarali)",
+  "artist_ids": [
+   "lalgudi-krishnan-vijayalakshmi"
+  ],
+  "raga_id": "kuntalavarali",
+  "composer_id": "papanasam-sivan",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Karnatik",
+  "duration": 303
+ },
+ {
+  "id": "UvUj0JZScAM",
+  "title": "Ragam Tanam Pallavi – Ranjani",
+  "artist_ids": [
+   "lalgudi-krishnan-vijayalakshmi"
+  ],
+  "raga_id": "ranjani",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Carnatic Ecstasy",
+  "duration": 2005
+ },
+ {
+  "id": "052pA1gqzyc",
+  "title": "Ragam Tanam Pallavi – Natakurinji",
+  "artist_ids": [
+   "lalgudi-krishnan-vijayalakshmi"
+  ],
+  "raga_id": "natakurinji",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Karnatik",
+  "duration": 1643
+ },
+ {
+  "id": "6B-QRAB7E7A",
+  "title": "Violin Duet Concert (Mudhra)",
+  "artist_ids": [
+   "lalgudi-krishnan-vijayalakshmi"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Mudhra Bhaskar",
+  "duration": 7188
+ },
+ {
+  "id": "nZQT-vjwhxQ",
+  "title": "Mamava Sada Janani (Kanada) – violin solo",
+  "artist_ids": [
+   "akkarai-subhalakshmi"
+  ],
+  "raga_id": "kanada",
+  "composer_id": "swati-tirunal",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "layamusicindia",
+  "duration": 560
+ },
+ {
+  "id": "GpBji3URLEY",
+  "title": "Pranamamyaham (Gaula) – violin solo",
+  "artist_ids": [
+   "akkarai-subhalakshmi"
+  ],
+  "raga_id": "gaula",
+  "composer_id": "mysore-vasudevachar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "layamusicindia",
+  "duration": 379
+ },
+ {
+  "id": "W-om--Sm68E",
+  "title": "Raga Keeravani – Alapana",
+  "artist_ids": [
+   "akkarai-subhalakshmi"
+  ],
+  "raga_id": "keeravani",
+  "composer_id": null,
+  "tala": null,
+  "type": "alapana",
+  "channel": "Akkarai Subhalakshmi - Topic",
+  "duration": 1170
+ },
+ {
+  "id": "YefGWuia5F8",
+  "title": "Pallavi with Ragamalika Swarams (Keeravani, Ranjani, Behag)",
+  "artist_ids": [
+   "akkarai-subhalakshmi"
+  ],
+  "raga_id": "keeravani",
+  "composer_id": null,
+  "tala": "Adi",
+  "type": "RTP",
+  "channel": "Akkarai Subhalakshmi - Topic",
+  "duration": 1343
+ },
+ {
+  "id": "Tanxm__TOHE",
+  "title": "Sri Saraswati (Arabhi) – Akkarai Sisters",
+  "artist_ids": [
+   "akkarai-subhalakshmi"
+  ],
+  "raga_id": "arabhi",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "MadRasana Official",
+  "duration": 583
+ },
+ {
+  "id": "HUDIZwi6ROM",
+  "title": "Akkarai Sisters Violin – Cleveland Thyagaraja Festival 2025",
+  "artist_ids": [
+   "akkarai-subhalakshmi"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "RagamalikaTV",
+  "duration": 2854
+ },
+ {
+  "id": "aMWAaKBa03k",
+  "title": "Akkarai Sisters – Full Concert, MadRasana Festival 2020",
+  "artist_ids": [
+   "akkarai-subhalakshmi"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "MadRasana Official",
+  "duration": 6514
+ },
+ {
+  "id": "pE0hh-iLJjk",
+  "title": "Marubalka",
+  "artist_ids": [
+   "semmangudi-srinivasa-iyer"
+  ],
+  "raga_id": "sriranjani",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1050
+ },
+ {
+  "id": "6Xw2nuQiu40",
+  "title": "O Rangasayee",
+  "artist_ids": [
+   "semmangudi-srinivasa-iyer"
+  ],
+  "raga_id": "kambhoji",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1566
+ },
+ {
+  "id": "mTHnzPA8SP0",
+  "title": "Chakkani Raja Margamu",
+  "artist_ids": [
+   "semmangudi-srinivasa-iyer"
+  ],
+  "raga_id": "kharaharapriya",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1940
+ },
+ {
+  "id": "3t3TNT6WKxM",
+  "title": "Bhavayami Raghuramam",
+  "artist_ids": [
+   "semmangudi-srinivasa-iyer"
+  ],
+  "raga_id": "ragamalika",
+  "composer_id": "swati-tirunal",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "SRINIVAS DIXIT",
+  "duration": 708
+ },
+ {
+  "id": "869x34z5-x0",
+  "title": "Dakshinamurthe",
+  "artist_ids": [
+   "semmangudi-srinivasa-iyer"
+  ],
+  "raga_id": "shankarabharanam",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Misra Jhampa",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1301
+ },
+ {
+  "id": "ifG-e-3dAKE",
+  "title": "Endaro Mahanubhavulu",
+  "artist_ids": [
+   "semmangudi-srinivasa-iyer"
+  ],
+  "raga_id": "sri",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 782
+ },
+ {
+  "id": "N538h0p7Quo",
+  "title": "Deva Deva Kalayamithe",
+  "artist_ids": [
+   "semmangudi-srinivasa-iyer"
+  ],
+  "raga_id": "mayamalavagowla",
+  "composer_id": "swati-tirunal",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1122
+ },
+ {
+  "id": "QBn1fuosWIs",
+  "title": "Semmangudi Srinivasa Iyer – Music Academy Madras concert, December 1966",
+  "artist_ids": [
+   "semmangudi-srinivasa-iyer"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Vaak",
+  "duration": 11458
+ },
+ {
+  "id": "ooe9p-BuB7U",
+  "title": "Semmangudi Srinivasa Iyer with Palghat Mani Iyer – Palghat concert, 1963",
+  "artist_ids": [
+   "semmangudi-srinivasa-iyer",
+   "palghat-mani-iyer"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Vaak",
+  "duration": 10582
+ },
+ {
+  "id": "Oj_5mEEx2Lo",
+  "title": "Vatapi Ganapatim",
+  "artist_ids": [
+   "gn-balasubramaniam"
+  ],
+  "raga_id": "hamsadhwani",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Music Today",
+  "duration": 323
+ },
+ {
+  "id": "ImWLpJiEpGY",
+  "title": "Radha Sametha Krishna",
+  "artist_ids": [
+   "gn-balasubramaniam"
+  ],
+  "raga_id": "yamunakalyani",
+  "composer_id": "gnb",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 260
+ },
+ {
+  "id": "137vuqkokvw",
+  "title": "Himagiri Thanaye",
+  "artist_ids": [
+   "gn-balasubramaniam"
+  ],
+  "raga_id": "shuddhadhanyasi",
+  "composer_id": "muthiah-bhagavathar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 254
+ },
+ {
+  "id": "EGiNBB3Tq-k",
+  "title": "Brochevarevarura",
+  "artist_ids": [
+   "gn-balasubramaniam"
+  ],
+  "raga_id": "khamas",
+  "composer_id": "mysore-vasudevachar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Inreco Carnatic",
+  "duration": 2210
+ },
+ {
+  "id": "M6x4jl3qaa8",
+  "title": "Ragam Tanam Pallavi – Kalyani",
+  "artist_ids": [
+   "gn-balasubramaniam"
+  ],
+  "raga_id": "kalyani",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Rasika Ranjani Sabha, Chennai",
+  "duration": 2483
+ },
+ {
+  "id": "cRn1Ey4hzP0",
+  "title": "Dikku Theriyatha Kaattil",
+  "artist_ids": [
+   "gn-balasubramaniam"
+  ],
+  "raga_id": "ragamalika",
+  "composer_id": "subramania-bharati",
+  "tala": null,
+  "type": "other",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 336
+ },
+ {
+  "id": "6G7fH-giYwc",
+  "title": "Ananda Natesa",
+  "artist_ids": [
+   "gn-balasubramaniam"
+  ],
+  "raga_id": "todi",
+  "composer_id": "ramaswami-sivan",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 789
+ },
+ {
+  "id": "nKovLCc9CdQ",
+  "title": "Raghuvara Nannu",
+  "artist_ids": [
+   "gn-balasubramaniam"
+  ],
+  "raga_id": "pantuvarali",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 865
+ },
+ {
+  "id": "zlBSmPpLfN4",
+  "title": "Sudhamayi",
+  "artist_ids": [
+   "gn-balasubramaniam"
+  ],
+  "raga_id": "amritavarshini",
+  "composer_id": "muthiah-bhagavathar",
+  "tala": null,
+  "type": "kriti",
+  "channel": "SRINIVAS DIXIT",
+  "duration": 447
+ },
+ {
+  "id": "X3WqyqKPMpY",
+  "title": "G.N. Balasubramaniam – Music Academy concert, 29 Dec 1964",
+  "artist_ids": [
+   "gn-balasubramaniam"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Mallela Srinivas Dixit",
+  "duration": 11213
+ },
+ {
+  "id": "Gl-aoK9n4tM",
+  "title": "Eppo Varuvaro",
+  "artist_ids": [
+   "madurai-mani-iyer"
+  ],
+  "raga_id": "jonpuri",
+  "composer_id": "gopalakrishna-bharati",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 457
+ },
+ {
+  "id": "VY2hk3bF_D0",
+  "title": "Sarasa Sama Dana",
+  "artist_ids": [
+   "madurai-mani-iyer"
+  ],
+  "raga_id": "kapinarayani",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1660
+ },
+ {
+  "id": "qZDHwkUYbqs",
+  "title": "English Note",
+  "artist_ids": [
+   "madurai-mani-iyer"
+  ],
+  "raga_id": "shankarabharanam",
+  "composer_id": "muthiah-bhagavathar",
+  "tala": null,
+  "type": "other",
+  "channel": "Madurai Mani Iyar - Topic",
+  "duration": 206
+ },
+ {
+  "id": "TKfA0a07vQo",
+  "title": "Kana Kan Kodi Vendum",
+  "artist_ids": [
+   "madurai-mani-iyer"
+  ],
+  "raga_id": "kambhoji",
+  "composer_id": "papanasam-sivan",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1566
+ },
+ {
+  "id": "cx7B3q1W_7Q",
+  "title": "Thaye Yashoda",
+  "artist_ids": [
+   "madurai-mani-iyer"
+  ],
+  "raga_id": "todi",
+  "composer_id": "oothukadu-venkata-kavi",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1042
+ },
+ {
+  "id": "fg65Hp6Pyvk",
+  "title": "Kapali Karunai Nilavu",
+  "artist_ids": [
+   "madurai-mani-iyer"
+  ],
+  "raga_id": "mohanam",
+  "composer_id": "papanasam-sivan",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 596
+ },
+ {
+  "id": "TQtAPE821Os",
+  "title": "Nada Tanumanisham",
+  "artist_ids": [
+   "madurai-mani-iyer"
+  ],
+  "raga_id": "chittaranjani",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 570
+ },
+ {
+  "id": "7EcrT6g01VI",
+  "title": "Madurai Mani Iyer – Tiruchendur temple concert, 1960",
+  "artist_ids": [
+   "madurai-mani-iyer",
+   "lalgudi-jayaraman"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Vaak",
+  "duration": 10857
+ },
+ {
+  "id": "SYbwZU2J7QM",
+  "title": "Evarimata",
+  "artist_ids": [
+   "ariyakudi-ramanuja-iyengar"
+  ],
+  "raga_id": "kambhoji",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 381
+ },
+ {
+  "id": "b8_33lhjzW4",
+  "title": "Sri Subrahmanyaya Namaste",
+  "artist_ids": [
+   "ariyakudi-ramanuja-iyengar"
+  ],
+  "raga_id": "kambhoji",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1475
+ },
+ {
+  "id": "uyZwFl_6vLc",
+  "title": "Bhakti Bicchamiyyave",
+  "artist_ids": [
+   "ariyakudi-ramanuja-iyengar"
+  ],
+  "raga_id": "shankarabharanam",
+  "composer_id": "tyagaraja",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Sangeetha Rasika",
+  "duration": 965
+ },
+ {
+  "id": "oGVrOOBjBhg",
+  "title": "Dasarathi Nee Runamu",
+  "artist_ids": [
+   "ariyakudi-ramanuja-iyengar"
+  ],
+  "raga_id": "todi",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1696
+ },
+ {
+  "id": "iBvMJiHOUFM",
+  "title": "Ninne Nera Namminanura",
+  "artist_ids": [
+   "ariyakudi-ramanuja-iyengar"
+  ],
+  "raga_id": "pantuvarali",
+  "composer_id": "tyagaraja",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Ramanujan",
+  "duration": 963
+ },
+ {
+  "id": "kQXnK9N-56U",
+  "title": "Tiruppavai – Thoomani Madathu",
+  "artist_ids": [
+   "ariyakudi-ramanuja-iyengar"
+  ],
+  "raga_id": "hamirkalyani",
+  "composer_id": "andal",
+  "tala": null,
+  "type": "other",
+  "channel": "Rasika Ranjani Sabha, Chennai",
+  "duration": 502
+ },
+ {
+  "id": "nlYyCw0FgYw",
+  "title": "Ariyakudi Ramanuja Iyengar – Radio Sangeet Sammelan concert, 1957",
+  "artist_ids": [
+   "ariyakudi-ramanuja-iyengar"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Vaak",
+  "duration": 6806
+ },
+ {
+  "id": "6Qm3TvwVYZ8",
+  "title": "Mahaganapatim",
+  "artist_ids": [
+   "md-ramanathan"
+  ],
+  "raga_id": "nata",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 440
+ },
+ {
+  "id": "Vra3vQk3Yss",
+  "title": "Endaro Mahanubhavulu",
+  "artist_ids": [
+   "md-ramanathan"
+  ],
+  "raga_id": "sri",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sangeetha Rasika",
+  "duration": 2700
+ },
+ {
+  "id": "UYo1GZsEjwE",
+  "title": "Samaja Vara Gamana",
+  "artist_ids": [
+   "md-ramanathan"
+  ],
+  "raga_id": "hindolam",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1845
+ },
+ {
+  "id": "SACqlR9E1E0",
+  "title": "Sagara Sayana Vibho",
+  "artist_ids": [
+   "md-ramanathan"
+  ],
+  "raga_id": "bageshri",
+  "composer_id": "md-ramanathan",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sangeetha Rasika",
+  "duration": 380
+ },
+ {
+  "id": "wLtkQugSnLs",
+  "title": "Giripai Nelakonna",
+  "artist_ids": [
+   "md-ramanathan"
+  ],
+  "raga_id": "sahana",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Raj Namboodiri",
+  "duration": 2076
+ },
+ {
+  "id": "YzObiPeFjzw",
+  "title": "Bhavayami Raghuramam",
+  "artist_ids": [
+   "md-ramanathan"
+  ],
+  "raga_id": "ragamalika",
+  "composer_id": "swati-tirunal",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Sangeetha Rasika",
+  "duration": 1861
+ },
+ {
+  "id": "2qntCGTwD0E",
+  "title": "Tyagaraja Gurum Ashraye",
+  "artist_ids": [
+   "md-ramanathan"
+  ],
+  "raga_id": "kedaram",
+  "composer_id": "md-ramanathan",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Sangeetha Rasika",
+  "duration": 1220
+ },
+ {
+  "id": "fXTv1tSQrGw",
+  "title": "M.D. Ramanathan – All India Radio Bangalore concert, 1964",
+  "artist_ids": [
+   "md-ramanathan"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Vaak",
+  "duration": 4119
+ },
+ {
+  "id": "vyWUU0z-tu0",
+  "title": "Baro Krishnayya",
+  "artist_ids": [
+   "ml-vasanthakumari"
+  ],
+  "raga_id": "ragamalika",
+  "composer_id": "kanaka-dasa",
+  "tala": "Adi",
+  "type": "bhajan",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 327
+ },
+ {
+  "id": "UK5q7iU-uRM",
+  "title": "Venkatachala Nilayam",
+  "artist_ids": [
+   "ml-vasanthakumari"
+  ],
+  "raga_id": "sindhubhairavi",
+  "composer_id": "purandara-dasa",
+  "tala": "Adi",
+  "type": "bhajan",
+  "channel": "Carnatic Ecstasy",
+  "duration": 215
+ },
+ {
+  "id": "c5HE1kArQgE",
+  "title": "Ragam Tanam Pallavi – Keeravani",
+  "artist_ids": [
+   "ml-vasanthakumari"
+  ],
+  "raga_id": "keeravani",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Carnatic Ecstasy",
+  "duration": 2425
+ },
+ {
+  "id": "tmSgOZY14ic",
+  "title": "Vasudevayani",
+  "artist_ids": [
+   "ml-vasanthakumari"
+  ],
+  "raga_id": "kalyani",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sangeetha Rasika",
+  "duration": 1150
+ },
+ {
+  "id": "9gmp6VKpSGE",
+  "title": "Innu Daya Barade",
+  "artist_ids": [
+   "ml-vasanthakumari"
+  ],
+  "raga_id": "kalyanavasantham",
+  "composer_id": "purandara-dasa",
+  "tala": null,
+  "type": "bhajan",
+  "channel": "Carnatic Ecstasy",
+  "duration": 365
+ },
+ {
+  "id": "yUuoVwc1Wqo",
+  "title": "Chesinadella",
+  "artist_ids": [
+   "ml-vasanthakumari"
+  ],
+  "raga_id": "todi",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "SRINIVAS DIXIT",
+  "duration": 1460
+ },
+ {
+  "id": "veJjGl5n8GM",
+  "title": "Ragam Tanam Pallavi – Shanmukhapriya",
+  "artist_ids": [
+   "ml-vasanthakumari"
+  ],
+  "raga_id": "shanmukhapriya",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "SRINIVAS DIXIT",
+  "duration": 3510
+ },
+ {
+  "id": "h9zH2X78XMY",
+  "title": "Marubalka",
+  "artist_ids": [
+   "ml-vasanthakumari"
+  ],
+  "raga_id": "sriranjani",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "AIR Raagam",
+  "duration": 519
+ },
+ {
+  "id": "fXyHguFT0Dg",
+  "title": "M.L. Vasanthakumari – Krishna Gana Sabha concert, 1966",
+  "artist_ids": [
+   "ml-vasanthakumari"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Vaak",
+  "duration": 9017
+ },
+ {
+  "id": "v_NDXqnfK1w",
+  "title": "M.L. Vasanthakumari with Palghat Mani Iyer – National Programme, 1979",
+  "artist_ids": [
+   "ml-vasanthakumari",
+   "palghat-mani-iyer"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Vaak",
+  "duration": 5030
+ },
+ {
+  "id": "U4jys7Zn5X4",
+  "title": "Sivakama Sundari",
+  "artist_ids": [
+   "dk-pattammal"
+  ],
+  "raga_id": "mukhari",
+  "composer_id": "papanasam-sivan",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 389
+ },
+ {
+  "id": "ixvvbxmxaYM",
+  "title": "Sri Subrahmanyaya Namaste",
+  "artist_ids": [
+   "dk-pattammal"
+  ],
+  "raga_id": "kambhoji",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "SRINIVAS DIXIT",
+  "duration": 1846
+ },
+ {
+  "id": "RA_qDYpSHPU",
+  "title": "Mamava Pattabhirama",
+  "artist_ids": [
+   "dk-pattammal"
+  ],
+  "raga_id": "manirangu",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "Sangeetha Rasika",
+  "duration": 1216
+ },
+ {
+  "id": "l1YH85PLDag",
+  "title": "Theeratha Vilayattu Pillai",
+  "artist_ids": [
+   "dk-pattammal"
+  ],
+  "raga_id": "ragamalika",
+  "composer_id": "subramania-bharati",
+  "tala": null,
+  "type": "other",
+  "channel": "SRINIVAS DIXIT",
+  "duration": 339
+ },
+ {
+  "id": "IuMU9G_7w-A",
+  "title": "Naan Oru Vilayattu Bommaiya",
+  "artist_ids": [
+   "dk-pattammal"
+  ],
+  "raga_id": "navarasakannada",
+  "composer_id": "papanasam-sivan",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 281
+ },
+ {
+  "id": "JOR2bVsVO4w",
+  "title": "Ragam Tanam Pallavi (Kadaikann)",
+  "artist_ids": [
+   "dk-pattammal"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 1303
+ },
+ {
+  "id": "PqCcmTFlqU4",
+  "title": "Dharma Samvardhini",
+  "artist_ids": [
+   "dk-pattammal"
+  ],
+  "raga_id": "madhyamavati",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Sangeetha Rasika",
+  "duration": 631
+ },
+ {
+  "id": "SzTEUbWJ4KU",
+  "title": "D.K. Pattammal & D.K. Jayaraman with Palghat Mani Iyer – Vani Mahal concert, 1969",
+  "artist_ids": [
+   "dk-pattammal",
+   "palghat-mani-iyer"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Vaak",
+  "duration": 8652
+ },
+ {
+  "id": "oGTmvHANe9Q",
+  "title": "Nagumomu Ganaleni",
+  "artist_ids": [
+   "m-balamuralikrishna"
+  ],
+  "raga_id": "abheri",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 800
+ },
+ {
+  "id": "j2Oxp-NG9sk",
+  "title": "Pibare Ramarasam",
+  "artist_ids": [
+   "m-balamuralikrishna"
+  ],
+  "raga_id": "ahirbhairav",
+  "composer_id": "sadasiva-brahmendra",
+  "tala": null,
+  "type": "bhajan",
+  "channel": "Dr. M. Balamurali Krishna - Topic",
+  "duration": 337
+ },
+ {
+  "id": "arDGGBKE5i4",
+  "title": "Thillana – Brindavani",
+  "artist_ids": [
+   "m-balamuralikrishna"
+  ],
+  "raga_id": "brindavanasaranga",
+  "composer_id": "m-balamuralikrishna",
+  "tala": "Adi",
+  "type": "tillana",
+  "channel": "SonyMusicIndiaVEVO",
+  "duration": 310
+ },
+ {
+  "id": "KMYhX7MtoQM",
+  "title": "Thillana – Kuntalavarali",
+  "artist_ids": [
+   "m-balamuralikrishna"
+  ],
+  "raga_id": "kuntalavarali",
+  "composer_id": "m-balamuralikrishna",
+  "tala": "Adi",
+  "type": "tillana",
+  "channel": "SonyMusicIndiaVEVO",
+  "duration": 330
+ },
+ {
+  "id": "9XN9cEe1iQo",
+  "title": "Endaro Mahanubhavulu",
+  "artist_ids": [
+   "m-balamuralikrishna"
+  ],
+  "raga_id": "sri",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "SonyMusicIndiaVEVO",
+  "duration": 769
+ },
+ {
+  "id": "8Y_TgGRDChg",
+  "title": "Omkarakarini",
+  "artist_ids": [
+   "m-balamuralikrishna"
+  ],
+  "raga_id": "lavangi",
+  "composer_id": "m-balamuralikrishna",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Music Today",
+  "duration": 581
+ },
+ {
+  "id": "MkwL226LKyc",
+  "title": "Paluke Bangaramayena",
+  "artist_ids": [
+   "m-balamuralikrishna"
+  ],
+  "raga_id": "anandabhairavi",
+  "composer_id": "bhadrachala-ramadasu",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 245
+ },
+ {
+  "id": "PI6h2rCFapI",
+  "title": "Brova Bharama",
+  "artist_ids": [
+   "m-balamuralikrishna"
+  ],
+  "raga_id": "bahudari",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "M. Balamuralikrishna - Topic",
+  "duration": 158
+ },
+ {
+  "id": "KCVdhK5dLhw",
+  "title": "M. Balamuralikrishna – Pittsburgh concert (video), 1979",
+  "artist_ids": [
+   "m-balamuralikrishna"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Vaak",
+  "duration": 8742
+ },
+ {
+  "id": "HPGMh822iLc",
+  "title": "M. Balamuralikrishna – The Concert (full)",
+  "artist_ids": [
+   "m-balamuralikrishna"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Amutham Music Videos",
+  "duration": 3476
+ },
+ {
+  "id": "y-Cs-q9KPMY",
+  "title": "Thillana – Sindhubhairavi",
+  "artist_ids": [
+   "lalgudi-jayaraman"
+  ],
+  "raga_id": "sindhubhairavi",
+  "composer_id": "lalgudi-jayaraman",
+  "tala": "Adi",
+  "type": "tillana",
+  "channel": "Lalgudi Jayaraman - God of Violin",
+  "duration": 452
+ },
+ {
+  "id": "sO4AKa02H2U",
+  "title": "Thillana – Mohanakalyani (The Dance of Sound)",
+  "artist_ids": [
+   "lalgudi-jayaraman"
+  ],
+  "raga_id": "mohanakalyani",
+  "composer_id": "lalgudi-jayaraman",
+  "tala": "Adi",
+  "type": "tillana",
+  "channel": "SADASIVAN KM",
+  "duration": 333
+ },
+ {
+  "id": "jao6d6fcB58",
+  "title": "Thillana – Behag (AIR concert)",
+  "artist_ids": [
+   "lalgudi-jayaraman",
+   "palghat-mani-iyer"
+  ],
+  "raga_id": "behag",
+  "composer_id": "lalgudi-jayaraman",
+  "tala": null,
+  "type": "tillana",
+  "channel": "Mysore Vadiraj",
+  "duration": 383
+ },
+ {
+  "id": "ZfK9flbA9jY",
+  "title": "Mokshamu Galada",
+  "artist_ids": [
+   "lalgudi-jayaraman"
+  ],
+  "raga_id": "saramati",
+  "composer_id": "tyagaraja",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Lalgudi G Jayaraman",
+  "duration": 467
+ },
+ {
+  "id": "_xUzD-8RtHE",
+  "title": "Varnam – Charukesi",
+  "artist_ids": [
+   "lalgudi-jayaraman"
+  ],
+  "raga_id": "charukesi",
+  "composer_id": "lalgudi-jayaraman",
+  "tala": "Adi",
+  "type": "varnam",
+  "channel": "Lalgudi Jayaraman - God of Violin",
+  "duration": 363
+ },
+ {
+  "id": "yxzMQ4MRHL8",
+  "title": "Nagumomu Ganaleni",
+  "artist_ids": [
+   "lalgudi-jayaraman"
+  ],
+  "raga_id": "abheri",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sangeetha Rasika",
+  "duration": 640
+ },
+ {
+  "id": "906f0WXWuAk",
+  "title": "Anyayamu Seyakura",
+  "artist_ids": [
+   "lalgudi-jayaraman"
+  ],
+  "raga_id": "kapi",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 545
+ },
+ {
+  "id": "W-n0C5CSzl0",
+  "title": "Raga Kalyani – Akashvani Sangeet Sammelan, 1974",
+  "artist_ids": [
+   "lalgudi-jayaraman"
+  ],
+  "raga_id": "kalyani",
+  "composer_id": null,
+  "tala": null,
+  "type": "instrumental",
+  "channel": "AIR Raagam",
+  "duration": 1745
+ },
+ {
+  "id": "xxfNtrYCvRo",
+  "title": "Raghuvamsa Sudha (violin–flute duet with N. Ramani)",
+  "artist_ids": [
+   "lalgudi-jayaraman",
+   "n-ramani"
+  ],
+  "raga_id": "kadanakuthuhalam",
+  "composer_id": "patnam-subramania-iyer",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 550
+ },
+ {
+  "id": "VnLZtBey6l4",
+  "title": "Lalgudi Jayaraman with Karaikudi Mani – Music Academy concert, 1982",
+  "artist_ids": [
+   "lalgudi-jayaraman",
+   "karaikudi-mani"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Aditya R",
+  "duration": 9344
+ },
+ {
+  "id": "5NLPl_QuPwU",
+  "title": "Lalgudi Jayaraman & Srimathi Brahmanandam with Palghat Mani Iyer – concert, 1971",
+  "artist_ids": [
+   "lalgudi-jayaraman",
+   "palghat-mani-iyer"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Lalgudi Fans",
+  "duration": 10766
+ },
+ {
+  "id": "ashtqoP9eYc",
+  "title": "Nidhi Chala Sukhama",
+  "artist_ids": [
+   "tn-krishnan"
+  ],
+  "raga_id": "kalyani",
+  "composer_id": "tyagaraja",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1580
+ },
+ {
+  "id": "uhY7lj5MZ1o",
+  "title": "Raga Sindhu Bhairavi",
+  "artist_ids": [
+   "tn-krishnan"
+  ],
+  "raga_id": "sindhubhairavi",
+  "composer_id": null,
+  "tala": null,
+  "type": "instrumental",
+  "channel": "Saregama Hindustani Classical",
+  "duration": 1303
+ },
+ {
+  "id": "ZPA_5u2Ep0c",
+  "title": "Enduku Dayaradura",
+  "artist_ids": [
+   "tn-krishnan"
+  ],
+  "raga_id": "todi",
+  "composer_id": "tyagaraja",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Anuradha Krishnan",
+  "duration": 1431
+ },
+ {
+  "id": "eFgRv3pa_K4",
+  "title": "Raghuvamsa Sudha",
+  "artist_ids": [
+   "tn-krishnan"
+  ],
+  "raga_id": "kadanakuthuhalam",
+  "composer_id": "patnam-subramania-iyer",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Music Today",
+  "duration": 458
+ },
+ {
+  "id": "2s_qV_cnWYg",
+  "title": "Evarura Ninnuvina",
+  "artist_ids": [
+   "tn-krishnan"
+  ],
+  "raga_id": "mohanam",
+  "composer_id": "tyagaraja",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 961
+ },
+ {
+  "id": "_kLZFPgWUjU",
+  "title": "Enduku Peddala",
+  "artist_ids": [
+   "tn-krishnan"
+  ],
+  "raga_id": "shankarabharanam",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1716
+ },
+ {
+  "id": "8vLUr_wjgeU",
+  "title": "T.N. Krishnan – Siri Fort Auditorium concert, Delhi, 1993",
+  "artist_ids": [
+   "tn-krishnan"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Vaak",
+  "duration": 3861
+ },
+ {
+  "id": "TVApZxWFo4A",
+  "title": "Varugalamo",
+  "artist_ids": [
+   "kv-narayanaswamy"
+  ],
+  "raga_id": "manji",
+  "composer_id": "gopalakrishna-bharati",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "Sangeetha Rasika",
+  "duration": 680
+ },
+ {
+  "id": "6P7KiglY78Y",
+  "title": "Krishna Nee Begane Baro",
+  "artist_ids": [
+   "kv-narayanaswamy"
+  ],
+  "raga_id": "yamunakalyani",
+  "composer_id": "vyasatirtha",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "Music Today",
+  "duration": 397
+ },
+ {
+  "id": "Ql-Lq_kyutQ",
+  "title": "Srinivasa Tava Charanau",
+  "artist_ids": [
+   "kv-narayanaswamy"
+  ],
+  "raga_id": "kharaharapriya",
+  "composer_id": "papanasam-sivan",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Sangeetha Rasika",
+  "duration": 2038
+ },
+ {
+  "id": "CnY6ppk1j5U",
+  "title": "Enneramum Undan Sannidhiyil",
+  "artist_ids": [
+   "kv-narayanaswamy"
+  ],
+  "raga_id": "devagandhari",
+  "composer_id": "gopalakrishna-bharati",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 385
+ },
+ {
+  "id": "sWzbR3c48yU",
+  "title": "Kana Vendamo",
+  "artist_ids": [
+   "kv-narayanaswamy"
+  ],
+  "raga_id": "sriranjani",
+  "composer_id": "papanasam-sivan",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Sangeetha Rasika",
+  "duration": 491
+ },
+ {
+  "id": "Hggbb4PWxX0",
+  "title": "Ragam Tanam Pallavi – Sahana",
+  "artist_ids": [
+   "kv-narayanaswamy"
+  ],
+  "raga_id": "sahana",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Sangeetha Rasika",
+  "duration": 2603
+ },
+ {
+  "id": "p4Qt-9xM1WM",
+  "title": "Tanayuni Brova",
+  "artist_ids": [
+   "kv-narayanaswamy"
+  ],
+  "raga_id": "bhairavi",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sangeetha Rasika",
+  "duration": 1359
+ },
+ {
+  "id": "s2c3ARkWflE",
+  "title": "K.V. Narayanaswamy – Music Academy concert, 30 Dec 1975",
+  "artist_ids": [
+   "kv-narayanaswamy"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Vaak",
+  "duration": 9170
+ },
+ {
+  "id": "bBPDMxYF_Bs",
+  "title": "Bho Shambho",
+  "artist_ids": [
+   "maharajapuram-santhanam"
+  ],
+  "raga_id": "revati",
+  "composer_id": "dayananda-saraswati",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 440
+ },
+ {
+  "id": "lTGRPv77wDg",
+  "title": "Sri Chakra Raja Simhasaneshwari",
+  "artist_ids": [
+   "maharajapuram-santhanam"
+  ],
+  "raga_id": "ragamalika",
+  "composer_id": "agastyar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 405
+ },
+ {
+  "id": "t_4FKECbF1E",
+  "title": "Narayana Ninna Namada (live, 1982)",
+  "artist_ids": [
+   "maharajapuram-santhanam"
+  ],
+  "raga_id": "shuddhadhanyasi",
+  "composer_id": "purandara-dasa",
+  "tala": "Khanda Chapu",
+  "type": "kriti",
+  "channel": "Kosmik Music",
+  "duration": 1349
+ },
+ {
+  "id": "ZAbJR2F_3ys",
+  "title": "Vilayada Ithu Nerama",
+  "artist_ids": [
+   "maharajapuram-santhanam"
+  ],
+  "raga_id": "shanmukhapriya",
+  "composer_id": "tn-bala",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 222
+ },
+ {
+  "id": "9JUkMy9sZ3U",
+  "title": "Unnai Allal Vere Gati",
+  "artist_ids": [
+   "maharajapuram-santhanam"
+  ],
+  "raga_id": "kalyani",
+  "composer_id": "papanasam-sivan",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1490
+ },
+ {
+  "id": "LMXsRLNIDJc",
+  "title": "Govardhana Giridhara",
+  "artist_ids": [
+   "maharajapuram-santhanam"
+  ],
+  "raga_id": null,
+  "composer_id": "narayana-tirtha",
+  "tala": null,
+  "type": "bhajan",
+  "channel": "Subramanian Krishnan",
+  "duration": 460
+ },
+ {
+  "id": "hxh-rrjiCWs",
+  "title": "Thillana – Sivaranjani",
+  "artist_ids": [
+   "maharajapuram-santhanam"
+  ],
+  "raga_id": "shivaranjani",
+  "composer_id": "maharajapuram-santhanam",
+  "tala": "Adi",
+  "type": "tillana",
+  "channel": "INRECO Carnatic Songs",
+  "duration": 402
+ },
+ {
+  "id": "MU0cOUvWKD4",
+  "title": "Innum En Manam (Charukesi varnam)",
+  "artist_ids": [
+   "maharajapuram-santhanam"
+  ],
+  "raga_id": "charukesi",
+  "composer_id": "lalgudi-jayaraman",
+  "tala": "Adi",
+  "type": "varnam",
+  "channel": "Carnatic Ecstasy",
+  "duration": 445
+ },
+ {
+  "id": "2LOmZROuFVI",
+  "title": "Maharajapuram Santhanam – Pittsburgh concert (video), 1990",
+  "artist_ids": [
+   "maharajapuram-santhanam"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Vaak",
+  "duration": 10289
+ },
+ {
+  "id": "W0Zl049vbQM",
+  "title": "Maharajapuram Santhanam – Deepavali concert, Music Academy, 1978",
+  "artist_ids": [
+   "maharajapuram-santhanam"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Vaak",
+  "duration": 9143
+ },
+ {
+  "id": "qzD6rJmnj48",
+  "title": "Yala Padare (padam)",
+  "artist_ids": [
+   "t-brinda-t-muktha"
+  ],
+  "raga_id": "begada",
+  "composer_id": null,
+  "tala": null,
+  "type": "padam",
+  "channel": "Vaak",
+  "duration": 388
+ },
+ {
+  "id": "yNRWtgfusRU",
+  "title": "Todi padam",
+  "artist_ids": [
+   "t-brinda-t-muktha"
+  ],
+  "raga_id": "todi",
+  "composer_id": null,
+  "tala": null,
+  "type": "padam",
+  "channel": "Suswara Lahari Archive of Rare Carnatic Recordings",
+  "duration": 690
+ },
+ {
+  "id": "D71LrQh-Jbc",
+  "title": "Payyada Paimida (padam)",
+  "artist_ids": [
+   "t-brinda-t-muktha"
+  ],
+  "raga_id": "nadanamakriya",
+  "composer_id": "kshetrayya",
+  "tala": null,
+  "type": "padam",
+  "channel": "BrindaMukthi",
+  "duration": 475
+ },
+ {
+  "id": "6o0S7N5aX34",
+  "title": "Mora Topu (padam)",
+  "artist_ids": [
+   "t-brinda-t-muktha"
+  ],
+  "raga_id": "sahana",
+  "composer_id": "kshetrayya",
+  "tala": null,
+  "type": "padam",
+  "channel": "BrindaMukthi",
+  "duration": 731
+ },
+ {
+  "id": "kuu-0JbZv7M",
+  "title": "Smara Sundaranguni (javali)",
+  "artist_ids": [
+   "t-brinda-t-muktha"
+  ],
+  "raga_id": "paras",
+  "composer_id": "dharmapuri-subbarayar",
+  "tala": null,
+  "type": "javali",
+  "channel": "BrindaMukthi",
+  "duration": 293
+ },
+ {
+  "id": "cFRWiRy2zRM",
+  "title": "Tyagarajaya Namaste",
+  "artist_ids": [
+   "t-brinda-t-muktha"
+  ],
+  "raga_id": "begada",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Sangeetha Rasika",
+  "duration": 1195
+ },
+ {
+  "id": "gPdxBdLXDV8",
+  "title": "Shankaracharyam",
+  "artist_ids": [
+   "t-brinda-t-muktha"
+  ],
+  "raga_id": "shankarabharanam",
+  "composer_id": "subbarama-dikshitar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "BrindaMukthi",
+  "duration": 1266
+ },
+ {
+  "id": "ApfQMET__go",
+  "title": "T. Brinda – Sangita Kalanidhi concert, Music Academy, 1976",
+  "artist_ids": [
+   "t-brinda-t-muktha"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Vaak",
+  "duration": 5710
+ },
+ {
+  "id": "GKMbJXt4XCk",
+  "title": "T. Brinda & T. Muktha – All India Radio concert, 1963",
+  "artist_ids": [
+   "t-brinda-t-muktha"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Vaak",
+  "duration": 4162
+ },
+ {
+  "id": "4I38UjIRslw",
+  "title": "Mridangam Solo",
+  "artist_ids": [
+   "palghat-mani-iyer"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "tani",
+  "channel": "Palghat Mani Iyer - Topic",
+  "duration": 1204
+ },
+ {
+  "id": "xmdyHBTqJik",
+  "title": "Mridangam Solo",
+  "artist_ids": [
+   "palghat-mani-iyer"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "tani",
+  "channel": "Indiandrumbeats",
+  "duration": 600
+ },
+ {
+  "id": "A141Fgqg1Io",
+  "title": "Tani Avartanam duet with Palani Subramania Pillai (kanjira)",
+  "artist_ids": [
+   "palghat-mani-iyer"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "tani",
+  "channel": "Ramanujan",
+  "duration": 1355
+ },
+ {
+  "id": "l8papVTIfWk",
+  "title": "Tani Avartanam (from an Ariyakudi Ramanuja Iyengar concert)",
+  "artist_ids": [
+   "palghat-mani-iyer",
+   "ariyakudi-ramanuja-iyengar"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "tani",
+  "channel": "Ramanujan",
+  "duration": 392
+ },
+ {
+  "id": "97xEb_3QK3s",
+  "title": "Mridangam Solo – Khanda Eka Talam",
+  "artist_ids": [
+   "palghat-mani-iyer"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": "Khanda Eka",
+  "type": "tani",
+  "channel": "kaushik Sridhar",
+  "duration": 507
+ },
+ {
+  "id": "JX4vKFS_rgE",
+  "title": "Todi Raga Alapana",
+  "artist_ids": [
+   "tn-rajarathnam-pillai"
+  ],
+  "raga_id": "todi",
+  "composer_id": null,
+  "tala": null,
+  "type": "alapana",
+  "channel": "Serpent Maigre",
+  "duration": 407
+ },
+ {
+  "id": "dYGeAzBAlK0",
+  "title": "Ragam Tanam Pallavi – Todi",
+  "artist_ids": [
+   "tn-rajarathnam-pillai"
+  ],
+  "raga_id": "todi",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Carnatic Ecstasy",
+  "duration": 2660
+ },
+ {
+  "id": "UeIUV_BEk00",
+  "title": "Shanmukhapriya Alapana – Vallinayaka",
+  "artist_ids": [
+   "tn-rajarathnam-pillai"
+  ],
+  "raga_id": "shanmukhapriya",
+  "composer_id": null,
+  "tala": null,
+  "type": "alapana",
+  "channel": "Serpent Maigre",
+  "duration": 398
+ },
+ {
+  "id": "hAoW4rNS_R0",
+  "title": "Kalyani (78 rpm)",
+  "artist_ids": [
+   "tn-rajarathnam-pillai"
+  ],
+  "raga_id": "kalyani",
+  "composer_id": null,
+  "tala": null,
+  "type": "instrumental",
+  "channel": "APKoil N Sapthagireesan",
+  "duration": 402
+ },
+ {
+  "id": "uk8uF2JIOJM",
+  "title": "Kambhoji Raga Alapana",
+  "artist_ids": [
+   "tn-rajarathnam-pillai"
+  ],
+  "raga_id": "kambhoji",
+  "composer_id": null,
+  "tala": null,
+  "type": "alapana",
+  "channel": "Serpent Maigre",
+  "duration": 366
+ },
+ {
+  "id": "CDWJsC7APbQ",
+  "title": "Bhairavi Alapana",
+  "artist_ids": [
+   "tn-rajarathnam-pillai"
+  ],
+  "raga_id": "bhairavi",
+  "composer_id": null,
+  "tala": null,
+  "type": "alapana",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1103
+ },
+ {
+  "id": "kL93SivIIdw",
+  "title": "Ragam Tanam Pallavi – Keeravani",
+  "artist_ids": [
+   "tn-rajarathnam-pillai"
+  ],
+  "raga_id": "keeravani",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Indu Narayanan",
+  "duration": 4091
+ },
+ {
+  "id": "E8L2CGpcagk",
+  "title": "T.N. Rajaratnam Pillai – Nadaswaram live concert",
+  "artist_ids": [
+   "tn-rajarathnam-pillai"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "SRINIVAS DIXIT",
+  "duration": 7426
+ },
+ {
+  "id": "giDyzq31Gwg",
+  "title": "Raghuvamsa Sudha",
+  "artist_ids": [
+   "emani-sankara-sastri"
+  ],
+  "raga_id": "kadanakuthuhalam",
+  "composer_id": "patnam-subramania-iyer",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "MRT Music - Carnatic Classical",
+  "duration": 490
+ },
+ {
+  "id": "icWUNKomkTo",
+  "title": "Etavunara",
+  "artist_ids": [
+   "emani-sankara-sastri"
+  ],
+  "raga_id": "kalyani",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Dr. Emani Sankara Sastry - Topic",
+  "duration": 593
+ },
+ {
+  "id": "bPPrLKnZBnQ",
+  "title": "Jagadanandakaraka",
+  "artist_ids": [
+   "emani-sankara-sastri"
+  ],
+  "raga_id": "nata",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Dr. Emani Sankara Sastry - Topic",
+  "duration": 442
+ },
+ {
+  "id": "jQmboyQB3QA",
+  "title": "Ragam Tanam Pallavi – Kalyani",
+  "artist_ids": [
+   "emani-sankara-sastri"
+  ],
+  "raga_id": "kalyani",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Das Piya Music",
+  "duration": 2003
+ },
+ {
+  "id": "PWK1_yIsh4E",
+  "title": "Ganamurthe",
+  "artist_ids": [
+   "emani-sankara-sastri"
+  ],
+  "raga_id": "ganamurti",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "V Radhakrishna Chamarti",
+  "duration": 1131
+ },
+ {
+  "id": "-zMRWlvjbSg",
+  "title": "Sringara Lahari",
+  "artist_ids": [
+   "emani-sankara-sastri"
+  ],
+  "raga_id": "nilambari",
+  "composer_id": "lingaraja-urs",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Srirangam Ramaraj",
+  "duration": 496
+ },
+ {
+  "id": "p9TlzcG9PVs",
+  "title": "Emani Sankara Sastri – veena concert with M.S. Gopalakrishnan & Trichy Sankaran",
+  "artist_ids": [
+   "emani-sankara-sastri"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Raju Asokan",
+  "duration": 8041
+ },
+ {
+  "id": "00VyCq-9ZK0",
+  "title": "Emani Sankara Sastri & Lalgudi Jayaraman – veena–violin concert",
+  "artist_ids": [
+   "emani-sankara-sastri",
+   "lalgudi-jayaraman"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Mohan Ram",
+  "duration": 8251
+ },
+ {
+  "id": "KNLJ9Tsa0Hs",
+  "title": "O Jagadamba",
+  "artist_ids": [
+   "tr-mahalingam"
+  ],
+  "raga_id": "anandabhairavi",
+  "composer_id": "syama-sastri",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Best of Carnatic Flute",
+  "duration": 1051
+ },
+ {
+  "id": "MZ-f1F6kG6s",
+  "title": "Raga Kapi",
+  "artist_ids": [
+   "tr-mahalingam"
+  ],
+  "raga_id": "kapi",
+  "composer_id": null,
+  "tala": null,
+  "type": "instrumental",
+  "channel": "Best of Carnatic Flute",
+  "duration": 1398
+ },
+ {
+  "id": "I14agXo0R58",
+  "title": "Ragam Tanam Pallavi – Kalyani",
+  "artist_ids": [
+   "tr-mahalingam"
+  ],
+  "raga_id": "kalyani",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Best of Carnatic Flute",
+  "duration": 2228
+ },
+ {
+  "id": "4eHiuEEnQ3Q",
+  "title": "Kaddanuvariki",
+  "artist_ids": [
+   "tr-mahalingam"
+  ],
+  "raga_id": "todi",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Best of Carnatic Flute",
+  "duration": 2017
+ },
+ {
+  "id": "xSBxm1EFd5Q",
+  "title": "Viriboni (varnam)",
+  "artist_ids": [
+   "tr-mahalingam"
+  ],
+  "raga_id": "bhairavi",
+  "composer_id": "pachimiriam-adiyappa",
+  "tala": "Ata",
+  "type": "varnam",
+  "channel": "Carnatic Ecstasy",
+  "duration": 872
+ },
+ {
+  "id": "VAtZp33A-dE",
+  "title": "Ragam Tanam Pallavi – Kambhoji",
+  "artist_ids": [
+   "tr-mahalingam"
+  ],
+  "raga_id": "kambhoji",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Gopalam Karamchedu",
+  "duration": 2780
+ },
+ {
+  "id": "bNPeGD5qGrU",
+  "title": "Shankarabharanam (with T.N. Krishnan, violin)",
+  "artist_ids": [
+   "tr-mahalingam",
+   "tn-krishnan"
+  ],
+  "raga_id": "shankarabharanam",
+  "composer_id": null,
+  "tala": null,
+  "type": "instrumental",
+  "channel": "Ramanujan",
+  "duration": 1596
+ },
+ {
+  "id": "Ia9NrfUHxrk",
+  "title": "T.R. Mahalingam (Flute Mali) – Krishna Gana Sabha concert, 1970",
+  "artist_ids": [
+   "tr-mahalingam"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Vaak",
+  "duration": 10938
+ },
+ {
+  "id": "duT0Bg6GCik",
+  "title": "Koti Nadulu",
+  "artist_ids": [
+   "voleti-venkatesvarulu"
+  ],
+  "raga_id": "todi",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Bhaskaran Shivaraman",
+  "duration": 1646
+ },
+ {
+  "id": "tx4rmSzf9kQ",
+  "title": "Kori Sevimparare",
+  "artist_ids": [
+   "voleti-venkatesvarulu"
+  ],
+  "raga_id": "kharaharapriya",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1535
+ },
+ {
+  "id": "ckS2dYzo0NY",
+  "title": "Paripurna Kama",
+  "artist_ids": [
+   "voleti-venkatesvarulu"
+  ],
+  "raga_id": "purvikalyani",
+  "composer_id": "tyagaraja",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Bhaskaran Shivaraman",
+  "duration": 1400
+ },
+ {
+  "id": "QW0n_KaIQY4",
+  "title": "Entati Kuluke",
+  "artist_ids": [
+   "voleti-venkatesvarulu"
+  ],
+  "raga_id": "kalyani",
+  "composer_id": null,
+  "tala": "Rupakam",
+  "type": "javali",
+  "channel": "Carnatic Ecstasy",
+  "duration": 382
+ },
+ {
+  "id": "DfGpN-zVzkY",
+  "title": "Emanadichevo",
+  "artist_ids": [
+   "voleti-venkatesvarulu"
+  ],
+  "raga_id": "sahana",
+  "composer_id": "tyagaraja",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 508
+ },
+ {
+  "id": "uSfSV5nR31s",
+  "title": "Kandarpa Janaka",
+  "artist_ids": [
+   "voleti-venkatesvarulu"
+  ],
+  "raga_id": "valaji",
+  "composer_id": "annamacharya",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Bhaskaran Shivaraman",
+  "duration": 348
+ },
+ {
+  "id": "yTEuYfg7YnI",
+  "title": "Voleti Venkateswarlu with Lalgudi Jayaraman & Umayalpuram Sivaraman – Music Academy concert, 1982",
+  "artist_ids": [
+   "voleti-venkatesvarulu",
+   "lalgudi-jayaraman",
+   "umayalpuram-k-sivaraman"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Prakashrao Narayanan",
+  "duration": 7389
+ },
+ {
+  "id": "TAxaaGj7gIs",
+  "title": "Nagalingam Bhajeham",
+  "artist_ids": [
+   "s-ramanathan"
+  ],
+  "raga_id": "shankarabharanam",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Bhaskaran Shivaraman",
+  "duration": 2351
+ },
+ {
+  "id": "aqvJETZyVQ8",
+  "title": "Odi Barayya",
+  "artist_ids": [
+   "s-ramanathan"
+  ],
+  "raga_id": "bhairavi",
+  "composer_id": "purandara-dasa",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Bhaskaran Shivaraman",
+  "duration": 932
+ },
+ {
+  "id": "9tbuBL80EBA",
+  "title": "Bale Balendu Bhushani",
+  "artist_ids": [
+   "s-ramanathan"
+  ],
+  "raga_id": "reetigowla",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Raj Namboodiri",
+  "duration": 1320
+ },
+ {
+  "id": "nuSx29Az7aU",
+  "title": "Neelakantham Bhajeham",
+  "artist_ids": [
+   "s-ramanathan"
+  ],
+  "raga_id": "kedaragowla",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Jagdish Ramamurthy",
+  "duration": 700
+ },
+ {
+  "id": "YzXTTfYLndU",
+  "title": "Sri Kumara Nagaralaye",
+  "artist_ids": [
+   "s-ramanathan"
+  ],
+  "raga_id": "atana",
+  "composer_id": "swati-tirunal",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Raj Namboodiri",
+  "duration": 920
+ },
+ {
+  "id": "TVsi1wfbenc",
+  "title": "Sri Satyanarayanam",
+  "artist_ids": [
+   "s-ramanathan"
+  ],
+  "raga_id": "shubhapantuvarali",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Ananda HS",
+  "duration": 1277
+ },
+ {
+  "id": "g1v-WOx5PGk",
+  "title": "Dikshitar Navagraha Kritis",
+  "artist_ids": [
+   "s-ramanathan"
+  ],
+  "raga_id": null,
+  "composer_id": "muthuswami-dikshitar",
+  "tala": null,
+  "type": "other",
+  "channel": "MRT Music - Bhakthi Sagara",
+  "duration": 3379
+ },
+ {
+  "id": "7sDr20gvscM",
+  "title": "Dr. S. Ramanathan with Lalgudi Jayaraman – full concert",
+  "artist_ids": [
+   "s-ramanathan",
+   "lalgudi-jayaraman"
+  ],
+  "raga_id": null,
+  "composer_id": null,
+  "tala": null,
+  "type": "concert",
+  "channel": "Carnatic Centre",
+  "duration": 7198
+ },
+ {
+  "id": "_pjyGClTg3w",
+  "title": "Swara Raga Sudha",
+  "artist_ids": [
+   "semmangudi-srinivasa-iyer"
+  ],
+  "raga_id": "shankarabharanam",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1286
+ },
+ {
+  "id": "nA1CSNsrdqA",
+  "title": "Akshaya Linga Vibho (Veena)",
+  "artist_ids": [
+   "jayanthi-kumaresh"
+  ],
+  "raga_id": "shankarabharanam",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "Jayanthi Kumaresh Veena",
+  "duration": 2632
+ },
+ {
+  "id": "AazxDZLXP-c",
+  "title": "Enduku Peddala",
+  "artist_ids": [
+   "ranjani-gayatri"
+  ],
+  "raga_id": "shankarabharanam",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Ranjani - Gayatri",
+  "duration": 4088
+ },
+ {
+  "id": "xr9ZgBjdIQQ",
+  "title": "Shankarabharanam Ragam (Violin)",
+  "artist_ids": [
+   "lalgudi-jayaraman"
+  ],
+  "raga_id": "shankarabharanam",
+  "composer_id": null,
+  "tala": null,
+  "type": "alapana",
+  "channel": "Lalgudi G. Jayaraman - Topic",
+  "duration": 1014
+ },
+ {
+  "id": "YJq3pT5jX1U",
+  "title": "Nidhi Chala Sukhama",
+  "artist_ids": [
+   "ariyakudi-ramanuja-iyengar"
+  ],
+  "raga_id": "kalyani",
+  "composer_id": "tyagaraja",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1600
+ },
+ {
+  "id": "rO9gXgJ721U",
+  "title": "Himadri Suthe",
+  "artist_ids": [
+   "bombay-jayashri"
+  ],
+  "raga_id": "kalyani",
+  "composer_id": "syama-sastri",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 1287
+ },
+ {
+  "id": "p_FJcnR92LI",
+  "title": "Kamalambam Bhajare (Mandolin)",
+  "artist_ids": [
+   "u-srinivas"
+  ],
+  "raga_id": "kalyani",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "U. Srinivas - Topic",
+  "duration": 1135
+ },
+ {
+  "id": "OwSHptbA2Ss",
+  "title": "Kalyani Raga Alapana",
+  "artist_ids": [
+   "abhishek-raghuram"
+  ],
+  "raga_id": "kalyani",
+  "composer_id": null,
+  "tala": null,
+  "type": "alapana",
+  "channel": "Mysore Music",
+  "duration": 1231
+ },
+ {
+  "id": "NiDO4qKKUPE",
+  "title": "Todi Alapana",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": "todi",
+  "composer_id": null,
+  "tala": null,
+  "type": "alapana",
+  "channel": "Sanjay Subrahmanyan",
+  "duration": 347
+ },
+ {
+  "id": "11zijEOD7QI",
+  "title": "Koti Nadulu",
+  "artist_ids": [
+   "kv-narayanaswamy"
+  ],
+  "raga_id": "todi",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1640
+ },
+ {
+  "id": "xEqygGiDnt4",
+  "title": "Kamalambike",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": "todi",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "M. S. Subbulakshmi - Topic",
+  "duration": 1829
+ },
+ {
+  "id": "48RnOnzznCg",
+  "title": "Viriboni (Varnam)",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": "bhairavi",
+  "composer_id": "pachimiriam-adiyappa",
+  "tala": "Ata",
+  "type": "varnam",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 449
+ },
+ {
+  "id": "uZOM0XBDJCs",
+  "title": "Balagopala",
+  "artist_ids": [
+   "md-ramanathan"
+  ],
+  "raga_id": "bhairavi",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "mdramanathan",
+  "duration": 928
+ },
+ {
+  "id": "Cf19_QL5k4Y",
+  "title": "Ragam Tanam Pallavi in Bhairavi",
+  "artist_ids": [
+   "semmangudi-srinivasa-iyer"
+  ],
+  "raga_id": "bhairavi",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Shashank Ravichandir",
+  "duration": 2765
+ },
+ {
+  "id": "Dc_v3P6YZJI",
+  "title": "Chintayama Kanda Mulakandam",
+  "artist_ids": [
+   "t-brinda-t-muktha"
+  ],
+  "raga_id": "bhairavi",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Sangeetha Rasika",
+  "duration": 826
+ },
+ {
+  "id": "uI8C_zGbgc4",
+  "title": "Chakkani Rajamargamu (Live)",
+  "artist_ids": [
+   "semmangudi-srinivasa-iyer"
+  ],
+  "raga_id": "kharaharapriya",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Semmangudi Srinivasa Iyer - Topic",
+  "duration": 1651
+ },
+ {
+  "id": "xjnqcwR4EhM",
+  "title": "Rama Nee Samanamevaru",
+  "artist_ids": [
+   "madurai-mani-iyer"
+  ],
+  "raga_id": "kharaharapriya",
+  "composer_id": "tyagaraja",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1625
+ },
+ {
+  "id": "ezaxTFLRfk0",
+  "title": "Nadachi Nadachi (Flute)",
+  "artist_ids": [
+   "n-ramani"
+  ],
+  "raga_id": "kharaharapriya",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1311
+ },
+ {
+  "id": "KoQXtXVnUUY",
+  "title": "Ragam Tanam Pallavi in Kharaharapriya",
+  "artist_ids": [
+   "malladi-brothers"
+  ],
+  "raga_id": "kharaharapriya",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Mumbai Carnatic Music",
+  "duration": 2107
+ },
+ {
+  "id": "ja63WCTTTSU",
+  "title": "O Rangasayee",
+  "artist_ids": [
+   "semmangudi-srinivasa-iyer"
+  ],
+  "raga_id": "kambhoji",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sangeetha Rasika",
+  "duration": 1785
+ },
+ {
+  "id": "VozYhMhQUU8",
+  "title": "Maa Janaki",
+  "artist_ids": [
+   "maharajapuram-santhanam"
+  ],
+  "raga_id": "kambhoji",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1515
+ },
+ {
+  "id": "BLjk261HKj8",
+  "title": "Kambhoji Raga Alapana",
+  "artist_ids": [
+   "sikkil-gurucharan"
+  ],
+  "raga_id": "kambhoji",
+  "composer_id": null,
+  "tala": null,
+  "type": "alapana",
+  "channel": "Sikkil Official",
+  "duration": 864
+ },
+ {
+  "id": "bvzCov-8ON8",
+  "title": "Kuzhaloodhi Manamellam (Saxophone)",
+  "artist_ids": [
+   "kadri-gopalnath"
+  ],
+  "raga_id": "kambhoji",
+  "composer_id": "oothukadu-venkata-kavi",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "INRECO Carnatic Songs",
+  "duration": 408
+ },
+ {
+  "id": "3qmn3OKdHwM",
+  "title": "Nannu Palimpa",
+  "artist_ids": [
+   "maharajapuram-santhanam"
+  ],
+  "raga_id": "mohanam",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "INRECO Carnatic Songs",
+  "duration": 580
+ },
+ {
+  "id": "3BUB8K-bzZ0",
+  "title": "Kapali Karunai Nilavu",
+  "artist_ids": [
+   "madurai-mani-iyer"
+  ],
+  "raga_id": "mohanam",
+  "composer_id": "papanasam-sivan",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sangeetha Rasika",
+  "duration": 918
+ },
+ {
+  "id": "zWgL3dGfNLQ",
+  "title": "Mohana Rama",
+  "artist_ids": [
+   "aruna-sairam"
+  ],
+  "raga_id": "mohanam",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1620
+ },
+ {
+  "id": "2g-EkGf0L8M",
+  "title": "Raga Mohanam (Violin, AIR National Programme 1982)",
+  "artist_ids": [
+   "kunnakudi-vaidyanathan"
+  ],
+  "raga_id": "mohanam",
+  "composer_id": null,
+  "tala": null,
+  "type": "instrumental",
+  "channel": "AIR Raagam",
+  "duration": 930
+ },
+ {
+  "id": "sIraU65Ta90",
+  "title": "Vatapi Ganapatim",
+  "artist_ids": [
+   "gn-balasubramaniam"
+  ],
+  "raga_id": "hamsadhwani",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Shashank Ravichandir",
+  "duration": 542
+ },
+ {
+  "id": "HfQ1rSU4V28",
+  "title": "Vatapi Ganapatim (Saxophone)",
+  "artist_ids": [
+   "kadri-gopalnath"
+  ],
+  "raga_id": "hamsadhwani",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1047
+ },
+ {
+  "id": "KhTvo6tv3HM",
+  "title": "Vatapi Ganapatim (Mandolin)",
+  "artist_ids": [
+   "u-srinivas"
+  ],
+  "raga_id": "hamsadhwani",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "U. Srinivas - Topic",
+  "duration": 542
+ },
+ {
+  "id": "piiPmtMkf1s",
+  "title": "Ragam Tanam Pallavi in Saveri",
+  "artist_ids": [
+   "semmangudi-srinivasa-iyer"
+  ],
+  "raga_id": "saveri",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Carnatic Ecstasy",
+  "duration": 2512
+ },
+ {
+  "id": "L3Cx8Evcy8g",
+  "title": "Sri Kamakoti",
+  "artist_ids": [
+   "dk-pattammal"
+  ],
+  "raga_id": "saveri",
+  "composer_id": "mysore-sadashiva-rao",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1730
+ },
+ {
+  "id": "1aFZJxF0KOs",
+  "title": "Sarasuda Ninne Kori (Varnam)",
+  "artist_ids": [
+   "s-sowmya"
+  ],
+  "raga_id": "saveri",
+  "composer_id": "kothavasal-venkatarama-iyer",
+  "tala": "Adi",
+  "type": "varnam",
+  "channel": "Charsur Arts Foundation",
+  "duration": 348
+ },
+ {
+  "id": "SwEvswK7pVI",
+  "title": "Sri Rajagopala",
+  "artist_ids": [
+   "ramakrishnan-murthy"
+  ],
+  "raga_id": "saveri",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Mumbai Carnatic Music",
+  "duration": 1627
+ },
+ {
+  "id": "Z87k6MsvDnU",
+  "title": "Ragam Tanam Pallavi in Begada",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": "begada",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Sanjay Subrahmanyan - Topic",
+  "duration": 2195
+ },
+ {
+  "id": "pKjrQ39brzk",
+  "title": "Inta Chalamu (Varnam)",
+  "artist_ids": [
+   "md-ramanathan"
+  ],
+  "raga_id": "begada",
+  "composer_id": "veena-kuppayyar",
+  "tala": "Adi",
+  "type": "varnam",
+  "channel": "Carnatic Ecstasy",
+  "duration": 605
+ },
+ {
+  "id": "-wYZH_8dDjQ",
+  "title": "Sankari Neeve",
+  "artist_ids": [
+   "voleti-venkatesvarulu"
+  ],
+  "raga_id": "begada",
+  "composer_id": "subbaraya-sastri",
+  "tala": null,
+  "type": "kriti",
+  "channel": "NZ CM",
+  "duration": 1336
+ },
+ {
+  "id": "DUBUkGm6kMg",
+  "title": "Kamakshi",
+  "artist_ids": [
+   "vijay-siva"
+  ],
+  "raga_id": "begada",
+  "composer_id": "syama-sastri",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Jagdish Ramamurthy",
+  "duration": 603
+ },
+ {
+  "id": "Vog63WOl54o",
+  "title": "Giripai Nelakonna",
+  "artist_ids": [
+   "md-ramanathan"
+  ],
+  "raga_id": "sahana",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "M.d. Ramanathan - Topic",
+  "duration": 1037
+ },
+ {
+  "id": "FvsA9vg0t_o",
+  "title": "Ee Vasudha (Violin)",
+  "artist_ids": [
+   "lalgudi-jayaraman",
+   "lalgudi-krishnan-vijayalakshmi",
+   "karaikudi-mani",
+   "vikku-vinayakram"
+  ],
+  "raga_id": "sahana",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Lalgudi Jayaraman - God of Violin",
+  "duration": 450
+ },
+ {
+  "id": "8wq5AdinH8Y",
+  "title": "Karunimpa (Varnam)",
+  "artist_ids": [
+   "tm-krishna"
+  ],
+  "raga_id": "sahana",
+  "composer_id": "tiruvottiyur-tyagayya",
+  "tala": "Adi",
+  "type": "varnam",
+  "channel": "sadAvidyAnusamhati",
+  "duration": 376
+ },
+ {
+  "id": "kmMgeTQrWmw",
+  "title": "Sri Vatapi Ganapatiye",
+  "artist_ids": [
+   "bombay-jayashri"
+  ],
+  "raga_id": "sahana",
+  "composer_id": "papanasam-sivan",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Charsur Arts Foundation",
+  "duration": 353
+ },
+ {
+  "id": "tBzhvjCF3nQ",
+  "title": "Marivere Gati",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": "anandabhairavi",
+  "composer_id": "syama-sastri",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "Sanjay Subrahmanyan",
+  "duration": 571
+ },
+ {
+  "id": "NRYYgO6fgaY",
+  "title": "O Jagadamba",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": "anandabhairavi",
+  "composer_id": "syama-sastri",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 935
+ },
+ {
+  "id": "vXdsI6mv0RE",
+  "title": "Marivere Gati (Veena)",
+  "artist_ids": [
+   "jayanthi-kumaresh"
+  ],
+  "raga_id": "anandabhairavi",
+  "composer_id": "syama-sastri",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "Jayanthi Kumaresh Veena",
+  "duration": 501
+ },
+ {
+  "id": "b2LPZSYDZyk",
+  "title": "Himachala Tanaya",
+  "artist_ids": [
+   "s-sowmya"
+  ],
+  "raga_id": "anandabhairavi",
+  "composer_id": "syama-sastri",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Suswara Lahari Archive of Rare Carnatic Recordings",
+  "duration": 850
+ },
+ {
+  "id": "Bjg04Pn6qu8",
+  "title": "Samaja Vara Gamana",
+  "artist_ids": [
+   "m-balamuralikrishna"
+  ],
+  "raga_id": "hindolam",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "SRINIVAS DIXIT",
+  "duration": 1864
+ },
+ {
+  "id": "VVns6DGRqGs",
+  "title": "Samaja Vara Gamana",
+  "artist_ids": [
+   "ml-vasanthakumari"
+  ],
+  "raga_id": "hindolam",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 711
+ },
+ {
+  "id": "SNshrU36Iuc",
+  "title": "Ma Ramanan",
+  "artist_ids": [
+   "p-unnikrishnan"
+  ],
+  "raga_id": "hindolam",
+  "composer_id": "papanasam-sivan",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "INRECO Carnatic Songs",
+  "duration": 331
+ },
+ {
+  "id": "oVo8AjK28OI",
+  "title": "Ragam Tanam Pallavi in Hindolam (Violin Duet)",
+  "artist_ids": [
+   "mysore-nagaraj-manjunath"
+  ],
+  "raga_id": "hindolam",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Nagesh",
+  "duration": 4045
+ },
+ {
+  "id": "Jy-QHwIOFas",
+  "title": "Evvari Bodhana (Varnam)",
+  "artist_ids": [
+   "aruna-sairam"
+  ],
+  "raga_id": "abhogi",
+  "composer_id": "patnam-subramania-iyer",
+  "tala": "Adi",
+  "type": "varnam",
+  "channel": "Aruna Sairam",
+  "duration": 297
+ },
+ {
+  "id": "fT9kwOM6Nnc",
+  "title": "Sabhapatikku Veru Deivam",
+  "artist_ids": [
+   "bombay-jayashri"
+  ],
+  "raga_id": "abhogi",
+  "composer_id": "gopalakrishna-bharati",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "INRECO Carnatic Songs",
+  "duration": 414
+ },
+ {
+  "id": "S9eDi9fP7DA",
+  "title": "Ragam Tanam Pallavi in Abhogi",
+  "artist_ids": [
+   "ml-vasanthakumari"
+  ],
+  "raga_id": "abhogi",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Anuradha Krishnan",
+  "duration": 3081
+ },
+ {
+  "id": "ftLEm2PG1-s",
+  "title": "Nannu Brova Nee Kinta",
+  "artist_ids": [
+   "m-balamuralikrishna"
+  ],
+  "raga_id": "abhogi",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 370
+ },
+ {
+  "id": "qC8MmJATaRs",
+  "title": "Palinchu Kamakshi",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": "madhyamavati",
+  "composer_id": "syama-sastri",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 611
+ },
+ {
+  "id": "7f_zB1GgVKQ",
+  "title": "Rama Katha Sudha",
+  "artist_ids": [
+   "semmangudi-srinivasa-iyer"
+  ],
+  "raga_id": "madhyamavati",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Ranganathan Srinivasan",
+  "duration": 643
+ },
+ {
+  "id": "f8AkiIsZzso",
+  "title": "Nadupai Balikeru",
+  "artist_ids": [
+   "dk-pattammal"
+  ],
+  "raga_id": "madhyamavati",
+  "composer_id": "tyagaraja",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 915
+ },
+ {
+  "id": "CNYIILn_oSY",
+  "title": "Palinchu Kamakshi",
+  "artist_ids": [
+   "sandeep-narayan"
+  ],
+  "raga_id": "madhyamavati",
+  "composer_id": "syama-sastri",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "The Peninsula Studios",
+  "duration": 2041
+ },
+ {
+  "id": "wMiksDqNq1Q",
+  "title": "Sami Ninne (Varnam)",
+  "artist_ids": [
+   "amrutha-venkatesh"
+  ],
+  "raga_id": "sri",
+  "composer_id": "karur-devudu-iyer",
+  "tala": "Adi",
+  "type": "varnam",
+  "channel": "Amrutha Venkatesh",
+  "duration": 447
+ },
+ {
+  "id": "IwhkjGVtIuY",
+  "title": "Sri Varalakshmi",
+  "artist_ids": [
+   "bombay-jayashri"
+  ],
+  "raga_id": "sri",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Bombay Jayashree - Topic",
+  "duration": 324
+ },
+ {
+  "id": "WVE_7fsrw0A",
+  "title": "Endaro Mahanubhavulu (Saxophone)",
+  "artist_ids": [
+   "kadri-gopalnath"
+  ],
+  "raga_id": "sri",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Kalaimamani Kadri Gopalnath - Topic",
+  "duration": 742
+ },
+ {
+  "id": "k6srqC0lwPM",
+  "title": "Ragam Tanam Pallavi in Pantuvarali (Khanda Ekam, Live)",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": "pantuvarali",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Sanjay Subrahmanyan - Topic",
+  "duration": 2277
+ },
+ {
+  "id": "E--gHU5vnnA",
+  "title": "Ragam Tanam Pallavi in Pantuvarali (Violin, Doordarshan)",
+  "artist_ids": [
+   "akkarai-subhalakshmi"
+  ],
+  "raga_id": "pantuvarali",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Guruvayurappa Dhasan",
+  "duration": 1532
+ },
+ {
+  "id": "MGk7v5d3kgE",
+  "title": "Siva Siva Siva Enarada",
+  "artist_ids": [
+   "ranjani-gayatri"
+  ],
+  "raga_id": "pantuvarali",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "darbarfestival",
+  "duration": 569
+ },
+ {
+  "id": "16dIDxk9tbE",
+  "title": "Raghuvara Nannu",
+  "artist_ids": [
+   "kv-narayanaswamy"
+  ],
+  "raga_id": "pantuvarali",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 720
+ },
+ {
+  "id": "YTgiDjU3EPI",
+  "title": "Kaligiyunte",
+  "artist_ids": [
+   "ranjani-gayatri"
+  ],
+  "raga_id": "keeravani",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Ranjani - Gayatri - Topic",
+  "duration": 3710
+ },
+ {
+  "id": "YkFNCPO-350",
+  "title": "Keeravani Raga Alapana",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": "keeravani",
+  "composer_id": null,
+  "tala": null,
+  "type": "alapana",
+  "channel": "Sanjay Subrahmanyan",
+  "duration": 700
+ },
+ {
+  "id": "ZTUeOEevQhI",
+  "title": "Vananai Madi Sudiya",
+  "artist_ids": [
+   "bharat-sundar"
+  ],
+  "raga_id": "keeravani",
+  "composer_id": null,
+  "tala": "Misra Chapu",
+  "type": "other",
+  "channel": "Kalpanaswaram Carnatic Music Channel",
+  "duration": 1474
+ },
+ {
+  "id": "BENNXBVgz-I",
+  "title": "Amba Vani",
+  "artist_ids": [
+   "nithyasree-mahadevan"
+  ],
+  "raga_id": "keeravani",
+  "composer_id": "muthiah-bhagavathar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Nithyasree - Topic",
+  "duration": 684
+ },
+ {
+  "id": "3VsG6qAKExI",
+  "title": "Rama Rama Gunaseema (Mandolin)",
+  "artist_ids": [
+   "u-srinivas"
+  ],
+  "raga_id": "simhendramadhyamam",
+  "composer_id": "swati-tirunal",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Shobana Prakash",
+  "duration": 1585
+ },
+ {
+  "id": "Y6MEQB4woec",
+  "title": "Needu Charanamule (Veena)",
+  "artist_ids": [
+   "jayanthi-kumaresh"
+  ],
+  "raga_id": "simhendramadhyamam",
+  "composer_id": "kv-srinivasa-iyengar",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Shobana Prakash",
+  "duration": 1605
+ },
+ {
+  "id": "A2mAxqtow3I",
+  "title": "Asaindadum Mayil",
+  "artist_ids": [
+   "sudha-ragunathan"
+  ],
+  "raga_id": "simhendramadhyamam",
+  "composer_id": "oothukadu-venkata-kavi",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Subramanian Krishnan",
+  "duration": 1625
+ },
+ {
+  "id": "DDPKsYdI8Us",
+  "title": "Natajana Paripalaka",
+  "artist_ids": [
+   "ml-vasanthakumari"
+  ],
+  "raga_id": "simhendramadhyamam",
+  "composer_id": "tyagaraja",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1605
+ },
+ {
+  "id": "_t0KV-Ym3Xs",
+  "title": "Ragam Tanam Pallavi in Shanmukhapriya (Flute)",
+  "artist_ids": [
+   "tr-mahalingam"
+  ],
+  "raga_id": "shanmukhapriya",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Bhaskaran Shivaraman",
+  "duration": 1748
+ },
+ {
+  "id": "GTQB2qEeZAk",
+  "title": "Ragam Tanam Pallavi in Shanmukhapriya (Khanda Triputa)",
+  "artist_ids": [
+   "ramakrishnan-murthy"
+  ],
+  "raga_id": "shanmukhapriya",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Bharat Sangeeth",
+  "duration": 3332
+ },
+ {
+  "id": "cS18Lmw1Yb0",
+  "title": "Parvati Nayakane",
+  "artist_ids": [
+   "ml-vasanthakumari"
+  ],
+  "raga_id": "shanmukhapriya",
+  "composer_id": "papanasam-sivan",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sangeetha Rasika",
+  "duration": 1730
+ },
+ {
+  "id": "dSYpNADEiEM",
+  "title": "Marivere Dikkevarayya",
+  "artist_ids": [
+   "amrutha-venkatesh"
+  ],
+  "raga_id": "shanmukhapriya",
+  "composer_id": "patnam-subramania-iyer",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Kalpanaswaram Carnatic Music Channel",
+  "duration": 2735
+ },
+ {
+  "id": "IqFcqEa34Nw",
+  "title": "Dinamani Vamsa",
+  "artist_ids": [
+   "ranjani-gayatri"
+  ],
+  "raga_id": "harikambhoji",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Ranjani - Gayatri",
+  "duration": 513
+ },
+ {
+  "id": "WUkViRiTB_o",
+  "title": "Enthara Neethana",
+  "artist_ids": [
+   "dk-pattammal"
+  ],
+  "raga_id": "harikambhoji",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "D. K. Pattammal - Topic",
+  "duration": 388
+ },
+ {
+  "id": "IyM2isaKEQs",
+  "title": "Undedi Ramudu",
+  "artist_ids": [
+   "maharajapuram-santhanam"
+  ],
+  "raga_id": "harikambhoji",
+  "composer_id": "tyagaraja",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1105
+ },
+ {
+  "id": "bIxyAbL4xnY",
+  "title": "Enthara Neethana (Live)",
+  "artist_ids": [
+   "kunnakudi-m-balamuralikrishna"
+  ],
+  "raga_id": "harikambhoji",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Bmusician Studios - Topic",
+  "duration": 526
+ },
+ {
+  "id": "rWBHP8LK8RE",
+  "title": "Kana Kana Ruchira",
+  "artist_ids": [
+   "kunnakudi-m-balamuralikrishna"
+  ],
+  "raga_id": "varali",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Nadham Carnatic Classical",
+  "duration": 838
+ },
+ {
+  "id": "h2fliF2naZg",
+  "title": "Mamava Meenakshi (Sydney Opera House)",
+  "artist_ids": [
+   "bombay-jayashri"
+  ],
+  "raga_id": "varali",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "BhoomijaTrust",
+  "duration": 677
+ },
+ {
+  "id": "9fHVa1rWKjk",
+  "title": "Eti Janmamidi",
+  "artist_ids": [
+   "abhishek-raghuram"
+  ],
+  "raga_id": "varali",
+  "composer_id": "tyagaraja",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "Charsur Arts Foundation",
+  "duration": 709
+ },
+ {
+  "id": "33kdp4HKIgc",
+  "title": "Seshachala Nayakam",
+  "artist_ids": [
+   "kv-narayanaswamy"
+  ],
+  "raga_id": "varali",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Sangeetha Rasika",
+  "duration": 1430
+ },
+ {
+  "id": "D62Ey2Vnlxo",
+  "title": "Jagadanandakaraka",
+  "artist_ids": [
+   "m-balamuralikrishna"
+  ],
+  "raga_id": "nata",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "SonyMusicIndiaVEVO",
+  "duration": 773
+ },
+ {
+  "id": "jGQuIeX-L1k",
+  "title": "Jagadanandakaraka",
+  "artist_ids": [
+   "malladi-brothers"
+  ],
+  "raga_id": "nata",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Music Today",
+  "duration": 670
+ },
+ {
+  "id": "8xbCnyDzHH4",
+  "title": "Swaminatha Paripalaya",
+  "artist_ids": [
+   "ranjani-gayatri"
+  ],
+  "raga_id": "nata",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Ranjani - Gayatri",
+  "duration": 312
+ },
+ {
+  "id": "CtupFYY2KeY",
+  "title": "Sarasiruhasana Priye",
+  "artist_ids": [
+   "semmangudi-srinivasa-iyer"
+  ],
+  "raga_id": "nata",
+  "composer_id": "puliyur-doraiswamy-iyer",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 385
+ },
+ {
+  "id": "Lj1-g3tKTNY",
+  "title": "Dudukugala",
+  "artist_ids": [
+   "semmangudi-srinivasa-iyer"
+  ],
+  "raga_id": "gaula",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sangeetha Rasika",
+  "duration": 690
+ },
+ {
+  "id": "QIKaU1H2JV4",
+  "title": "Sri Mahaganapati Ravatumam",
+  "artist_ids": [
+   "ramakrishnan-murthy"
+  ],
+  "raga_id": "gaula",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "HOPEAD TV",
+  "duration": 803
+ },
+ {
+  "id": "FOOTxbU2PKM",
+  "title": "Dudukugala (with Uthara Unnikrishnan)",
+  "artist_ids": [
+   "p-unnikrishnan"
+  ],
+  "raga_id": "gaula",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Strumm Spiritual",
+  "duration": 752
+ },
+ {
+  "id": "f5flTIM59Ws",
+  "title": "Chala Kallaladu",
+  "artist_ids": [
+   "tm-krishna"
+  ],
+  "raga_id": "arabhi",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Fan",
+  "duration": 684
+ },
+ {
+  "id": "dfWGJzXI10A",
+  "title": "Nadasudharasam (AIR)",
+  "artist_ids": [
+   "md-ramanathan"
+  ],
+  "raga_id": "arabhi",
+  "composer_id": "tyagaraja",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Raj Namboodiri",
+  "duration": 791
+ },
+ {
+  "id": "o4qRGPCT-KE",
+  "title": "Adamodi Galade",
+  "artist_ids": [
+   "bombay-jayashri"
+  ],
+  "raga_id": "charukesi",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Bombay Jayashri Ramnath",
+  "duration": 712
+ },
+ {
+  "id": "TPB38k0_LKM",
+  "title": "Kripaya Palaya",
+  "artist_ids": [
+   "sikkil-gurucharan"
+  ],
+  "raga_id": "charukesi",
+  "composer_id": "swati-tirunal",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "Subramanian Krishnan",
+  "duration": 1945
+ },
+ {
+  "id": "o0YjX1JYgyo",
+  "title": "Ragam Tanam Pallavi in Charukesi",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": "charukesi",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Vignesh shankarnarayanan",
+  "duration": 3189
+ },
+ {
+  "id": "hZFKOtLVpAA",
+  "title": "Dorakuna Ituvanti Seva",
+  "artist_ids": [
+   "s-ramanathan"
+  ],
+  "raga_id": "bilahari",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Suswara Lahari Archive of Rare Carnatic Recordings",
+  "duration": 1020
+ },
+ {
+  "id": "DT-i4CYHZxs",
+  "title": "Smara Sada Manasa",
+  "artist_ids": [
+   "vijay-siva"
+  ],
+  "raga_id": "bilahari",
+  "composer_id": "swati-tirunal",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "AGK MUSICINDIA",
+  "duration": 1361
+ },
+ {
+  "id": "4bZLwPSW4VQ",
+  "title": "Sri Chamundeswari",
+  "artist_ids": [
+   "kv-narayanaswamy"
+  ],
+  "raga_id": "bilahari",
+  "composer_id": "mysore-vasudevachar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sangeetha Rasika",
+  "duration": 1705
+ },
+ {
+  "id": "8wnB--vNwOM",
+  "title": "Naa Jeevadhara",
+  "artist_ids": [
+   "maharajapuram-santhanam"
+  ],
+  "raga_id": "bilahari",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Suswara Lahari Archive of Rare Carnatic Recordings",
+  "duration": 1115
+ },
+ {
+  "id": "7BpytqSz77Q",
+  "title": "Janani Ninnuvina",
+  "artist_ids": [
+   "bombay-jayashri"
+  ],
+  "raga_id": "reetigowla",
+  "composer_id": "subbaraya-sastri",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "Bombay Jayashree - Topic",
+  "duration": 1855
+ },
+ {
+  "id": "ro1UR_kOLDE",
+  "title": "Dwaitamu Sukhama",
+  "artist_ids": [
+   "semmangudi-srinivasa-iyer"
+  ],
+  "raga_id": "reetigowla",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Shashank Ravichandir",
+  "duration": 1146
+ },
+ {
+  "id": "TFk5W4EY2I0",
+  "title": "Dwaitamu Sukhama",
+  "artist_ids": [
+   "bharat-sundar"
+  ],
+  "raga_id": "reetigowla",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Suswara Lahari Archive of Rare Carnatic Recordings",
+  "duration": 1520
+ },
+ {
+  "id": "96X1D8qGmhY",
+  "title": "Janani Ninnuvina",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": "reetigowla",
+  "composer_id": "subbaraya-sastri",
+  "tala": "Misra Chapu",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 567
+ },
+ {
+  "id": "tfFb_DsQ0EE",
+  "title": "Enna Thavam Seithanai",
+  "artist_ids": [
+   "sudha-ragunathan"
+  ],
+  "raga_id": "kapi",
+  "composer_id": "papanasam-sivan",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 492
+ },
+ {
+  "id": "x9JpDPnnJdU",
+  "title": "Jagadodharana",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": "kapi",
+  "composer_id": "purandara-dasa",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Saregama Carnatic Classical",
+  "duration": 370
+ },
+ {
+  "id": "8ncVua727mU",
+  "title": "Inta Sowkhyamani (Mandolin)",
+  "artist_ids": [
+   "u-srinivas"
+  ],
+  "raga_id": "kapi",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Atchutuni Siva Krishna Swaroop",
+  "duration": 3122
+ },
+ {
+  "id": "pKa4yqzY7q0",
+  "title": "Mee Valla Gunadosha",
+  "artist_ids": [
+   "maharajapuram-santhanam"
+  ],
+  "raga_id": "kapi",
+  "composer_id": "tyagaraja",
+  "tala": "Khanda Chapu",
+  "type": "kriti",
+  "channel": "Maharajapuram Santhanam - Topic",
+  "duration": 324
+ },
+ {
+  "id": "i5btH2HPHMU",
+  "title": "Saramaina Matalento (Javali)",
+  "artist_ids": [
+   "ml-vasanthakumari"
+  ],
+  "raga_id": "behag",
+  "composer_id": "swati-tirunal",
+  "tala": "Rupakam",
+  "type": "javali",
+  "channel": "M. L. Vasanthakumari - Topic",
+  "duration": 200
+ },
+ {
+  "id": "byspFEiLJZY",
+  "title": "Narayana Te Namo Namo",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": "behag",
+  "composer_id": "annamacharya",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sanjay Subrahmanyan",
+  "duration": 303
+ },
+ {
+  "id": "7gsWpUN37Fw",
+  "title": "Aadum Chidambaramo",
+  "artist_ids": [
+   "sudha-ragunathan"
+  ],
+  "raga_id": "behag",
+  "composer_id": "gopalakrishna-bharati",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sudha Ragunathan - The Soul's Musician",
+  "duration": 316
+ },
+ {
+  "id": "N6H_BkbTobg",
+  "title": "Sindhubhairavi (Violin)",
+  "artist_ids": [
+   "kunnakudi-vaidyanathan"
+  ],
+  "raga_id": "sindhubhairavi",
+  "composer_id": null,
+  "tala": null,
+  "type": "instrumental",
+  "channel": "Kunnakkudi Vaidyanathan - Topic",
+  "duration": 1018
+ },
+ {
+  "id": "GP55wAtMVTY",
+  "title": "Karunai Deivame",
+  "artist_ids": [
+   "nithyasree-mahadevan"
+  ],
+  "raga_id": "sindhubhairavi",
+  "composer_id": "madurai-srinivasan",
+  "tala": null,
+  "type": "kriti",
+  "channel": "sadAvidyAnusamhati",
+  "duration": 300
+ },
+ {
+  "id": "260r3n2I6VI",
+  "title": "Chalamela (Varnam)",
+  "artist_ids": [
+   "bharat-sundar"
+  ],
+  "raga_id": "natakurinji",
+  "composer_id": "moolaiveedu-rangaswamy-nattuvanar",
+  "tala": "Adi",
+  "type": "varnam",
+  "channel": "Adorable India",
+  "duration": 313
+ },
+ {
+  "id": "H3Lk_K9NKqU",
+  "title": "Manasu Vishaya",
+  "artist_ids": [
+   "md-ramanathan"
+  ],
+  "raga_id": "natakurinji",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sangeetha Rasika",
+  "duration": 2030
+ },
+ {
+  "id": "MRrU42W1V7g",
+  "title": "Manasu Vishaya (Flute)",
+  "artist_ids": [
+   "n-ramani"
+  ],
+  "raga_id": "natakurinji",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Dr. N. Ramani - Topic",
+  "duration": 820
+ },
+ {
+  "id": "6A6Z91kagYE",
+  "title": "Ragam Tanam Pallavi in Natakurinji",
+  "artist_ids": [
+   "ranjani-gayatri"
+  ],
+  "raga_id": "natakurinji",
+  "composer_id": null,
+  "tala": null,
+  "type": "RTP",
+  "channel": "Anuradha Krishnan",
+  "duration": 2801
+ },
+ {
+  "id": "CTrytrH20TQ",
+  "title": "Hecharikaga Rara",
+  "artist_ids": [
+   "kv-narayanaswamy"
+  ],
+  "raga_id": "yadukulakambhoji",
+  "composer_id": "tyagaraja",
+  "tala": "Khanda Chapu",
+  "type": "kriti",
+  "channel": "Carnatic Ecstasy",
+  "duration": 1155
+ },
+ {
+  "id": "VMZ-gt9_bCI",
+  "title": "Kamakshi (Swarajati)",
+  "artist_ids": [
+   "semmangudi-srinivasa-iyer"
+  ],
+  "raga_id": "yadukulakambhoji",
+  "composer_id": "syama-sastri",
+  "tala": "Misra Chapu",
+  "type": "other",
+  "channel": "Carnatic Ecstasy",
+  "duration": 718
+ },
+ {
+  "id": "GMNgWkwXCQk",
+  "title": "Kaalai Thookki",
+  "artist_ids": [
+   "vignesh-ishwar"
+  ],
+  "raga_id": "yadukulakambhoji",
+  "composer_id": "marimutha-pillai",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Charsur Arts Foundation",
+  "duration": 506
+ },
+ {
+  "id": "aolej5dISvE",
+  "title": "Merusamana",
+  "artist_ids": [
+   "t-brinda-t-muktha"
+  ],
+  "raga_id": "mayamalavagowla",
+  "composer_id": "tyagaraja",
+  "tala": null,
+  "type": "kriti",
+  "channel": "Sanatalık",
+  "duration": 493
+ },
+ {
+  "id": "6aFFa6fHoiY",
+  "title": "Tulasi Dalamulache",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": "mayamalavagowla",
+  "composer_id": "tyagaraja",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "S.Aishwarya & S.Saundarya",
+  "duration": 554
+ },
+ {
+  "id": "3jgM6w6wX-8",
+  "title": "Sri Nathadi Guruguho",
+  "artist_ids": [
+   "sikkil-gurucharan"
+  ],
+  "raga_id": "mayamalavagowla",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Sikkil Gurucharan - Topic",
+  "duration": 525
+ },
+ {
+  "id": "zGrDSEDeCI0",
+  "title": "Ragam Mayamalavagowla",
+  "artist_ids": [
+   "tm-krishna"
+  ],
+  "raga_id": "mayamalavagowla",
+  "composer_id": null,
+  "tala": null,
+  "type": "other",
+  "channel": "First Edition Arts Channel",
+  "duration": 1531
+ },
+ {
+  "id": "dcsLQ2mvja0",
+  "title": "Sukhi Evvaro",
+  "artist_ids": [
+   "ariyakudi-ramanuja-iyengar"
+  ],
+  "raga_id": "kanada",
+  "composer_id": "tyagaraja",
+  "tala": "Adi",
+  "type": "kriti",
+  "channel": "Maxworth Capital Market Services Private Limited",
+  "duration": 511
+ },
+ {
+  "id": "76d3GPpJd6Y",
+  "title": "Nera Nammithi (Varnam)",
+  "artist_ids": [
+   "maharajapuram-santhanam"
+  ],
+  "raga_id": "kanada",
+  "composer_id": "poochi-srinivasa-iyengar",
+  "tala": "Ata",
+  "type": "varnam",
+  "channel": "Maharajapuram Santhanam - Topic",
+  "duration": 359
+ },
+ {
+  "id": "HghCTxh9p0Y",
+  "title": "Mamava Sada Janani",
+  "artist_ids": [
+   "sanjay-subrahmanyan"
+  ],
+  "raga_id": "kanada",
+  "composer_id": "swati-tirunal",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "Suswara Lahari Archive of Rare Carnatic Recordings",
+  "duration": 1120
+ },
+ {
+  "id": "3M0FnmDeMfc",
+  "title": "Nera Nammithi (Varnam)",
+  "artist_ids": [
+   "trichur-brothers"
+  ],
+  "raga_id": "kanada",
+  "composer_id": "poochi-srinivasa-iyengar",
+  "tala": "Ata",
+  "type": "varnam",
+  "channel": "Trichur Brothers",
+  "duration": 412
+ },
+ {
+  "id": "wIPJJ0INrG0",
+  "title": "Ninnukori (Varnam)",
+  "artist_ids": [
+   "ms-subbulakshmi"
+  ],
+  "raga_id": "vasantha",
+  "composer_id": "tachur-singaracharyulu",
+  "tala": "Adi",
+  "type": "varnam",
+  "channel": "Carnatic Ecstasy",
+  "duration": 390
+ },
+ {
+  "id": "O7IzCjHrMbI",
+  "title": "Seethamma Mayamma",
+  "artist_ids": [
+   "m-balamuralikrishna"
+  ],
+  "raga_id": "vasantha",
+  "composer_id": "tyagaraja",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "M. Balamuralikrishna - Topic",
+  "duration": 634
+ },
+ {
+  "id": "evRVI_a7rDQ",
+  "title": "Ramachandram Bhavayami",
+  "artist_ids": [
+   "gn-balasubramaniam"
+  ],
+  "raga_id": "vasantha",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Rupakam",
+  "type": "kriti",
+  "channel": "RASA Web Channel",
+  "duration": 548
+ },
+ {
+  "id": "Gw9pUjCXLWE",
+  "title": "Harihara Putram",
+  "artist_ids": [
+   "ramakrishnan-murthy"
+  ],
+  "raga_id": "vasantha",
+  "composer_id": "muthuswami-dikshitar",
+  "tala": "Khanda Ekam",
+  "type": "kriti",
+  "channel": "Subramanian Krishnan",
+  "duration": 1216
+ }
+]
