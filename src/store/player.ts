@@ -3,6 +3,7 @@ import { persist } from 'zustand/middleware'
 import { trackById } from '../data'
 import type { Track } from '../types'
 import { yt } from '../player/yt'
+import { bg } from '../player/background'
 
 export type RepeatMode = 'off' | 'all' | 'one'
 
@@ -33,6 +34,9 @@ interface PlayerState {
   clearQueue: () => void
   jumpTo: (i: number) => void
   toggle: () => void
+  /** explicit play / pause (Media Session handlers, handoff) */
+  play: () => void
+  pause: () => void
   next: (auto?: boolean) => void
   prev: () => void
   seek: (seconds: number) => void
@@ -81,6 +85,7 @@ export const usePlayer = create<PlayerState>()(
           idx = 0
         }
         set({ queue: list, index: idx, context, position: 0, duration: 0, error: null, isPlaying: true, isBuffering: true })
+        bg.userPlay()
         yt.load(list[idx], 0)
       },
       playTrack: (id, context = null) => {
@@ -88,6 +93,7 @@ export const usePlayer = create<PlayerState>()(
         if (!trackById.has(id)) return
         if (queue[index] === id) {
           set({ error: null })
+          bg.userPlay()
           yt.play(id, get().position)
           return
         }
@@ -98,6 +104,7 @@ export const usePlayer = create<PlayerState>()(
         const at = queue.length ? index + 1 : 0
         q.splice(at, 0, id)
         set({ queue: q, index: at, context: context ?? get().context, position: 0, duration: 0, error: null, isPlaying: true, isBuffering: true })
+        bg.userPlay()
         yt.load(id, 0)
       },
       playNext: (id) => {
@@ -127,6 +134,7 @@ export const usePlayer = create<PlayerState>()(
         q.splice(i, 1)
         if (!q.length) {
           yt.stop()
+          bg.userPause()
           set({ queue: [], index: 0, isPlaying: false, position: 0, duration: 0, expanded: false })
           return
         }
@@ -161,25 +169,29 @@ export const usePlayer = create<PlayerState>()(
         const { queue } = get()
         if (i < 0 || i >= queue.length) return
         set({ index: i, position: 0, duration: 0, error: null, isPlaying: true, isBuffering: true })
+        bg.userPlay()
         yt.load(queue[i], 0)
       },
-      toggle: () => {
-        const { queue, index, isPlaying, position } = get()
+      toggle: () => (get().isPlaying ? get().pause() : get().play()),
+      play: () => {
+        const { queue, index, position } = get()
         const id = queue[index]
         if (!id) return
-        if (isPlaying) {
-          yt.pause()
-          set({ isPlaying: false })
-        } else {
-          set({ isPlaying: true, error: null })
-          yt.play(id, position)
-        }
+        set({ isPlaying: true, error: null })
+        bg.userPlay()
+        yt.play(id, position)
+      },
+      pause: () => {
+        bg.userPause()
+        yt.pause()
+        set({ isPlaying: false })
       },
       next: (auto = false) => {
         const { queue, index, repeat } = get()
         if (!queue.length) return
         if (auto && repeat === 'one') {
           set({ position: 0 })
+          bg.userPlay()
           yt.load(queue[index], 0)
           return
         }
@@ -188,12 +200,14 @@ export const usePlayer = create<PlayerState>()(
           if (repeat === 'all' || !auto) ni = 0
           else {
             set({ isPlaying: false, position: 0 })
+            bg.userPause() // queue finished: the keepalive must not outlive the music
             yt.cue(queue[index], 0)
             return
           }
         }
         if (ni === index && queue.length === 1) {
           set({ position: 0 })
+          bg.userPlay()
           yt.load(queue[index], 0)
           return
         }
@@ -230,6 +244,7 @@ export const usePlayer = create<PlayerState>()(
         if (existing !== -1) set({ index: existing })
         else set({ queue: [id, ...queue.filter((q) => q !== id)], index: 0 })
         set({ position: start, duration: h?.duration ?? 0, error: null, isPlaying: true, isBuffering: true })
+        bg.userPlay()
         yt.load(id, start)
       },
       _sync: (p) => set(p),
@@ -292,6 +307,12 @@ interface PrefsState {
   likedRagas: string[]
   journeyDone: Record<string, boolean>
   saIndex: number
+  /** Background play (screen-off keepalive). Off by default everywhere. */
+  bgPlay: boolean
+  /** the iOS step-by-step coach-mark was collapsed */
+  bgGuideDismissed: boolean
+  setBgPlay: (v: boolean) => void
+  setBgGuideDismissed: (v: boolean) => void
   toggleTheme: () => void
   toggleLike: (id: string) => void
   toggleArtist: (id: string) => void
@@ -311,6 +332,14 @@ export const usePrefs = create<PrefsState>()(
       likedRagas: [],
       journeyDone: {},
       saIndex: 2,
+      bgPlay: false,
+      bgGuideDismissed: false,
+      setBgPlay: (v) => {
+        set({ bgPlay: v, ...(v ? { bgGuideDismissed: false } : {}) })
+        // runs inside the toggle's click, so starting the keepalive here counts as a user gesture
+        bg.setEnabled(v, v && usePlayer.getState().isPlaying)
+      },
+      setBgGuideDismissed: (v) => set({ bgGuideDismissed: v }),
       toggleTheme: () => set({ theme: get().theme === 'dark' ? 'light' : 'dark' }),
       toggleLike: (id) => set({ likes: toggleIn(get().likes, id) }),
       toggleArtist: (id) => set({ likedArtists: toggleIn(get().likedArtists, id) }),

@@ -59,7 +59,10 @@ export const yt = {
       playerVars: {
         autoplay: first?.autoplay ? 1 : 0,
         ...(first && first.start > 1 ? { start: Math.floor(first.start) } : {}),
+        // playsinline keeps the video in the page; fs=1 keeps the fullscreen button, which on
+        // iOS opens the native player (with its Picture-in-Picture button) — see ScreenOffHelp.
         playsinline: 1,
+        fs: 1,
         rel: 0,
         modestbranding: 1,
         controls: 1,
@@ -69,6 +72,17 @@ export const yt = {
       events: {
         onReady: () => {
           ready = true
+          try {
+            const f = player?.getIframe()
+            if (f) {
+              f.setAttribute('allowfullscreen', '')
+              const allow = f.getAttribute('allow') ?? ''
+              const need = ['autoplay', 'encrypted-media', 'fullscreen', 'picture-in-picture'].filter((x) => !allow.includes(x))
+              if (need.length) f.setAttribute('allow', [allow, ...need].filter(Boolean).join('; '))
+            }
+          } catch {
+            /* ignore */
+          }
           loadedId = first?.id ?? null
           const p = pending
           pending = null
@@ -123,6 +137,27 @@ export const yt = {
     pending = null
     if (ready) player?.stopVideo()
     loadedId = null
+  },
+  /**
+   * Best-effort nudge used by Background play: ask the embed to play again if it is not
+   * already playing. iOS frequently ignores this for a backgrounded page.
+   */
+  kick() {
+    if (!ready || !player) return
+    try {
+      const st = player.getPlayerState?.()
+      if (st !== YT.PlayerState.PLAYING && st !== YT.PlayerState.BUFFERING) player.playVideo()
+    } catch {
+      /* ignore */
+    }
+  },
+  state(): number {
+    if (!ready || !player) return -1
+    try {
+      return player.getPlayerState?.() ?? -1
+    } catch {
+      return -1
+    }
   },
   seek(s: number) {
     if (ready) player?.seekTo(s, true)

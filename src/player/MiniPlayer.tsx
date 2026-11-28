@@ -1,7 +1,7 @@
-import { ChevronUp, Loader2, Pause, Play, SkipBack, SkipForward } from 'lucide-react'
+import { ChevronUp, Loader2, MonitorPlay, Pause, Play, SkipBack, SkipForward } from 'lucide-react'
 import { AnimatePresence, motion } from 'motion/react'
 import { ragaName, thumb, trackArtists } from '../data'
-import { useCurrentTrack, usePlayer } from '../store/player'
+import { useCurrentTrack, usePlayer, usePrefs } from '../store/player'
 import { TrackLike } from '../components/ui'
 
 export function MiniPlayer() {
@@ -14,6 +14,7 @@ export function MiniPlayer() {
   const next = usePlayer((s) => s.next)
   const prev = usePlayer((s) => s.prev)
   const setExpanded = usePlayer((s) => s.setExpanded)
+  const bgPlay = usePrefs((s) => s.bgPlay)
   const pct = duration > 0 ? Math.min(100, (position / duration) * 100) : 0
 
   return (
@@ -41,6 +42,12 @@ export function MiniPlayer() {
               </span>
               <ChevronUp size={18} className="hidden shrink-0 text-faint sm:block" aria-hidden />
             </button>
+            {bgPlay && (
+              // Background play: one tap to the large video, whose fullscreen button starts the iOS trick
+              <button type="button" className="icon-btn" onClick={() => setExpanded(true)} aria-label="Show video / Fullscreen" title="Show video (for fullscreen / Picture-in-Picture)">
+                <MonitorPlay size={19} aria-hidden />
+              </button>
+            )}
             <TrackLike id={track.id} title={track.title} className="hidden sm:inline-grid" />
             <button type="button" className="icon-btn hidden sm:inline-grid" onClick={prev} aria-label="Previous">
               <SkipBack size={19} fill="currentColor" aria-hidden />

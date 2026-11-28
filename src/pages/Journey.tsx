@@ -6,6 +6,7 @@ import { findArtist, findComposer, findRaga, findTrackForPiece, journey, thumb, 
 import { usePlayer, usePrefs } from '../store/player'
 import { KolamTexture, Equalizer } from '../components/Motifs'
 import { EmptyState, Img, Page, PageHeader } from '../components/ui'
+import { YouTubeGlyph, YouTubeHandoffLink } from '../components/Background'
 import type { JourneyStep, Track } from '../types'
 
 /** Resolve each listening item of a step to a playable recording (explicit tag first, then best fuzzy match). */
@@ -121,6 +122,11 @@ function StepCard({ step, index, open, onToggle }: { step: JourneyStep; index: n
                     <button type="button" className="btn btn-gold" onClick={() => playQueue(queueIds, 0, context)}>
                       <Play size={16} fill="currentColor" aria-hidden /> Play this step
                     </button>
+                  )}
+                  {queueIds.length > 0 && (
+                    <YouTubeHandoffLink ids={queueIds} className="btn btn-ghost">
+                      <YouTubeGlyph /> Play in YouTube
+                    </YouTubeHandoffLink>
                   )}
                   <button type="button" className={`btn ${done ? 'btn-ghost !border-leaf !text-leaf' : 'btn-ghost'}`} aria-pressed={done} onClick={() => setDone(key, !done)}>
                     <Check size={16} aria-hidden /> {done ? 'Completed' : 'Mark as complete'}

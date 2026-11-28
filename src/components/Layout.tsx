@@ -1,7 +1,7 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { NavLink, Link, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion } from 'motion/react'
-import { BookOpen, CalendarDays, CircleDot, Compass, Feather, Heart, Home, Menu, Moon, Music2, Search, Sun, Users, X } from 'lucide-react'
+import { BookOpen, CalendarDays, CircleDot, Compass, Feather, Heart, Home, Menu, Moon, Music2, Search, Settings, Sun, Users, X } from 'lucide-react'
 import { usePrefs, usePlayer } from '../store/player'
 import { useUI } from '../store/ui'
 import { Logo } from './Motifs'
@@ -16,9 +16,10 @@ const NAV = [
   { to: '/learn', label: 'Learn', icon: BookOpen },
   { to: '/season', label: 'December Season', icon: CalendarDays },
   { to: '/library', label: 'Library', icon: Heart },
+  { to: '/settings', label: 'Settings', icon: Settings },
 ]
 const TABS = [NAV[0], NAV[1], NAV[2], NAV[5]]
-const MORE = [NAV[3], NAV[4], NAV[6], NAV[7], NAV[8]]
+const MORE = [NAV[3], NAV[4], NAV[6], NAV[7], NAV[8], NAV[9]]
 
 function ThemeToggle({ className = '' }: { className?: string }) {
   const theme = usePrefs((s) => s.theme)

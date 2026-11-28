@@ -5,6 +5,7 @@ import { ChevronRight, Heart, Play, Shuffle, ListPlus } from 'lucide-react'
 import { usePlayer, usePrefs } from '../store/player'
 import { useUI } from '../store/ui'
 import type { Track } from '../types'
+import { YouTubeGlyph, YouTubeHandoffLink } from './Background'
 
 export function Page({ children, className = '' }: { children: ReactNode; className?: string }) {
   return (
@@ -106,14 +107,15 @@ export function TrackLike({ id, title, size, className }: { id: string; title: s
   return <LikeButton active={liked} onToggle={() => toggle(id)} label={title} size={size} className={className} />
 }
 
-export function PlayAll({ tracks, context, className = '' }: { tracks: Track[]; context: string; className?: string }) {
+/** `bare`: render the buttons straight into the parent flex row (so siblings like a like-button share the wrap). */
+export function PlayAll({ tracks, context, className = '', bare = false }: { tracks: Track[]; context: string; className?: string; bare?: boolean }) {
   const playQueue = usePlayer((s) => s.playQueue)
   const addToQueue = usePlayer((s) => s.addToQueue)
   const notify = useUI((s) => s.notify)
   if (!tracks.length) return null
   const ids = tracks.map((t) => t.id)
   return (
-    <div className={`flex flex-wrap items-center gap-2 ${className}`}>
+    <div className={bare ? 'contents' : `flex flex-wrap items-center gap-2 ${className}`}>
       <button type="button" className="btn btn-gold" onClick={() => playQueue(ids, 0, context)}>
         <Play size={17} fill="currentColor" aria-hidden /> Play all
       </button>
@@ -140,6 +142,10 @@ export function PlayAll({ tracks, context, className = '' }: { tracks: Track[]; 
       >
         <ListPlus size={17} aria-hidden /> <span className="hidden sm:inline">Queue all</span>
       </button>
+      <YouTubeHandoffLink ids={ids} className="btn btn-ghost">
+        <YouTubeGlyph /> <span className="sm:hidden">YouTube</span>
+        <span className="hidden sm:inline">Play in YouTube</span>
+      </YouTubeHandoffLink>
     </div>
   )
 }

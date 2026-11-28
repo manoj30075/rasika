@@ -166,7 +166,7 @@ export function RagaDetailPage() {
             )}
           </div>
           <div className="mt-5 flex flex-wrap items-center gap-2">
-            <PlayAll tracks={list} context={`Raga · ${raga.name}`} />
+            <PlayAll tracks={list} context={`Raga · ${raga.name}`} bare />
             <LikeButton active={liked} onToggle={() => toggle(raga.id)} label={`raga ${raga.name}`} className="border border-line-strong" />
           </div>
         </div>

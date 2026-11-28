@@ -1,11 +1,12 @@
 import { useEffect, useRef, useState } from 'react'
 import { AnimatePresence, motion, Reorder, useDragControls } from 'motion/react'
 import { Link } from 'react-router-dom'
-import { ChevronDown, ExternalLink, GripVertical, ListMusic, Loader2, Pause, Play, Repeat, Repeat1, Shuffle, SkipBack, SkipForward, Trash2, X } from 'lucide-react'
+import { ChevronDown, GripVertical, ListMusic, Loader2, Pause, Play, Repeat, Repeat1, Shuffle, SkipBack, SkipForward, Trash2, X } from 'lucide-react'
 import { artistById, artistName, findComposer, findRaga, formatDuration, thumb, trackArtists, trackById } from '../data'
 import { useCurrentTrack, usePlayer } from '../store/player'
 import { Equalizer } from '../components/Motifs'
 import { TrackLike } from '../components/ui'
+import { IOSGuide, NowPlayingBackgroundBar, YouTubeGlyph, YouTubeHandoffLink } from '../components/Background'
 
 function SeekBar() {
   const position = usePlayer((s) => s.position)
@@ -103,11 +104,16 @@ function Queue() {
             {context && ` · ${context}`}
           </p>
         </div>
-        {queue.length > 1 && (
-          <button type="button" className="chip" onClick={clearQueue}>
-            <Trash2 size={14} aria-hidden /> Clear upcoming
-          </button>
-        )}
+        <div className="flex shrink-0 items-center gap-1.5">
+          <YouTubeHandoffLink ids={queue} index={index} className="chip !text-text">
+            <YouTubeGlyph size={16} /> <span>Play in YouTube</span>
+          </YouTubeHandoffLink>
+          {queue.length > 1 && (
+            <button type="button" className="chip" onClick={clearQueue} aria-label="Clear upcoming">
+              <Trash2 size={14} aria-hidden /> <span className="hidden sm:inline">Clear upcoming</span>
+            </button>
+          )}
+        </div>
       </div>
       <Reorder.Group axis="y" values={queue} onReorder={setQueueOrder} className="-mx-1 min-h-0 flex-1 space-y-0.5 overflow-y-auto overscroll-contain px-1 pb-6" layoutScroll>
         {queue.map((id, i) => (
@@ -182,9 +188,12 @@ export function NowPlaying() {
           </div>
 
           <div className="relative mx-auto flex min-h-0 w-full max-w-6xl flex-1 flex-col gap-4 px-5 pb-[calc(env(safe-area-inset-bottom)+1rem)] lg:flex-row lg:gap-10 lg:px-10 lg:pb-10">
-            <div className="flex w-full shrink-0 flex-col lg:w-[56%] lg:justify-center">
+            <div data-np-scroll className="no-scrollbar flex min-h-0 w-full shrink-0 flex-col overflow-x-hidden max-lg:max-h-full max-lg:overflow-y-auto [&>*]:shrink-0 lg:w-[56%] lg:justify-center">
               <div id="np-video-slot" className="aspect-video w-full overflow-hidden rounded-2xl bg-black/60 ring-1 ring-line" />
               {error && <p role="alert" className="mt-2 rounded-xl bg-kumkum/15 px-3 py-2 text-center text-xs text-kumkum">{error}</p>}
+              <div className={showQueue ? 'max-lg:hidden' : ''}>
+                <IOSGuide onClose={close} />
+              </div>
 
               <div className={`mt-4 flex items-start gap-2 ${showQueue ? 'max-lg:hidden' : ''}`}>
                 <div className="min-w-0 flex-1">
@@ -221,9 +230,6 @@ export function NowPlaying() {
                   </Link>
                 ) : null}
                 {track.tala && <span className="chip !min-h-8 !py-1 !text-xs">{track.tala}</span>}
-                <a href={`https://www.youtube.com/watch?v=${track.id}`} target="_blank" rel="noopener noreferrer" className="chip !min-h-8 !py-1 !text-xs">
-                  YouTube <ExternalLink size={12} aria-hidden />
-                </a>
               </div>
 
               <div className="mt-3">
@@ -251,6 +257,10 @@ export function NowPlaying() {
                 <button type="button" className={`icon-btn ${repeat !== 'off' ? '!text-gold' : ''}`} onClick={cycleRepeat} aria-label={`Repeat: ${repeat}`}>
                   {repeat === 'one' ? <Repeat1 size={19} aria-hidden /> : <Repeat size={19} aria-hidden />}
                 </button>
+              </div>
+
+              <div className={showQueue ? 'max-lg:hidden' : ''}>
+                <NowPlayingBackgroundBar onClose={close} />
               </div>
             </div>
 

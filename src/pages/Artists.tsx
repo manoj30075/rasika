@@ -100,7 +100,7 @@ export function ArtistDetailPage() {
               )}
             </p>
             <div className="mt-4 flex flex-wrap items-center gap-2">
-              <PlayAll tracks={list} context={artist.name} />
+              <PlayAll tracks={list} context={artist.name} bare />
               <LikeButton active={liked} onToggle={() => toggle(artist.id)} label={artist.name} className="border border-line-strong" />
             </div>
           </div>

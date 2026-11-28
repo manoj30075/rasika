@@ -16,6 +16,7 @@ import LearnPage from './pages/Learn'
 import JourneyPage from './pages/Journey'
 import SeasonPage from './pages/Season'
 import LibraryPage from './pages/Library'
+import SettingsPage from './pages/Settings'
 import NotFound from './pages/NotFound'
 
 function Shortcuts() {
@@ -53,6 +54,7 @@ function AppRoutes() {
       <Route path="/journey" element={<JourneyPage />} />
       <Route path="/season" element={<SeasonPage />} />
       <Route path="/library" element={<LibraryPage />} />
+      <Route path="/settings" element={<SettingsPage />} />
       <Route path="*" element={<NotFound />} />
     </Routes>
   )
