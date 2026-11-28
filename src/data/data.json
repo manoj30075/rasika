@@ -52,13 +52,13 @@
         },
         {
           "title": "Kurai Onrum Illai",
-          "raga": "ragamalika",
+          "raga": "Ragamalika",
           "composer": "C. Rajagopalachari (Rajaji)",
           "raga_id": null
         },
         {
           "title": "Maithreem Bhajata",
-          "raga": "ragamalika",
+          "raga": "Ragamalika",
           "composer": "Chandrasekharendra Saraswati (tune: Vasant Desai)",
           "raga_id": null
         },
@@ -124,13 +124,13 @@
       "signature_pieces": [
         {
           "title": "Marubalka",
-          "raga": "sriranjani",
+          "raga": "Sriranjani",
           "composer": "Tyagaraja",
           "raga_id": null
         },
         {
           "title": "Ksheenamai Tiruga",
-          "raga": "mukhari",
+          "raga": "Mukhari",
           "composer": "Tyagaraja",
           "raga_id": null
         },
@@ -142,7 +142,7 @@
         },
         {
           "title": "Bhavayami Raghuramam (ragamalika setting by Semmangudi)",
-          "raga": "ragamalika",
+          "raga": "Ragamalika",
           "composer": "Swati Tirunal",
           "raga_id": null
         }
@@ -219,7 +219,7 @@
         },
         {
           "title": "Brochevarevarura",
-          "raga": "khamas",
+          "raga": "Khamas",
           "composer": "Mysore Vasudevachar",
           "raga_id": null
         }
@@ -269,13 +269,13 @@
       "signature_pieces": [
         {
           "title": "Nagumomu Ganaleni",
-          "raga": "abheri",
+          "raga": "Abheri",
           "composer": "Tyagaraja",
           "raga_id": null
         },
         {
           "title": "Sarasa Sama Dana",
-          "raga": "kapi-narayani",
+          "raga": "Kapi Narayani",
           "composer": "Tyagaraja",
           "raga_id": null
         },
@@ -293,7 +293,7 @@
         },
         {
           "title": "Kandan Karunai Puriyum Vadivel",
-          "raga": "bhimplas",
+          "raga": "Bhimplas",
           "composer": "Guhan",
           "raga_id": null
         }
@@ -355,7 +355,7 @@
         },
         {
           "title": "Tiruppavai (30 pasurams tuned by Ariyakudi, e.g. 'Oongi Ulagalanda' in Arabhi)",
-          "raga": "ragamalika",
+          "raga": "Ragamalika",
           "composer": "Andal (tunes: Ariyakudi Ramanuja Iyengar)",
           "raga_id": null
         }
@@ -416,7 +416,7 @@
         },
         {
           "title": "Bhavayami Raghuramam",
-          "raga": "ragamalika",
+          "raga": "Ragamalika",
           "composer": "Swati Tirunal",
           "raga_id": null
         },
@@ -428,7 +428,7 @@
         },
         {
           "title": "Tyagaraja Gurum",
-          "raga": "kedaram",
+          "raga": "Kedaram",
           "composer": "M. D. Ramanathan",
           "raga_id": null
         }
@@ -492,7 +492,7 @@
         },
         {
           "title": "Tiruppavai (in Ariyakudi's tunes)",
-          "raga": "ragamalika",
+          "raga": "Ragamalika",
           "composer": "Andal",
           "raga_id": null
         }
@@ -564,7 +564,7 @@
         },
         {
           "title": "Nenje Ninai (pallavi)",
-          "raga": "jaganmohini",
+          "raga": "Jaganmohini",
           "composer": "Traditional pallavi associated with Naina Pillai",
           "raga_id": null
         }
@@ -620,25 +620,25 @@
       "signature_pieces": [
         {
           "title": "Nagumomu Ganaleni",
-          "raga": "abheri",
+          "raga": "Abheri",
           "composer": "Tyagaraja",
           "raga_id": null
         },
         {
           "title": "Pibare Ramarasam",
-          "raga": "ahir-bhairav",
+          "raga": "Ahir Bhairav",
           "composer": "Sadasiva Brahmendra",
           "raga_id": null
         },
         {
           "title": "Mahaneeya Madhura Moorthe",
-          "raga": "mahati",
+          "raga": "Mahati",
           "composer": "M. Balamuralikrishna",
           "raga_id": null
         },
         {
           "title": "Oru Naal Podhuma (film Thiruvilaiyadal, 1965)",
-          "raga": "ragamalika",
+          "raga": "Ragamalika",
           "composer": "K. V. Mahadevan (music); Kannadasan (lyric)",
           "raga_id": null
         }
@@ -690,13 +690,13 @@
       "signature_pieces": [
         {
           "title": "Varugalamo",
-          "raga": "manji",
+          "raga": "Manji",
           "composer": "Gopalakrishna Bharati",
           "raga_id": null
         },
         {
           "title": "Krishna Nee Begane Baro",
-          "raga": "yamunakalyani",
+          "raga": "Yamunakalyani",
           "composer": "Vyasatirtha",
           "raga_id": null
         },
@@ -708,7 +708,7 @@
         },
         {
           "title": "Enneramum",
-          "raga": "devagandhari",
+          "raga": "Devagandhari",
           "composer": "Gopalakrishna Bharati",
           "raga_id": null
         },
@@ -766,19 +766,19 @@
       "signature_pieces": [
         {
           "title": "Tillana in Mohanakalyani (Adi tala)",
-          "raga": "mohanakalyani",
+          "raga": "Mohanakalyani",
           "composer": "Lalgudi G. Jayaraman",
           "raga_id": null
         },
         {
           "title": "Tillana in Desh (Adi tala, 2 kalai)",
-          "raga": "desh",
+          "raga": "Desh",
           "composer": "Lalgudi G. Jayaraman",
           "raga_id": null
         },
         {
           "title": "Tillana in Revati (Misra Chapu)",
-          "raga": "revati",
+          "raga": "Revati",
           "composer": "Lalgudi G. Jayaraman",
           "raga_id": null
         },
@@ -790,7 +790,7 @@
         },
         {
           "title": "Senthil Nagar Mevum (pada varnam)",
-          "raga": "neelambari",
+          "raga": "Neelambari",
           "composer": "Lalgudi G. Jayaraman",
           "raga_id": null
         }
@@ -883,19 +883,19 @@
       "signature_pieces": [
         {
           "title": "Bho Shambho",
-          "raga": "revati",
+          "raga": "Revati",
           "composer": "Swami Dayananda Saraswati",
           "raga_id": null
         },
         {
           "title": "Madhura Madhura",
-          "raga": "bageshri",
+          "raga": "Bageshri",
           "composer": "Swami Dayananda Saraswati",
           "raga_id": null
         },
         {
           "title": "Narayana Ninna",
-          "raga": "shuddha-dhanyasi",
+          "raga": "Shuddha Dhanyasi",
           "composer": "Purandara Dasa",
           "raga_id": null
         },
@@ -959,13 +959,13 @@
         },
         {
           "title": "Payyada (padam)",
-          "raga": "nadanamakriya",
+          "raga": "Nadanamakriya",
           "composer": null,
           "raga_id": null
         },
         {
           "title": "Smara Sundaranguni (javali)",
-          "raga": "paras",
+          "raga": "Paras",
           "composer": "Dharmapuri Subbarayar",
           "raga_id": null
         },
@@ -1083,7 +1083,7 @@
         },
         {
           "title": "Natabhairavi raga alapana",
-          "raga": "natabhairavi",
+          "raga": "Natabhairavi",
           "composer": null,
           "raga_id": null
         }
@@ -1288,7 +1288,7 @@
       "signature_pieces": [
         {
           "title": "Bhavapriye Bhavani",
-          "raga": "bhavani",
+          "raga": "Bhavani",
           "composer": "S. Ramanathan",
           "raga_id": null
         },
@@ -1351,13 +1351,13 @@
       "signature_pieces": [
         {
           "title": "Nagumomu",
-          "raga": "abheri",
+          "raga": "Abheri",
           "composer": "Tyagaraja",
           "raga_id": null
         },
         {
           "title": "Enta Vedukondu",
-          "raga": "saraswati-manohari",
+          "raga": "Saraswati Manohari",
           "composer": null,
           "raga_id": null
         },
@@ -1375,7 +1375,7 @@
         },
         {
           "title": "Enraikku Siva Kripai",
-          "raga": "mukhari",
+          "raga": "Mukhari",
           "composer": null,
           "raga_id": null
         }
@@ -1425,7 +1425,7 @@
       "signature_pieces": [
         {
           "title": "Pavana Guru",
-          "raga": "hamsanandi",
+          "raga": "Hamsanandi",
           "composer": "Lalita Dasar (T. G. Krishna Iyer)",
           "raga_id": null
         },
@@ -1496,7 +1496,7 @@
       "signature_pieces": [
         {
           "title": "Tunbam Nergaiyil",
-          "raga": "desh",
+          "raga": "Desh",
           "composer": "Bharathidasan (lyrics)",
           "raga_id": null
         },
@@ -1521,10 +1521,10 @@
       ],
       "start_here": "Start with the two live albums Tamizhum Naanum 2019 (Vol. 1 and 2), recorded with S. Varadarajan and Neyveli Venkatesh: they show his Tamil repertoire and his regular team at full stretch. Then follow the Sanjay Sabha Live concert recordings he posts on YouTube.",
       "disciples": [],
-      "official_site": "https://www.sanjaysub.com/",
+      "official_site": "https://sanjaysub.com/",
       "sources": [
         "https://en.wikipedia.org/wiki/Sanjay_Subrahmanyan",
-        "https://www.sanjaysub.com/",
+        "https://sanjaysub.com/",
         "https://www.thamizhumnaanum.com/",
         "https://openthemagazine.com/art-culture/sanjay-subrahmanyan-the-new-master/",
         "https://darbar.org/sanjay-subrahmanyum/",
@@ -1558,19 +1558,19 @@
       "signature_pieces": [
         {
           "title": "Jambupathe",
-          "raga": "yamunakalyani",
+          "raga": "Yamunakalyani",
           "composer": "Muthuswami Dikshitar",
           "raga_id": null
         },
         {
           "title": "Manavyalakinchara",
-          "raga": "nalinakanthi",
+          "raga": "Nalinakanthi",
           "composer": "Tyagaraja",
           "raga_id": null
         },
         {
           "title": "Chennai Poromboke Paadal",
-          "raga": "ragamalika",
+          "raga": "Ragamalika",
           "composer": "Kaber Vasuki (lyrics); R. K. Shriramkumar (music)",
           "raga_id": null
         },
@@ -1583,10 +1583,10 @@
       ],
       "start_here": "Watch the Chennai Poromboke Paadal video (released on YouTube in January 2017), a ragamalika sung at Ennore creek that shows how he joins classical craft to public argument; then read A Southern Music (2013) for his account of the art itself.",
       "disciples": [],
-      "official_site": "https://tmkrishna.com/",
+      "official_site": "https://www.tmkrishna.com/",
       "sources": [
         "https://en.wikipedia.org/wiki/T._M._Krishna",
-        "https://tmkrishna.com/",
+        "https://www.tmkrishna.com/",
         "https://www.rmaward.asia/awardee/krishna-thodur-madabusi",
         "https://www.deccanchronicle.com/150612/nation-current-affairs/article/tm-krishna-keep-december-music-season",
         "https://www.deccanherald.com/india/tamil-nadu/sangita-kalanidhi-for-krishna-triggers-row-musicians-pull-out-of-margazhi-season-2947599",
@@ -1727,13 +1727,13 @@
       "signature_pieces": [
         {
           "title": "Kalinga Nartana Tillana",
-          "raga": "gambhiranata",
+          "raga": "Gambhiranata",
           "composer": "Oothukkadu Venkata Kavi",
           "raga_id": null
         },
         {
           "title": "Kathanakuthuhala Raga Priye",
-          "raga": "kathanakuthuhalam",
+          "raga": "Kathanakuthuhalam",
           "composer": "Mudikondan Venkatarama Iyer",
           "raga_id": null
         }
@@ -1786,13 +1786,13 @@
         },
         {
           "title": "Enta Muddo",
-          "raga": "bindumalini",
+          "raga": "Bindumalini",
           "composer": "Tyagaraja",
           "raga_id": null
         },
         {
           "title": "Thillana in Pahadi",
-          "raga": "pahadi",
+          "raga": "Pahadi",
           "composer": "Lalgudi G. Jayaraman",
           "raga_id": null
         }
@@ -1834,13 +1834,13 @@
       "signature_pieces": [
         {
           "title": "Bolava Vitthala (abhang)",
-          "raga": "bhatiyar",
+          "raga": "Bhatiyar",
           "composer": "Sant Tukaram (tuned by Ranjani-Gayatri)",
           "raga_id": null
         },
         {
           "title": "Je Ka Ranjale (abhang)",
-          "raga": "bairagi",
+          "raga": "Bairagi",
           "composer": "Sant Tukaram (tuned by Ranjani-Gayatri)",
           "raga_id": null
         },
@@ -1986,13 +1986,13 @@
       "signature_pieces": [
         {
           "title": "Kanna Tandri",
-          "raga": "devamanohari",
+          "raga": "Devamanohari",
           "composer": "Tyagaraja",
           "raga_id": null
         },
         {
           "title": "Mallari",
-          "raga": "gambhiranata",
+          "raga": "Gambhiranata",
           "composer": "Thiruvengadam Nataraja Pillai",
           "raga_id": null
         },
@@ -3793,7 +3793,7 @@
       "arohanam": "S R2 G3 P D2 S'",
       "avarohanam": "S' D2 P G3 R2 S",
       "hindustani_equivalent": "Bhoop (Bhupali)",
-      "mood": null,
+      "mood": "compassion, romance, wonder, tranquillity and valour, as well as devotion",
       "time": null,
       "description": "A symmetric five-note raga with no madhyamam or nishadam: the major pentatonic scale found in music across the world, including East and Southeast Asia, and known in Hindustani music as Bhoop or Bhupali. It is usually classed under Harikambhoji (28), although some argue from its character that Kalyani or Shankarabharanam is the more fitting parent. The same scale is identified with Mullaippann of ancient Tamil music. Its repertoire runs from the famous Adi tala varnam 'Ninnukori' through kritis by Tyagaraja and Dikshitar to Tamil songs such as Papanasam Sivan's 'Kapali'.",
       "famous_kritis": [
@@ -3841,7 +3841,8 @@
         "https://www.ragasurabhi.com/carnatic-music/raga/raga--mohanam.html",
         "https://www.karnatik.com/c3245.shtml",
         "https://en.wikipedia.org/wiki/Varnam",
-        "https://player.darbar.org/carnatic-tradition/videos/dch034b-aruna-sairam-raga-mohanam"
+        "https://player.darbar.org/carnatic-tradition/videos/dch034b-aruna-sairam-raga-mohanam",
+        "https://darbar.org/raga/mohana/"
       ]
     },
     {
@@ -3860,7 +3861,7 @@
       "arohanam": "S R2 G3 P N3 S'",
       "avarohanam": "S' N3 P G3 R2 S",
       "hindustani_equivalent": "Hamsadhwani (borrowed from Carnatic music; Bilawal thaat)",
-      "mood": null,
+      "mood": "wonder and valour, as well as devotion",
       "time": null,
       "description": "'The cry of the swan': a five-note raga without madhyamam or dhaivatam, classed under Shankarabharanam (though some relate it to Kalyani by the way it is sung). It is credited to Ramaswami Dikshitar (1735-1817), father of Muthuswami Dikshitar, and was later taken into Hindustani music by Aman Ali Khan of the Bhendibazaar gharana and popularised by Amir Khan. It is the classic concert opener: Dikshitar's 'Vatapi Ganapatim', his best-known piece, is traditionally sung at the start of many concerts. Tyagaraja, Koteeswara Iyer, Muthiah Bhagavatar and G. N. Balasubramaniam also left popular pieces in it.",
       "famous_kritis": [
@@ -3909,7 +3910,8 @@
         "https://www.karnatik.com/c1048.shtml",
         "https://en.wikipedia.org/wiki/Vatapi_Ganapatim",
         "https://en.wikipedia.org/wiki/Chembai_discography",
-        "https://en.wikipedia.org/wiki/G._N._Balasubramaniam"
+        "https://en.wikipedia.org/wiki/G._N._Balasubramaniam",
+        "https://darbar.org/raga/hamsadhwani/"
       ]
     },
     {
@@ -4057,7 +4059,7 @@
       "arohanam": "S R2 G3 M1 P M1 D2 N2 S'",
       "avarohanam": "S' N2 D2 P M1 G3 M1 R2 G3 R2 S",
       "hindustani_equivalent": null,
-      "mood": null,
+      "mood": "compassion and devotion",
       "time": null,
       "description": "A rakti raga whose scale zig-zags both up and down (ubhaya vakra), so it is a janya of Harikambhoji despite using all seven notes. It lives in its phrases - R G M P, P M D N, N S D and G M R - and in characteristic gamakas, which give it a mood so distinct that it is rarely mistaken for anything else. Older texts describe an earlier Sahana under the Sri mela with the lower gandharam, in which the antara gandharam appeared only occasionally. The Hindustani raga of the same name is a different, Kanada-family raga. 'Giripai Nelakonna', one of Tyagaraja's last compositions, is its most famous kriti.",
       "famous_kritis": [
@@ -4104,7 +4106,8 @@
         "https://www.karnatik.com/c2369.shtml",
         "https://en.wikipedia.org/wiki/Kamalamba_Navavarna_Kritis",
         "https://en.wikipedia.org/wiki/Tyagaraja",
-        "https://sureshs65music.blogspot.com/2019/03/sahana-and-pillappan.html"
+        "https://sureshs65music.blogspot.com/2019/03/sahana-and-pillappan.html",
+        "https://darbar.org/raga/sahana/"
       ]
     },
     {
@@ -4190,7 +4193,7 @@
       "arohanam": "S G2 M1 D1 N2 S'",
       "avarohanam": "S' N2 D1 M1 G2 S",
       "hindustani_equivalent": "Malkauns",
-      "mood": null,
+      "mood": "compassion, romance, wonder, tranquillity and valour, as well as devotion",
       "time": null,
       "description": "A symmetric five-note raga that omits both rishabham and panchamam, leaving sadharana gandharam, shuddha madhyamam, shuddha dhaivatam and kaisiki nishadam. Its Hindustani equivalent is Malkauns; it is not the Hindustani raga Hindol. It is generally derived from Natabhairavi (20), though some prefer Todi (8), since dropping the two notes from either parent gives the same scale. Like Mohanam, its pentatonic outline has echoes in Chinese and other East Asian music. Tyagaraja's 'Samajavaragamana' is the kriti most listeners know, alongside Dikshitar's 'Govardhana Girisham' and 'Nirajakshi Kamakshi', Mysore Vasudevachar's 'Mamavatu Sri Saraswati' and Papanasam Sivan's 'Ma Ramanan'.",
       "famous_kritis": [
@@ -4230,7 +4233,8 @@
         "https://en.wikipedia.org/wiki/Hindolam",
         "https://www.karnatik.com/ragash.shtml",
         "https://www.ragasurabhi.com/carnatic-music/raga/raga--hindolam.html",
-        "https://www.karnatik.com/c1036.shtml"
+        "https://www.karnatik.com/c1036.shtml",
+        "https://darbar.org/raga/hindola/"
       ]
     },
     {
@@ -4447,7 +4451,7 @@
       "arohanam": "S R1 G3 M2 P D1 N3 S'",
       "avarohanam": "S' N3 D1 P M2 G3 R1 S",
       "hindustani_equivalent": "Puriya Dhanashree (Poorvi thaat)",
-      "mood": null,
+      "mood": "romance, compassion and tranquillity, as well as devotion",
       "time": null,
       "description": "The 51st melakarta, formally Kamavardhini but known to most listeners as Pantuvarali; the Dikshitar school calls it Kashiramakriya. It is the prati-madhyamam twin of Mayamalavagowla - the beginner's scale with only the madhyamam raised - and its Hindustani counterpart is the Poorvi thaat or raga Puriya Dhanashree. It is very popular with musicians, who typically sing it early in a concert. Tyagaraja's 'Raghuvara Nannu', 'Siva Siva Siva Enarada', 'Appa Rama Bhakti' and 'Sambho Mahadeva' are the mainstays, with Dikshitar's 'Ramanatham Bhajeham' and Swati Tirunal's 'Sarasaksha Paripalaya' alongside. It has only a few minor janyas.",
       "famous_kritis": [
@@ -4494,7 +4498,8 @@
         "https://www.karnatik.com/ragasp.shtml",
         "https://www.ragasurabhi.com/carnatic-music/raga/raga--pantuvarali.html",
         "https://en.wikipedia.org/wiki/Chembai_discography",
-        "https://en.wikipedia.org/wiki/Niraval"
+        "https://en.wikipedia.org/wiki/Niraval",
+        "https://darbar.org/raga/kamavardhini/"
       ]
     },
     {
@@ -5725,7 +5730,7 @@
       "famous_works": [
         {
           "title": "Lambodara Lakumikara (gitam)",
-          "raga": "malahari",
+          "raga": "Malahari",
           "raga_name": "Malahari",
           "raga_canonical": false,
           "raga_id": null
@@ -5760,7 +5765,7 @@
         },
         {
           "title": "Sharanu Siddhi Vinayaka",
-          "raga": "sowrashtram",
+          "raga": "Sowrashtram",
           "raga_name": "Sowrashtram",
           "raga_canonical": false,
           "raga_id": null
@@ -5791,28 +5796,28 @@
         },
         {
           "title": "Bhavayami Gopalabalam",
-          "raga": "yamunakalyani",
+          "raga": "Yamunakalyani",
           "raga_name": "Yamunakalyani",
           "raga_canonical": false,
           "raga_id": null
         },
         {
           "title": "Bhavamulona",
-          "raga": "shuddha-dhanyasi",
+          "raga": "Shuddha Dhanyasi",
           "raga_name": "Shuddha Dhanyasi",
           "raga_canonical": false,
           "raga_id": null
         },
         {
           "title": "Nanati Batuku",
-          "raga": "revati",
+          "raga": "Revati",
           "raga_name": "Revati",
           "raga_canonical": false,
           "raga_id": null
         },
         {
           "title": "Brahma Kadigina Padamu",
-          "raga": "mukhari",
+          "raga": "Mukhari",
           "raga_name": "Mukhari",
           "raga_canonical": false,
           "raga_id": null
@@ -5855,7 +5860,7 @@
         },
         {
           "title": "E Teeruga Nanu",
-          "raga": "nadanamakriya",
+          "raga": "Nadanamakriya",
           "raga_name": "Nadanamakriya",
           "raga_canonical": false,
           "raga_id": null
@@ -5869,7 +5874,7 @@
         },
         {
           "title": "Taraka Mantramu",
-          "raga": "dhanyasi",
+          "raga": "Dhanyasi",
           "raga_name": "Dhanyasi",
           "raga_canonical": false,
           "raga_id": null
@@ -5905,14 +5910,14 @@
         },
         {
           "title": "Aligite Bhagyamaye",
-          "raga": "huseni",
+          "raga": "Huseni",
           "raga_name": "Huseni",
           "raga_canonical": false,
           "raga_id": null
         },
         {
           "title": "Emandunamma",
-          "raga": "kedaragowla",
+          "raga": "Kedaragowla",
           "raga_name": "Kedaragowla",
           "raga_canonical": false,
           "raga_id": null
@@ -5926,7 +5931,7 @@
         },
         {
           "title": "Ninnu Juda",
-          "raga": "punnagavarali",
+          "raga": "Punnagavarali",
           "raga_name": "Punnagavarali",
           "raga_canonical": false,
           "raga_id": null
@@ -6187,7 +6192,7 @@
       "famous_works": [
         {
           "title": "Bhavayami Raghuramam",
-          "raga": "ragamalika",
+          "raga": "Ragamalika",
           "raga_name": "Ragamalika",
           "raga_canonical": false,
           "raga_id": null
@@ -6252,7 +6257,7 @@
         },
         {
           "title": "Varugalamo",
-          "raga": "manji",
+          "raga": "Manji",
           "raga_name": "Manji",
           "raga_canonical": false,
           "raga_id": null
@@ -6295,7 +6300,7 @@
       "famous_works": [
         {
           "title": "Raghuvamsha Sudha",
-          "raga": "kadanakutuhalam",
+          "raga": "Kadanakutuhalam",
           "raga_name": "Kadanakutuhalam",
           "raga_canonical": false,
           "raga_id": null
@@ -6323,7 +6328,7 @@
         },
         {
           "title": "Ninnu Juchi",
-          "raga": "sowrashtram",
+          "raga": "Sowrashtram",
           "raga_name": "Sowrashtram",
           "raga_canonical": false,
           "raga_id": null
@@ -6345,7 +6350,7 @@
       "famous_works": [
         {
           "title": "Brochevarevarura",
-          "raga": "khamas",
+          "raga": "Khamas",
           "raga_name": "Khamas",
           "raga_canonical": false,
           "raga_id": null
@@ -6366,7 +6371,7 @@
         },
         {
           "title": "Bhajare Re Manasa",
-          "raga": "abheri",
+          "raga": "Abheri",
           "raga_name": "Abheri",
           "raga_canonical": false,
           "raga_id": null
@@ -6380,7 +6385,7 @@
         },
         {
           "title": "Devadi Deva",
-          "raga": "sunadavinodini",
+          "raga": "Sunadavinodini",
           "raga_name": "Sunadavinodini",
           "raga_canonical": false,
           "raga_id": null
@@ -6402,28 +6407,28 @@
       "famous_works": [
         {
           "title": "Bhuvaneshwariya",
-          "raga": "mohanakalyani",
+          "raga": "Mohanakalyani",
           "raga_name": "Mohanakalyani",
           "raga_canonical": false,
           "raga_id": null
         },
         {
           "title": "Himagiri Tanaye",
-          "raga": "shuddha-dhanyasi",
+          "raga": "Shuddha Dhanyasi",
           "raga_name": "Shuddha Dhanyasi",
           "raga_canonical": false,
           "raga_id": null
         },
         {
           "title": "Mathe Malayadhwaja (daru varnam)",
-          "raga": "khamas",
+          "raga": "Khamas",
           "raga_name": "Khamas",
           "raga_canonical": false,
           "raga_id": null
         },
         {
           "title": "Vijayambike",
-          "raga": "vijayanagari",
+          "raga": "Vijayanagari",
           "raga_name": "Vijayanagari",
           "raga_canonical": false,
           "raga_id": null
@@ -6480,7 +6485,7 @@
         },
         {
           "title": "Srinivasa Tiruvenkata",
-          "raga": "hamsanandi",
+          "raga": "Hamsanandi",
           "raga_name": "Hamsanandi",
           "raga_canonical": false,
           "raga_id": null
@@ -6537,14 +6542,14 @@
         },
         {
           "title": "Emani Ne",
-          "raga": "mukhari",
+          "raga": "Mukhari",
           "raga_name": "Mukhari",
           "raga_canonical": false,
           "raga_id": null
         },
         {
           "title": "Dalachinavaru",
-          "raga": "dhanyasi",
+          "raga": "Dhanyasi",
           "raga_name": "Dhanyasi",
           "raga_canonical": false,
           "raga_id": null
@@ -6618,14 +6623,14 @@
       "famous_works": [
         {
           "title": "Chinnanjiru Kiliye",
-          "raga": "ragamalika",
+          "raga": "Ragamalika",
           "raga_name": "Ragamalika",
           "raga_canonical": false,
           "raga_id": null
         },
         {
           "title": "Teerada Vilayattu Pillai",
-          "raga": "ragamalika",
+          "raga": "Ragamalika",
           "raga_name": "Ragamalika",
           "raga_canonical": false,
           "raga_id": null
@@ -6639,7 +6644,7 @@
         },
         {
           "title": "Aasai Mukham Marandu Poche",
-          "raga": "jonpuri",
+          "raga": "Jonpuri",
           "raga_name": "Jonpuri",
           "raga_canonical": false,
           "raga_id": null
@@ -6661,14 +6666,14 @@
       "famous_works": [
         {
           "title": "Krishnam Kalaya Sakhi",
-          "raga": "mukhari",
+          "raga": "Mukhari",
           "raga_name": "Mukhari",
           "raga_canonical": false,
           "raga_id": null
         },
         {
           "title": "Govardhana Giridhara",
-          "raga": "darbari-kanada",
+          "raga": "Darbari Kanada",
           "raga_name": "Darbari Kanada",
           "raga_canonical": false,
           "raga_id": null
@@ -6682,21 +6687,21 @@
         },
         {
           "title": "Kalaya Yashode",
-          "raga": "kedaragowla",
+          "raga": "Kedaragowla",
           "raga_name": "Kedaragowla",
           "raga_canonical": false,
           "raga_id": null
         },
         {
           "title": "Alokaye Sri Balakrishnam",
-          "raga": "huseni",
+          "raga": "Huseni",
           "raga_name": "Huseni",
           "raga_canonical": false,
           "raga_id": null
         },
         {
           "title": "Madhava Mamava",
-          "raga": "nilambari",
+          "raga": "Nilambari",
           "raga_name": "Nilambari",
           "raga_canonical": false,
           "raga_id": null
@@ -6768,7 +6773,7 @@
         },
         {
           "title": "Bhajana Seyave",
-          "raga": "sama",
+          "raga": "Sama",
           "raga_name": "Sama",
           "raga_canonical": false,
           "raga_id": null
@@ -6782,7 +6787,7 @@
         },
         {
           "title": "Gangadhara Tripura",
-          "raga": "purvikalyani",
+          "raga": "Purvikalyani",
           "raga_name": "Purvikalyani",
           "raga_canonical": false,
           "raga_id": null
