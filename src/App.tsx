@@ -17,6 +17,7 @@ import JourneyPage from './pages/Journey'
 import SeasonPage from './pages/Season'
 import LibraryPage from './pages/Library'
 import SettingsPage from './pages/Settings'
+import KhamasPage from './pages/Khamas'
 import NotFound from './pages/NotFound'
 
 function Shortcuts() {
@@ -55,6 +56,7 @@ function AppRoutes() {
       <Route path="/season" element={<SeasonPage />} />
       <Route path="/library" element={<LibraryPage />} />
       <Route path="/settings" element={<SettingsPage />} />
+      <Route path="/khamas" element={<KhamasPage />} />
       <Route path="*" element={<NotFound />} />
     </Routes>
   )

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
 import { useNavigate } from 'react-router-dom'
-import { BookOpen, CircleDot, Feather, Music2, Play, Search, User, X } from 'lucide-react'
+import { BookOpen, CircleDot, Feather, Music2, Play, Search, Smartphone, User, X } from 'lucide-react'
 import { artistsSorted, composers, concepts, fold, ragas, thumb, trackArtists, tracks, typeLabel } from '../data'
 import { ALL_MELAKARTAS } from '../lib/music'
 import { usePlayer } from '../store/player'
@@ -118,6 +118,8 @@ export function CommandPalette() {
       out.push({ key: 'k' + c.id, group: 'Glossary', title: c.term, sub: c.short ?? undefined, icon: BookOpen, run: go(`/learn?tab=glossary&term=${encodeURIComponent(c.id)}`) })
     for (const { m } of pick(index.mela, (x) => `${x.m.name} ${x.m.number}`, (x) => x.f, 3))
       out.push({ key: 'm' + m.number, group: 'Melakarta', title: `${m.number}. ${m.name}`, sub: `${m.chakraName} chakra · ${m.swaras.join(' ')}`, icon: CircleDot, run: go(`/melakarta?m=${m.number}`) })
+    if (score('khamas app beta iphone ipad apple tv', 'khamas app beta iphone ipad apple tv', query, qf) > 0)
+      out.unshift({ key: 'khamas-app', group: 'Khamas', title: 'Khamas app', sub: 'Carnatic music on iPhone, iPad and Apple TV', icon: Smartphone, run: go('/khamas?from=nav') })
     return out
   }, [q, index, nav, setOpen])
 

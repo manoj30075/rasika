@@ -5,6 +5,7 @@ import { BookOpen, CalendarDays, CircleDot, Compass, Feather, Heart, Home, Menu,
 import { usePrefs, usePlayer } from '../store/player'
 import { useUI } from '../store/ui'
 import { Logo } from './Motifs'
+import { KhamasFooter, KhamasMoreLink, KhamasNudge, KhamasSidebarLink } from './KhamasCta'
 
 const NAV = [
   { to: '/', label: 'Home', icon: Home, end: true },
@@ -50,7 +51,7 @@ export function Layout({ children }: { children: ReactNode }) {
     window.scrollTo({ top: 0 })
   }, [loc.pathname])
 
-  const moreActive = MORE.some((m) => loc.pathname.startsWith(m.to))
+  const moreActive = MORE.some((m) => loc.pathname.startsWith(m.to)) || loc.pathname.startsWith('/khamas')
 
   return (
     <div className="min-h-dvh lg:pl-64">
@@ -89,6 +90,7 @@ export function Layout({ children }: { children: ReactNode }) {
             </NavLink>
           ))}
         </nav>
+        <KhamasSidebarLink />
         <div className="flex items-center justify-between border-t border-line pt-3">
           <span className="px-2 text-xs text-faint">Theme</span>
           <ThemeToggle />
@@ -107,7 +109,10 @@ export function Layout({ children }: { children: ReactNode }) {
         <ThemeToggle />
       </header>
 
-      <div className={hasTrack ? 'pb-40 lg:pb-28' : 'pb-24 lg:pb-8'}>{children}</div>
+      <div className={hasTrack ? 'pb-40 lg:pb-28' : 'pb-24 lg:pb-8'}>
+        {children}
+        <KhamasFooter />
+      </div>
 
       {/* Mobile bottom tabs */}
       <nav aria-label="Primary" className="glass fixed inset-x-0 bottom-0 z-40 !border-x-0 !border-b-0 !bg-[color-mix(in_oklab,var(--bg-2)_93%,transparent)] pb-[env(safe-area-inset-bottom)] lg:hidden">
@@ -158,11 +163,14 @@ export function Layout({ children }: { children: ReactNode }) {
                     {label}
                   </NavLink>
                 ))}
+                <KhamasMoreLink />
               </div>
             </motion.div>
           </>
         )}
       </AnimatePresence>
+
+      <KhamasNudge />
     </div>
   )
 }
