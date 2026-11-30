@@ -147,14 +147,17 @@ export function Layout({ children }: { children: ReactNode }) {
               animate={{ y: 0 }}
               exit={{ y: '100%' }}
               transition={{ type: 'spring', stiffness: 400, damping: 38 }}
-              className="fixed inset-x-0 bottom-0 z-[56] rounded-t-3xl border-t border-line bg-surface px-3 pb-[calc(env(safe-area-inset-bottom)+1rem)] pt-2 lg:hidden"
+              className="fixed inset-x-0 bottom-0 z-[56] max-h-[min(90dvh,100%)] overflow-y-auto rounded-t-3xl border-t border-line bg-surface px-3 pb-[calc(env(safe-area-inset-bottom)+1rem)] pt-2 lg:hidden"
             >
               <div className="mx-auto mb-2 h-1 w-10 rounded-full bg-line-strong" />
-              <div className="flex items-center justify-between px-2">
+              <div className="flex items-center justify-between gap-2 px-2">
                 <p className="font-display text-xl">Explore</p>
-                <button type="button" className="icon-btn" onClick={() => setMoreOpen(false)} aria-label="Close">
-                  <X size={20} aria-hidden />
-                </button>
+                <div className="flex items-center">
+                  <KhamasMoreLink />
+                  <button type="button" className="icon-btn" onClick={() => setMoreOpen(false)} aria-label="Close">
+                    <X size={20} aria-hidden />
+                  </button>
+                </div>
               </div>
               <div className="grid grid-cols-2 gap-2 p-1">
                 {MORE.map(({ to, label, icon: Icon }) => (
@@ -163,7 +166,6 @@ export function Layout({ children }: { children: ReactNode }) {
                     {label}
                   </NavLink>
                 ))}
-                <KhamasMoreLink />
               </div>
             </motion.div>
           </>
