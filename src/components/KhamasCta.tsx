@@ -46,16 +46,15 @@ export function KhamasFooter() {
   )
 }
 
-/** Card used in the mobile “More” sheet. */
+/** Quiet text link in the mobile “More” sheet header, always on-screen. */
 export function KhamasMoreLink() {
   return (
     <NavLink
       to={khamasPagePath('nav')}
       className={({ isActive }) =>
-        `flex min-h-14 items-center gap-3 rounded-2xl border px-4 text-sm font-medium ${isActive ? 'border-gold text-gold-soft' : 'border-line text-text'}`
+        `rounded-lg px-2 py-1 text-sm font-medium ${isActive ? 'text-gold-soft' : 'text-faint hover:text-text'}`
       }
     >
-      <Smartphone size={19} className="text-gold" aria-hidden />
       Khamas app
     </NavLink>
   )
