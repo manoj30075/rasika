@@ -59,3 +59,4 @@ Pushing to `main` runs `.github/workflows/deploy.yml`, which builds and publishe
 - "Listen on Spotify / Apple Music" links are name searches, not verified artist profiles.
 - Raga, composer and tala tags on recordings were assigned from video titles and standard repertoire knowledge; a few may be wrong.
 - The scale player uses plain just-intonation pitches. Real ragas live in their gamakas, which no scale can show.
+- **Visit counts.** The live site records anonymous page views (path, referrer host, campaign tags, a random session id in `sessionStorage`) so we can see traffic from X and how many people reach the Khamas app page. No cookies and no personal details. Browsers that send Do Not Track are skipped. A short note lives under Settings.

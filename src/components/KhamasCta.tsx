@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion } from 'motion/react'
 import { Smartphone, X } from 'lucide-react'
+import { trackNudgeShown } from '../lib/analytics'
 import { usePlayer } from '../store/player'
 import {
   dismissNudge,
@@ -68,6 +69,10 @@ export function KhamasNudge() {
   const loc = useLocation()
   const hasTrack = usePlayer((s) => s.queue.length > 0)
   const [visible, setVisible] = useState(false)
+
+  useEffect(() => {
+    if (visible) trackNudgeShown()
+  }, [visible])
 
   useEffect(() => {
     recordEngagedPath(loc.pathname)
