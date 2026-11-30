@@ -7,6 +7,7 @@ import { PlayerHost } from './player/PlayerHost'
 import { MiniPlayer } from './player/MiniPlayer'
 import { NowPlaying } from './player/NowPlaying'
 import { usePlayer } from './store/player'
+import { trackPageview } from './lib/analytics'
 import Home from './pages/Home'
 import { ArtistDetailPage, ArtistsPage } from './pages/Artists'
 import { RagaDetailPage, RagasPage } from './pages/Ragas'
@@ -39,6 +40,15 @@ function Shortcuts() {
   return null
 }
 
+
+function Analytics() {
+  const location = useLocation()
+  useEffect(() => {
+    trackPageview(location.pathname)
+  }, [location.pathname])
+  return null
+}
+
 function AppRoutes() {
   const location = useLocation()
   return (
@@ -65,6 +75,7 @@ function AppRoutes() {
 export default function App() {
   return (
     <HashRouter>
+      <Analytics />
       <Layout>
         <AppRoutes />
       </Layout>

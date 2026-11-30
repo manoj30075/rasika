@@ -29,6 +29,14 @@ export default function SettingsPage() {
               }
             />
           </section>
+
+          <section className="card p-5" aria-label="Visit counts">
+            <p className="eyebrow mb-1">Visit counts</p>
+            <p className="text-sm leading-relaxed text-muted">
+              Rasika records anonymous page views: the page path, the site you arrived from if the browser sends it, and any campaign tags on the link. We do not use cookies, and we do not store names, emails or other personal details. If your browser sends a Do Not Track request, the visit is not recorded.
+            </p>
+          </section>
+
           <section className="card flex items-center justify-between gap-4 p-5" aria-label="Appearance">
             <div>
               <p className="eyebrow mb-1">Appearance</p>

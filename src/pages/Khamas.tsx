@@ -3,6 +3,7 @@ import { useSearchParams } from 'react-router-dom'
 import { ArrowUpRight, Smartphone, Tablet, Tv } from 'lucide-react'
 import { Kolam, KolamTexture } from '../components/Motifs'
 import { Page } from '../components/ui'
+import { trackJoinClick } from '../lib/analytics'
 import { isKhamasPlacement, khamasJoinUrl, recordEngagedPath, type KhamasPlacement } from '../lib/khamas'
 
 const FEATURES = [
@@ -140,6 +141,7 @@ export default function KhamasPage() {
             className="btn btn-gold mt-5"
             target="_blank"
             rel="noopener noreferrer"
+            onClick={() => trackJoinClick('/khamas')}
           >
             Get Khamas free in beta
             <ArrowUpRight size={16} aria-hidden />
