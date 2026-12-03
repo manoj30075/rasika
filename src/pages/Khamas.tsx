@@ -136,17 +136,29 @@ export default function KhamasPage() {
           <p className="mt-2 max-w-xl text-sm leading-relaxed text-muted sm:text-[0.95rem]">
             Sign up and we’ll send a free Apple TestFlight invitation for iPhone, iPad and Apple TV. Try it, and tell us what you think.
           </p>
-          <a
-            href={join}
-            className="btn btn-gold mt-5"
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() => trackJoinClick('/khamas')}
-          >
-            Get Khamas free in beta
-            <ArrowUpRight size={16} aria-hidden />
-            <span className="sr-only"> (opens in a new tab)</span>
-          </a>
+          <div className="mt-5 flex flex-wrap items-center gap-2">
+            <a
+              href={join}
+              className="btn btn-gold"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackJoinClick('/khamas')}
+            >
+              Get the Khamas app
+              <ArrowUpRight size={16} aria-hidden />
+              <span className="sr-only"> (opens in a new tab)</span>
+            </a>
+            <a
+              href={khamasJoinUrl(placement, 'subscribe')}
+              className="btn btn-ghost"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackJoinClick('/khamas-subscribe')}
+            >
+              Subscribe
+              <span className="sr-only"> (opens in a new tab)</span>
+            </a>
+          </div>
         </div>
       </section>
     </Page>

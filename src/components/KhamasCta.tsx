@@ -1,8 +1,8 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useState, type ReactNode } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion } from 'motion/react'
 import { Smartphone, X } from 'lucide-react'
-import { trackNudgeShown } from '../lib/analytics'
+import { trackJoinClick, trackNudgeShown } from '../lib/analytics'
 import { usePlayer } from '../store/player'
 import {
   dismissNudge,
@@ -10,54 +10,130 @@ import {
   engageStartMs,
   hasScrolledMostOfPage,
   hasVisitedKhamasPage,
+  khamasJoinUrl,
   khamasPagePath,
+  KHAMAS_YOUTUBE_SUBSCRIBE,
   nudgeWasDismissed,
   recordEngagedPath,
+  type KhamasPlacement,
 } from '../lib/khamas'
 
 const ENGAGE_MS = 60_000
 
-/** Quiet desktop-sidebar link, visually lighter than primary nav. */
-export function KhamasSidebarLink() {
+function JoinLink({
+  placement,
+  intent,
+  className,
+  children,
+}: {
+  placement: KhamasPlacement | 'more'
+  intent: 'app' | 'subscribe'
+  className: string
+  children: ReactNode
+}) {
   return (
-    <NavLink
-      to={khamasPagePath('nav')}
-      className={({ isActive }) =>
-        `mb-3 flex min-h-10 items-center gap-2.5 rounded-xl px-3 text-[0.82rem] font-medium transition-colors ${
-          isActive ? 'text-gold-soft' : 'text-faint hover:bg-[color-mix(in_oklab,var(--text)_6%,transparent)] hover:text-text'
-        }`
-      }
+    <a
+      href={khamasJoinUrl(placement, intent)}
+      className={className}
+      target="_blank"
+      rel="noopener noreferrer"
+      onClick={() => trackJoinClick(`/${intent}-${placement}`)}
     >
-      <Smartphone size={16} aria-hidden />
-      Khamas app
-    </NavLink>
+      {children}
+      <span className="sr-only"> (opens in a new tab)</span>
+    </a>
   )
 }
 
-/** Quiet site-wide footer — a text link, not a promotional bar. */
+/** Visible desktop-sidebar actions: get the app, and subscribe for updates. */
+export function KhamasSidebarLink() {
+  return (
+    <div className="mb-3 rounded-2xl border border-line bg-surface/50 p-3">
+      <p className="px-0.5 text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-faint">Khamas</p>
+      <JoinLink placement="nav" intent="app" className="btn btn-gold mt-2 w-full !min-h-10 !px-3 !text-[0.8rem]">
+        Get the Khamas app
+      </JoinLink>
+      <JoinLink placement="nav" intent="subscribe" className="btn btn-ghost mt-2 w-full !min-h-10 !px-3 !text-[0.8rem]">
+        Subscribe
+      </JoinLink>
+      <NavLink
+        to={khamasPagePath('nav')}
+        className={({ isActive }) =>
+          `mt-2 flex min-h-8 items-center justify-center gap-1.5 text-[0.72rem] font-medium ${
+            isActive ? 'text-gold-soft' : 'text-faint hover:text-muted'
+          }`
+        }
+      >
+        <Smartphone size={13} aria-hidden />
+        What’s in the app
+      </NavLink>
+    </div>
+  )
+}
+
+/** Site-wide footer with a clear app link and a subscribe button. */
 export function KhamasFooter() {
   return (
-    <footer className="mx-auto w-full max-w-6xl px-4 pb-3 pt-6 sm:px-6 lg:px-10">
-      <p className="text-center text-xs text-faint sm:text-left">
-        <Link to={khamasPagePath('footer')} className="rounded-sm hover:text-muted">
-          Khamas app
-        </Link>
-      </p>
+    <footer className="mx-auto w-full max-w-6xl px-4 pb-3 pt-8 sm:px-6 lg:px-10">
+      <div className="rounded-2xl border border-line bg-[color-mix(in_oklab,var(--surface)_70%,transparent)] px-4 py-5 sm:flex sm:items-center sm:justify-between sm:gap-6 sm:px-6">
+        <div className="min-w-0">
+          <p className="font-display text-lg leading-tight sm:text-xl">The Khamas app</p>
+          <p className="mt-1 max-w-md text-sm leading-relaxed text-muted">
+            A free beta for iPhone, iPad and Apple TV. Subscribe to get updates and an invite.
+          </p>
+          <p className="mt-2 text-xs text-faint">
+            <Link to={khamasPagePath('footer')} className="rounded-sm hover:text-muted">
+              What’s in the app
+            </Link>
+            <span aria-hidden> · </span>
+            <a
+              href={KHAMAS_YOUTUBE_SUBSCRIBE}
+              className="rounded-sm hover:text-muted"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              YouTube
+              <span className="sr-only"> (subscribe, opens in a new tab)</span>
+            </a>
+          </p>
+        </div>
+        <div className="mt-4 flex flex-wrap items-center gap-2 sm:mt-0 sm:shrink-0">
+          <JoinLink placement="footer" intent="app" className="btn btn-gold">
+            Get the Khamas app
+          </JoinLink>
+          <JoinLink placement="footer" intent="subscribe" className="btn btn-ghost">
+            Subscribe
+          </JoinLink>
+        </div>
+      </div>
     </footer>
   )
 }
 
-/** Quiet text link in the mobile “More” sheet header, always on-screen. */
-export function KhamasMoreLink() {
+/** App and subscribe actions in the mobile “More” sheet. */
+export function KhamasMoreActions() {
   return (
-    <NavLink
-      to={khamasPagePath('nav')}
-      className={({ isActive }) =>
-        `rounded-lg px-2 py-1 text-sm font-medium ${isActive ? 'text-gold-soft' : 'text-faint hover:text-text'}`
-      }
-    >
-      Khamas app
-    </NavLink>
+    <div className="mt-3 rounded-2xl border border-line bg-surface-2/60 p-3">
+      <p className="px-0.5 text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-faint">Khamas</p>
+      <div className="mt-2 flex flex-wrap gap-2">
+        <JoinLink placement="more" intent="app" className="btn btn-gold min-w-0 flex-1 !px-3 !text-[0.8rem]">
+          Get the Khamas app
+        </JoinLink>
+        <JoinLink placement="more" intent="subscribe" className="btn btn-ghost min-w-0 flex-1 !px-3 !text-[0.8rem]">
+          Subscribe
+        </JoinLink>
+      </div>
+      <NavLink
+        to={khamasPagePath('nav')}
+        className={({ isActive }) =>
+          `mt-2 flex min-h-8 items-center justify-center text-[0.75rem] font-medium ${
+            isActive ? 'text-gold-soft' : 'text-faint hover:text-muted'
+          }`
+        }
+      >
+        What’s in the app
+      </NavLink>
+    </div>
   )
 }
 
@@ -82,8 +158,19 @@ export function KhamasNudge() {
     }
 
     let shown = false
+    const footerOnScreen = () => {
+      const el = document.querySelector('footer')
+      if (!el) return false
+      const r = el.getBoundingClientRect()
+      return r.top < window.innerHeight && r.bottom > 0
+    }
     const maybeShow = () => {
-      if (shown || nudgeWasDismissed()) return
+      if (nudgeWasDismissed()) return
+      if (footerOnScreen()) {
+        setVisible(false)
+        return
+      }
+      if (shown) return
       const waited = Date.now() - engageStartMs() >= ENGAGE_MS
       const pages = engagedPageCount() >= 2
       const scrolled = hasScrolledMostOfPage()

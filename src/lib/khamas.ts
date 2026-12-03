@@ -1,6 +1,8 @@
 export const KHAMAS_PLACEMENTS = ['nav', 'footer', 'nudge', 'apppage'] as const
 export type KhamasPlacement = (typeof KHAMAS_PLACEMENTS)[number]
 
+export const KHAMAS_YOUTUBE_SUBSCRIBE = 'https://www.youtube.com/@khamasapp?sub_confirmation=1'
+
 export const NUDGE_DISMISS_KEY = 'rasika-khamas-nudge-dismissed'
 const ENGAGE_START_KEY = 'rasika-khamas-engage-start'
 const ENGAGE_PATHS_KEY = 'rasika-khamas-engage-paths'
@@ -13,13 +15,21 @@ export function khamasPagePath(placement: Exclude<KhamasPlacement, 'apppage'>) {
   return `/khamas?from=${placement}`
 }
 
-/** Sign-up URL for the Khamas beta, tagged by how the visitor reached it. */
-export function khamasJoinUrl(placement: KhamasPlacement) {
+export type KhamasJoinIntent = 'app' | 'subscribe'
+
+/** Sign-up URL for the Khamas beta / early-access list, tagged for attribution. */
+export function khamasJoinUrl(
+  placement: KhamasPlacement | 'more' | 'get-app' = 'get-app',
+  intent: KhamasJoinIntent = 'app',
+) {
   const url = new URL('https://khamas.app/join/')
+  // `r` is what the waitlist dashboard and landing_page field use to attribute sign-ups.
+  // UTMs are also kept so the form's hidden fields still record Rasika as the source.
+  url.searchParams.set('r', intent === 'subscribe' ? 'rasika-subscribe' : 'rasika')
   url.searchParams.set('utm_source', 'rasika')
   url.searchParams.set('utm_medium', 'referral')
   url.searchParams.set('utm_campaign', 'prelaunch')
-  url.searchParams.set('utm_content', placement)
+  url.searchParams.set('utm_content', intent === 'subscribe' ? `subscribe-${placement}` : placement)
   return url.toString()
 }
 
