@@ -5,7 +5,7 @@ import { BookOpen, CalendarDays, CircleDot, Compass, Feather, Heart, Home, Menu,
 import { usePrefs, usePlayer } from '../store/player'
 import { useUI } from '../store/ui'
 import { Logo } from './Motifs'
-import { KhamasFooter, KhamasMoreLink, KhamasNudge, KhamasSidebarLink } from './KhamasCta'
+import { KhamasFooter, KhamasMoreActions, KhamasNudge, KhamasSidebarLink } from './KhamasCta'
 
 const NAV = [
   { to: '/', label: 'Home', icon: Home, end: true },
@@ -152,12 +152,9 @@ export function Layout({ children }: { children: ReactNode }) {
               <div className="mx-auto mb-2 h-1 w-10 rounded-full bg-line-strong" />
               <div className="flex items-center justify-between gap-2 px-2">
                 <p className="font-display text-xl">Explore</p>
-                <div className="flex items-center">
-                  <KhamasMoreLink />
-                  <button type="button" className="icon-btn" onClick={() => setMoreOpen(false)} aria-label="Close">
-                    <X size={20} aria-hidden />
-                  </button>
-                </div>
+                <button type="button" className="icon-btn" onClick={() => setMoreOpen(false)} aria-label="Close">
+                  <X size={20} aria-hidden />
+                </button>
               </div>
               <div className="grid grid-cols-2 gap-2 p-1">
                 {MORE.map(({ to, label, icon: Icon }) => (
@@ -167,6 +164,7 @@ export function Layout({ children }: { children: ReactNode }) {
                   </NavLink>
                 ))}
               </div>
+              <KhamasMoreActions />
             </motion.div>
           </>
         )}
